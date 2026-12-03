@@ -131654,11 +131654,13 @@
     "cost": "1",
     "ap": "1",
     "bp": "2000",
-    "trigger": "",
+    "trigger": "-",
     "types": "",
     "title": "My Hero Academia",
     "image": "https://tcgcontender.com/cdn/cards/unionarena/1374168/2440938.webp",
-    "source": "https://tcgcontender.com/unionarena/cards/midnight-092"
+    "source": "https://tcgcontender.com/unionarena/cards/midnight-092",
+    "effect": "[When Played] Choose up to one other character on your field. It gains 1000 BP until the end of the turn.",
+    "rarity": "C"
   },
   "MHA-1-028": {
     "id": "MHA-1-028",
@@ -132754,11 +132756,13 @@
     "cost": "3",
     "ap": "1",
     "bp": "3000",
-    "trigger": "",
+    "trigger": "-",
     "types": "",
     "title": "My Hero Academia",
     "image": "https://tcgcontender.com/cdn/cards/unionarena/1374069/2440795.webp",
-    "source": "https://tcgcontender.com/unionarena/cards/tenya-iida-069"
+    "source": "https://tcgcontender.com/unionarena/cards/tenya-iida-069",
+    "effect": "If there is a purple or green card on your opponent's field, reduce this card's required energy by [Red×1] while in your hand.",
+    "rarity": "U"
   },
   "MHA-1-070": {
     "id": "MHA-1-070",
@@ -133096,5 +133100,39 @@
     "category": "Character",
     "source": "https://www.unionarena-tcg.com/na/cardlist/detail.php?card_no=UE25BT/MHA-1-086",
     "image": "https://www.unionarena-tcg.com/na/images/cardlist/card/UE25BT_MHA-1-086.png"
+  },
+  "UE25BT/MHA-1-092": {
+    "id": "UE25BT/MHA-1-092",
+    "name": "Midnight",
+    "rarity": "C",
+    "type": "Character",
+    "bp": "2000",
+    "ap": "1",
+    "effect": "[When Played] Choose up to one other character on your field. It gains 1000 BP until the end of the turn.",
+    "trigger": "-",
+    "title": "My Hero Academia",
+    "color": "Red",
+    "cost": "1",
+    "generated": "Red",
+    "category": "Character",
+    "source": "https://www.unionarena-tcg.com/na/cardlist/detail.php?card_no=UE25BT/MHA-1-092",
+    "image": "https://www.unionarena-tcg.com/na/images/cardlist/card/UE25BT_MHA-1-092.png"
+  },
+  "UE25BT/MHA-1-069": {
+    "id": "UE25BT/MHA-1-069",
+    "name": "Tenya Iida",
+    "rarity": "U",
+    "type": "Character",
+    "bp": "3000",
+    "ap": "1",
+    "effect": "If there is a purple or green card on your opponent's field, reduce this card's required energy by [Red×1] while in your hand.",
+    "trigger": "-",
+    "title": "My Hero Academia",
+    "color": "Red",
+    "cost": "3",
+    "generated": "Red",
+    "category": "Character",
+    "source": "https://www.unionarena-tcg.com/na/cardlist/detail.php?card_no=UE25BT/MHA-1-069",
+    "image": "https://www.unionarena-tcg.com/na/images/cardlist/card/UE25BT_MHA-1-069.png"
   }
 }

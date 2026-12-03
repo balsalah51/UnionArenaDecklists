@@ -1,6 +1,6 @@
 {
   "note": "GitHub Pages with .nojekyll cannot send an HTTP 301. Each old URL is an HTML file with a meta refresh and location.replace. The _redirects list is the same map for a host that supports 301s.",
-  "count": 20445,
+  "count": 20745,
   "redirects": [
     {
       "from": "/decklists/aot-tsk-bertholdt-hoover-colossal-titan.html",
@@ -1303,6 +1303,10 @@
       "to": "/decklists/zeke-jaeger-beast-titan-green/exburst-beast-titan-attack-on-titan-blue-levi-53842.html"
     },
     {
+      "from": "/decklists/attack-on-titan-blue-levi/exburst-bertholdt-hoover-colossal-titan-deck-attack-on-titan-bl-147609.html",
+      "to": "/decklists/reiner-braun-green/exburst-bertholdt-hoover-colossal-titan-deck-attack-on-titan-bl-147609.html"
+    },
+    {
       "from": "/decklists/attack-on-titan-blue-levi/exburst-best-girl-pieck-attack-on-titan-blue-levi-141334.html",
       "to": "/decklists/reiner-braun-armored-titan-green/exburst-best-girl-pieck-attack-on-titan-blue-levi-141334.html"
     },
@@ -1349,6 +1353,10 @@
     {
       "from": "/decklists/attack-on-titan-blue-levi/exburst-doing-this-now-attack-on-titan-blue-levi-54811.html",
       "to": "/decklists/reiner-braun-armored-titan-green/exburst-doing-this-now-attack-on-titan-blue-levi-54811.html"
+    },
+    {
+      "from": "/decklists/attack-on-titan-blue-levi/exburst-doomsday-attack-on-titan-blue-levi-147123.html",
+      "to": "/decklists/zeke-jaeger-beast-titan-yellow/exburst-doomsday-attack-on-titan-blue-levi-147123.html"
     },
     {
       "from": "/decklists/attack-on-titan-blue-levi/exburst-en-las-pap-s-attack-on-titan-blue-levi-141659.html",
@@ -1407,12 +1415,20 @@
       "to": "/decklists/armin-arlelt-colossal-titan-sr-yellow/exburst-freedom-attack-on-titan-blue-levi-145439.html"
     },
     {
+      "from": "/decklists/attack-on-titan-blue-levi/exburst-freedom-bums-attack-on-titan-blue-levi-147059.html",
+      "to": "/decklists/eren-jaeger-red/exburst-freedom-bums-attack-on-titan-blue-levi-147059.html"
+    },
+    {
       "from": "/decklists/attack-on-titan-blue-levi/exburst-glass-canon-more-like-ass-cannon-attack-on-titan-blue-l-146289.html",
       "to": "/decklists/eren-jaeger-red/exburst-glass-canon-more-like-ass-cannon-attack-on-titan-blue-l-146289.html"
     },
     {
       "from": "/decklists/attack-on-titan-blue-levi/exburst-going-for-a-perfect-game-attack-on-titan-blue-levi-53798.html",
       "to": "/decklists/zeke-jaeger-beast-titan-green/exburst-going-for-a-perfect-game-attack-on-titan-blue-levi-53798.html"
+    },
+    {
+      "from": "/decklists/attack-on-titan-blue-levi/exburst-green-marley-attack-on-titan-blue-levi-147216.html",
+      "to": "/decklists/reiner-braun-armored-titan-green/exburst-green-marley-attack-on-titan-blue-levi-147216.html"
     },
     {
       "from": "/decklists/attack-on-titan-blue-levi/exburst-green-marleyan-warrior-attack-on-titan-blue-levi-146875.html",
@@ -1427,8 +1443,16 @@
       "to": "/decklists/historia-reiss-blue/exburst-historia-attack-on-titan-blue-levi-141820.html"
     },
     {
+      "from": "/decklists/attack-on-titan-blue-levi/exburst-historia-attack-on-titan-blue-levi-147076.html",
+      "to": "/decklists/historia-reiss-blue/exburst-historia-attack-on-titan-blue-levi-147076.html"
+    },
+    {
       "from": "/decklists/attack-on-titan-blue-levi/exburst-historia-crazy-attack-on-titan-blue-levi-143978.html",
       "to": "/decklists/historia-reiss-blue/exburst-historia-crazy-attack-on-titan-blue-levi-143978.html"
+    },
+    {
+      "from": "/decklists/attack-on-titan-blue-levi/exburst-historia-events-attack-on-titan-blue-levi-34515.html",
+      "to": "/decklists/historia-reiss-blue/exburst-historia-events-attack-on-titan-blue-levi-34515.html"
     },
     {
       "from": "/decklists/attack-on-titan-blue-levi/exburst-historia-irl-attack-on-titan-blue-levi-142744.html",
@@ -1519,8 +1543,20 @@
       "to": "/decklists/armin-arlelt-colossal-titan-sr-yellow/exburst-not-rumbling-attack-on-titan-blue-levi-141695.html"
     },
     {
+      "from": "/decklists/attack-on-titan-blue-levi/exburst-peak-finger-attack-on-titan-blue-levi-147044.html",
+      "to": "/decklists/reiner-braun-armored-titan-green/exburst-peak-finger-attack-on-titan-blue-levi-147044.html"
+    },
+    {
+      "from": "/decklists/attack-on-titan-blue-levi/exburst-r-aot-cadet-titan-2e-attack-on-titan-blue-levi-134447.html",
+      "to": "/decklists/eren-jaeger-red/exburst-r-aot-cadet-titan-2e-attack-on-titan-blue-levi-134447.html"
+    },
+    {
       "from": "/decklists/attack-on-titan-blue-levi/exburst-raaaaaaaaaaaaaaagh-attack-on-titan-blue-levi-102543.html",
       "to": "/decklists/eren-jaeger-attack-titan-red/exburst-raaaaaaaaaaaaaaagh-attack-on-titan-blue-levi-102543.html"
+    },
+    {
+      "from": "/decklists/attack-on-titan-blue-levi/exburst-red-attack-titan-attack-on-titan-blue-levi-147090.html",
+      "to": "/decklists/eren-jaeger-attack-titan-red/exburst-red-attack-titan-attack-on-titan-blue-levi-147090.html"
     },
     {
       "from": "/decklists/attack-on-titan-blue-levi/exburst-red-attack-titan-attack-on-titan-blue-levi-47153.html",
@@ -1615,6 +1651,10 @@
       "to": "/decklists/reiner-braun-green/exburst-vol-2-trio-attack-on-titan-blue-levi-144448.html"
     },
     {
+      "from": "/decklists/attack-on-titan-blue-levi/exburst-war-criminals-attack-on-titan-blue-levi-147752.html",
+      "to": "/decklists/reiner-braun-armored-titan-green/exburst-war-criminals-attack-on-titan-blue-levi-147752.html"
+    },
+    {
       "from": "/decklists/attack-on-titan-blue-levi/exburst-warrior-rare-battle-attack-on-titan-blue-levi-143871.html",
       "to": "/decklists/reiner-braun-armored-titan-green/exburst-warrior-rare-battle-attack-on-titan-blue-levi-143871.html"
     },
@@ -1625,6 +1665,10 @@
     {
       "from": "/decklists/attack-on-titan-blue-levi/exburst-yellow-aot-attack-on-titan-blue-levi-144224.html",
       "to": "/decklists/mikasa-ackermann-yellow/exburst-yellow-aot-attack-on-titan-blue-levi-144224.html"
+    },
+    {
+      "from": "/decklists/attack-on-titan-blue-levi/exburst-yellow-titan-killers-attack-on-titan-blue-levi-147624.html",
+      "to": "/decklists/levi-yellow/exburst-yellow-titan-killers-attack-on-titan-blue-levi-147624.html"
     },
     {
       "from": "/decklists/attack-on-titan-blue-levi/exburst-zeke-jaeger-beast-titan-deck-attack-on-titan-blue-levi-138474.html",
@@ -7059,8 +7103,16 @@
       "to": "/decklists/asta-red/exburst-asta-deck-black-clover-green-mereoleona-vermillion-146339.html"
     },
     {
+      "from": "/decklists/black-clover-green-mereoleona-vermillion/exburst-asta-deck-black-clover-green-mereoleona-vermillion-147086.html",
+      "to": "/decklists/yuno-green/exburst-asta-deck-black-clover-green-mereoleona-vermillion-147086.html"
+    },
+    {
       "from": "/decklists/black-clover-green-mereoleona-vermillion/exburst-asta-deck-black-clover-green-mereoleona-vermillion-147383.html",
       "to": "/decklists/yuno-green/exburst-asta-deck-black-clover-green-mereoleona-vermillion-147383.html"
+    },
+    {
+      "from": "/decklists/black-clover-green-mereoleona-vermillion/exburst-asta-deck-black-clover-green-mereoleona-vermillion-147535.html",
+      "to": "/decklists/asta-red/exburst-asta-deck-black-clover-green-mereoleona-vermillion-147535.html"
     },
     {
       "from": "/decklists/black-clover-green-mereoleona-vermillion/exburst-asta-goat-deck-black-clover-green-mereoleona-vermillion-142250.html",
@@ -7087,8 +7139,16 @@
       "to": "/decklists/asta-red/exburst-asta-survival-black-clover-green-mereoleona-vermillion-145807.html"
     },
     {
+      "from": "/decklists/black-clover-green-mereoleona-vermillion/exburst-asta-x-noelle-black-clover-green-mereoleona-vermillion-147555.html",
+      "to": "/decklists/asta-red/exburst-asta-x-noelle-black-clover-green-mereoleona-vermillion-147555.html"
+    },
+    {
       "from": "/decklists/black-clover-green-mereoleona-vermillion/exburst-asta-yuno-black-clover-green-mereoleona-vermillion-145378.html",
       "to": "/decklists/yuno-green/exburst-asta-yuno-black-clover-green-mereoleona-vermillion-145378.html"
+    },
+    {
+      "from": "/decklists/black-clover-green-mereoleona-vermillion/exburst-asta-yuno-v2-black-clover-green-mereoleona-vermillion-98710.html",
+      "to": "/decklists/yuno-green/exburst-asta-yuno-v2-black-clover-green-mereoleona-vermillion-98710.html"
     },
     {
       "from": "/decklists/black-clover-green-mereoleona-vermillion/exburst-big-ol-tree-black-clover-green-mereoleona-vermillion-46776.html",
@@ -7145,6 +7205,10 @@
     {
       "from": "/decklists/black-clover-green-mereoleona-vermillion/exburst-dark-triad-black-clover-green-mereoleona-vermillion-144349.html",
       "to": "/decklists/dante-zogratis-purple/exburst-dark-triad-black-clover-green-mereoleona-vermillion-144349.html"
+    },
+    {
+      "from": "/decklists/black-clover-green-mereoleona-vermillion/exburst-demon-trio-black-clover-green-mereoleona-vermillion-147049.html",
+      "to": "/decklists/dante-zogratis-purple/exburst-demon-trio-black-clover-green-mereoleona-vermillion-147049.html"
     },
     {
       "from": "/decklists/black-clover-green-mereoleona-vermillion/exburst-green-asta-deck-black-clover-green-mereoleona-vermillio-142444.html",
@@ -7547,10 +7611,6 @@
       "to": "/decklists/asta.html"
     },
     {
-      "from": "/decklists/black-clover-red-asta/contender-consensus.html",
-      "to": "/decklists/asta-red/contender-consensus.html"
-    },
-    {
       "from": "/decklists/black-clover-red-asta/event-2nd-black-clover-red-asta-1452861.html",
       "to": "/decklists/asta-red/event-2nd-black-clover-red-asta-1452861.html"
     },
@@ -7791,6 +7851,10 @@
       "to": "/decklists/kenpachi-zaraki-green/exburst-3rd-place-pomona-regional-bleach-blue-grimmjow-jeagerjaqu-1884.html"
     },
     {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-as-nodt-bleach-blue-grimmjow-jeagerjaques-58743.html",
+      "to": "/decklists/bambietta-basterbine-yellow/exburst-as-nodt-bleach-blue-grimmjow-jeagerjaques-58743.html"
+    },
+    {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-asbara-bleach-blue-grimmjow-jeagerjaques-103917.html",
       "to": "/decklists/as-nodt-yellow/exburst-asbara-bleach-blue-grimmjow-jeagerjaques-103917.html"
     },
@@ -7811,6 +7875,10 @@
       "to": "/decklists/giselle-gewelle-yellow/exburst-bambies-bleach-blue-grimmjow-jeagerjaques-147015.html"
     },
     {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-bambis-vol3-bleach-blue-grimmjow-jeagerjaques-147664.html",
+      "to": "/decklists/bambietta-basterbine-yellow/exburst-bambis-vol3-bleach-blue-grimmjow-jeagerjaques-147664.html"
+    },
+    {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-bankai-bleach-blue-grimmjow-jeagerjaques-147426.html",
       "to": "/decklists/ichigo-kurosaki-purple/exburst-bankai-bleach-blue-grimmjow-jeagerjaques-147426.html"
     },
@@ -7827,8 +7895,16 @@
       "to": "/decklists/yhwach-yellow/exburst-bazz-b-deck-bleach-blue-grimmjow-jeagerjaques-147013.html"
     },
     {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-bazz-b-deck-bleach-blue-grimmjow-jeagerjaques-147682.html",
+      "to": "/decklists/jugram-haschwalth-yellow/exburst-bazz-b-deck-bleach-blue-grimmjow-jeagerjaques-147682.html"
+    },
+    {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-best-duo-and-uryu-i-guess-bleach-blue-grimmjow-jeagerja-140764.html",
       "to": "/decklists/ichigo-kurosaki-purple/exburst-best-duo-and-uryu-i-guess-bleach-blue-grimmjow-jeagerja-140764.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-blue-bleach-bleach-blue-grimmjow-jeagerjaques-147293.html",
+      "to": "/decklists/ichigo-kurosaki-blue/exburst-blue-bleach-bleach-blue-grimmjow-jeagerjaques-147293.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-blue-ichigo-bleach-blue-grimmjow-jeagerjaques-141304.html",
@@ -7837,6 +7913,10 @@
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-blue-ichigo-bleach-blue-grimmjow-jeagerjaques-146438.html",
       "to": "/decklists/ichigo-kurosaki-blue/exburst-blue-ichigo-bleach-blue-grimmjow-jeagerjaques-146438.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-blue-ichigo-bleach-blue-grimmjow-jeagerjaques-147600.html",
+      "to": "/decklists/ichigo-kurosaki-blue/exburst-blue-ichigo-bleach-blue-grimmjow-jeagerjaques-147600.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-blue-ichigo-rukia-bleach-bleach-blue-grimmjow-jeagerjaq-102941.html",
@@ -7871,8 +7951,16 @@
       "to": "/decklists/byakuya-kuchiki-purple/exburst-byakuya-kuchiki-deck-bleach-blue-grimmjow-jeagerjaques-145709.html"
     },
     {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-byakuya-kuchiki-deck-bleach-blue-grimmjow-jeagerjaques-147180.html",
+      "to": "/decklists/byakuya-kuchiki-purple/exburst-byakuya-kuchiki-deck-bleach-blue-grimmjow-jeagerjaques-147180.html"
+    },
+    {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-byakuya-kuchiki-deck-bleach-blue-grimmjow-jeagerjaques-147472.html",
       "to": "/decklists/renji-abarai-purple/exburst-byakuya-kuchiki-deck-bleach-blue-grimmjow-jeagerjaques-147472.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-byakuya-kuchiki-deck-bleach-blue-grimmjow-jeagerjaques-147629.html",
+      "to": "/decklists/byakuya-kuchiki-purple/exburst-byakuya-kuchiki-deck-bleach-blue-grimmjow-jeagerjaques-147629.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-byakuya-renji-bleach-blue-grimmjow-jeagerjaques-146946.html",
@@ -7885,6 +7973,10 @@
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-byakuya-renji-rush-new-raids-only-bleach-blue-grimmjow--145756.html",
       "to": "/decklists/renji-abarai-purple/exburst-byakuya-renji-rush-new-raids-only-bleach-blue-grimmjow-145756.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-cleaverman-and-frosty-the-boy-wonder-bleach-blue-grimmjo-66178.html",
+      "to": "/decklists/kenpachi-zaraki-green/exburst-cleaverman-and-frosty-the-boy-wonder-bleach-blue-grimmjo-66178.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-copy-juggin-on-my-ram-till-i-yhwach-bleach-blue-grimmjo-103473.html",
@@ -7911,12 +8003,20 @@
       "to": "/decklists/kenpachi-zaraki-green/exburst-green-bleach-kenshiro-vol-3-bleach-blue-grimmjow-jeager-146895.html"
     },
     {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-green-bleach-v1-bleach-blue-grimmjow-jeagerjaques-147286.html",
+      "to": "/decklists/kenpachi-zaraki-green/exburst-green-bleach-v1-bleach-blue-grimmjow-jeagerjaques-147286.html"
+    },
+    {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-green-ice-bleach-blue-grimmjow-jeagerjaques-54573.html",
       "to": "/decklists/kenpachi-zaraki-green/exburst-green-ice-bleach-blue-grimmjow-jeagerjaques-54573.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-green-yamamoto-bleach-blue-grimmjow-jeagerjaques-146972.html",
       "to": "/decklists/shigekuni-genryusai-yamamoto-green/exburst-green-yamamoto-bleach-blue-grimmjow-jeagerjaques-146972.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-grimmjow-deck-bleach-blue-grimmjow-jeagerjaques-147138.html",
+      "to": "/decklists/ichigo-kurosaki-blue/exburst-grimmjow-deck-bleach-blue-grimmjow-jeagerjaques-147138.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-grimmjow-jeagerjaques-deck-bleach-blue-grimmjow-jeagerj-146558.html",
@@ -7955,8 +8055,24 @@
       "to": "/decklists/ichigo-kurosaki-purple/exburst-ichigo-kurosaki-deck-bleach-blue-grimmjow-jeagerjaques-146712.html"
     },
     {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-ichigo-kurosaki-deck-bleach-blue-grimmjow-jeagerjaques-147109.html",
+      "to": "/decklists/renji-abarai-purple/exburst-ichigo-kurosaki-deck-bleach-blue-grimmjow-jeagerjaques-147109.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-ichigo-rukia-bleach-blue-grimmjow-jeagerjaques-142538.html",
+      "to": "/decklists/ichigo-kurosaki-purple/exburst-ichigo-rukia-bleach-blue-grimmjow-jeagerjaques-142538.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-ichigo-rukia-bleach-blue-grimmjow-jeagerjaques-146317.html",
+      "to": "/decklists/ichigo-kurosaki-purple/exburst-ichigo-rukia-bleach-blue-grimmjow-jeagerjaques-146317.html"
+    },
+    {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-ichigo-rukia-bleach-blue-grimmjow-jeagerjaques-146410.html",
       "to": "/decklists/ichigo-kurosaki-purple/exburst-ichigo-rukia-bleach-blue-grimmjow-jeagerjaques-146410.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-ichigo-rukia-bleach-blue-grimmjow-jeagerjaques-147120.html",
+      "to": "/decklists/ichigo-kurosaki-blue/exburst-ichigo-rukia-bleach-blue-grimmjow-jeagerjaques-147120.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-ichigo-rukia-bleach-vol-2-bleach-blue-grimmjow-jeagerja-102329.html",
@@ -7971,6 +8087,18 @@
       "to": "/decklists/ichigo-kurosaki-purple/exburst-ichiruki-bleach-blue-grimmjow-jeagerjaques-146873.html"
     },
     {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-ichiruki-blue-bleach-blue-grimmjow-jeagerjaques-147045.html",
+      "to": "/decklists/ichigo-kurosaki-blue/exburst-ichiruki-blue-bleach-blue-grimmjow-jeagerjaques-147045.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-idk-anymore-bleach-blue-grimmjow-jeagerjaques-147023.html",
+      "to": "/decklists/ichigo-kurosaki-blue/exburst-idk-anymore-bleach-blue-grimmjow-jeagerjaques-147023.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-idk-bleach-blue-grimmjow-jeagerjaques-147742.html",
+      "to": "/decklists/ichigo-kurosaki-blue/exburst-idk-bleach-blue-grimmjow-jeagerjaques-147742.html"
+    },
+    {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-if-sakura-was-actually-a-goat-bleach-blue-grimmjow-jeag-147345.html",
       "to": "/decklists/toshiro-hitsugaya-green/exburst-if-sakura-was-actually-a-goat-bleach-blue-grimmjow-jeag-147345.html"
     },
@@ -7983,12 +8111,20 @@
       "to": "/decklists/yoruichi-shihoin-blue/exburst-its-what-i-had-bleach-blue-grimmjow-jeagerjaques-146306.html"
     },
     {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-kenny-bleach-blue-grimmjow-jeagerjaques-147291.html",
+      "to": "/decklists/kenpachi-zaraki-green/exburst-kenny-bleach-blue-grimmjow-jeagerjaques-147291.html"
+    },
+    {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-kenpachi-bleach-blue-grimmjow-jeagerjaques-102500.html",
       "to": "/decklists/kenpachi-zaraki-green/exburst-kenpachi-bleach-blue-grimmjow-jeagerjaques-102500.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-kenpachi-bleach-blue-grimmjow-jeagerjaques-146735.html",
       "to": "/decklists/kenpachi-zaraki-green/exburst-kenpachi-bleach-blue-grimmjow-jeagerjaques-146735.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-kenpachi-bleach-blue-grimmjow-jeagerjaques-34605.html",
+      "to": "/decklists/kenpachi-zaraki-green/exburst-kenpachi-bleach-blue-grimmjow-jeagerjaques-34605.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-kenpachi-zaraki-deck-bleach-blue-grimmjow-jeagerjaques-102688.html",
@@ -8019,8 +8155,16 @@
       "to": "/decklists/mayuri-kurotsuchi-blue/exburst-mayuri-bleach-blue-grimmjow-jeagerjaques-145834.html"
     },
     {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-mayuri-bleach-blue-grimmjow-jeagerjaques-146992.html",
+      "to": "/decklists/mayuri-kurotsuchi-blue/exburst-mayuri-bleach-blue-grimmjow-jeagerjaques-146992.html"
+    },
+    {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-mayuri-kurotsuchi-deck-bleach-blue-grimmjow-jeagerjaque-147398.html",
       "to": "/decklists/mayuri-kurotsuchi-blue/exburst-mayuri-kurotsuchi-deck-bleach-blue-grimmjow-jeagerjaque-147398.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-mayuri-kurotsuchi-deck-bleach-blue-grimmjow-jeagerjaque-147563.html",
+      "to": "/decklists/mayuri-kurotsuchi-blue/exburst-mayuri-kurotsuchi-deck-bleach-blue-grimmjow-jeagerjaque-147563.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-mayuri-nemu-deck-bleach-blue-grimmjow-jeagerjaques-145799.html",
@@ -8029,6 +8173,10 @@
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-ming-s-deck-bleach-blue-grimmjow-jeagerjaques-102965.html",
       "to": "/decklists/kenpachi-zaraki-green/exburst-ming-s-deck-bleach-blue-grimmjow-jeagerjaques-102965.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-my-goat-byakuya-bleach-blue-grimmjow-jeagerjaques-147281.html",
+      "to": "/decklists/byakuya-kuchiki-purple/exburst-my-goat-byakuya-bleach-blue-grimmjow-jeagerjaques-147281.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-my-kenny-deck-bleach-blue-grimmjow-jeagerjaques-144692.html",
@@ -8051,6 +8199,10 @@
       "to": "/decklists/shunsui-kyoraku-green/exburst-original-captain-bleach-blue-grimmjow-jeagerjaques-145814.html"
     },
     {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-pay-the-ap-cross-ip-bleach-blue-grimmjow-jeagerjaques-147584.html",
+      "to": "/decklists/renji-abarai-purple/exburst-pay-the-ap-cross-ip-bleach-blue-grimmjow-jeagerjaques-147584.html"
+    },
+    {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-perfection-bleach-blue-grimmjow-jeagerjaques-102687.html",
       "to": "/decklists/mayuri-kurotsuchi-blue/exburst-perfection-bleach-blue-grimmjow-jeagerjaques-102687.html"
     },
@@ -8059,8 +8211,28 @@
       "to": "/decklists/renji-abarai-purple/exburst-power-couple-bleach-blue-grimmjow-jeagerjaques-145661.html"
     },
     {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-pure-toshi-bleach-blue-grimmjow-jeagerjaques-147024.html",
+      "to": "/decklists/toshiro-hitsugaya-green/exburst-pure-toshi-bleach-blue-grimmjow-jeagerjaques-147024.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-purple-aggro-bleach-blue-grimmjow-jeagerjaques-147554.html",
+      "to": "/decklists/byakuya-kuchiki-purple/exburst-purple-aggro-bleach-blue-grimmjow-jeagerjaques-147554.html"
+    },
+    {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-purple-bleach-bleach-blue-grimmjow-jeagerjaques-103412.html",
       "to": "/decklists/byakuya-kuchiki-purple/exburst-purple-bleach-bleach-blue-grimmjow-jeagerjaques-103412.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-purple-bleach-bleach-blue-grimmjow-jeagerjaques-147280.html",
+      "to": "/decklists/ichigo-kurosaki-purple/exburst-purple-bleach-bleach-blue-grimmjow-jeagerjaques-147280.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-purple-bleach-squad-zero-remake-bleach-blue-grimmjow-jea-25390.html",
+      "to": "/decklists/ichibe-hyosube-purple/exburst-purple-bleach-squad-zero-remake-bleach-blue-grimmjow-jea-25390.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-purple-double-block-testing-orihime-bleach-blue-grimmjo-147192.html",
+      "to": "/decklists/ichigo-kurosaki-purple/exburst-purple-double-block-testing-orihime-bleach-blue-grimmjo-147192.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-purple-everything-bleach-blue-grimmjow-jeagerjaques-146958.html",
@@ -8073,6 +8245,10 @@
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-purple-ichigo-rukia-bleach-blue-grimmjow-jeagerjaques-146407.html",
       "to": "/decklists/ichigo-kurosaki-purple/exburst-purple-ichigo-rukia-bleach-blue-grimmjow-jeagerjaques-146407.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-purple-ramp-bleach-blue-grimmjow-jeagerjaques-147552.html",
+      "to": "/decklists/renji-abarai-purple/exburst-purple-ramp-bleach-blue-grimmjow-jeagerjaques-147552.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-purple-squad-zero-bleach-blue-grimmjow-jeagerjaques-146973.html",
@@ -8103,6 +8279,10 @@
       "to": "/decklists/renji-abarai-purple/exburst-renji-removal-bleach-blue-grimmjow-jeagerjaques-145676.html"
     },
     {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-renji-rukia-bleach-blue-grimmjow-jeagerjaques-141010.html",
+      "to": "/decklists/renji-abarai-purple/exburst-renji-rukia-bleach-blue-grimmjow-jeagerjaques-141010.html"
+    },
+    {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-renji-rukia-ichigo-bleach-blue-grimmjow-jeagerjaques-146807.html",
       "to": "/decklists/renji-abarai-purple/exburst-renji-rukia-ichigo-bleach-blue-grimmjow-jeagerjaques-146807.html"
     },
@@ -8111,8 +8291,16 @@
       "to": "/decklists/renji-abarai-purple/exburst-renji-rush-bleach-blue-grimmjow-jeagerjaques-147007.html"
     },
     {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-renjikuya-2-now-with-senjumaru-bleach-blue-grimmjow-jeag-86043.html",
+      "to": "/decklists/renji-abarai-purple/exburst-renjikuya-2-now-with-senjumaru-bleach-blue-grimmjow-jeag-86043.html"
+    },
+    {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-richie-s-kenny-toshi-green-bleach-bleach-blue-grimmjow--145722.html",
       "to": "/decklists/kenpachi-zaraki-green/exburst-richie-s-kenny-toshi-green-bleach-bleach-blue-grimmjow-145722.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-royal-trash-bleach-blue-grimmjow-jeagerjaques-134658.html",
+      "to": "/decklists/ichigo-kurosaki-purple/exburst-royal-trash-bleach-blue-grimmjow-jeagerjaques-134658.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-rukenji-bleach-blue-grimmjow-jeagerjaques-147277.html",
@@ -8129,6 +8317,10 @@
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-rukia-kuchiki-deck-bleach-blue-grimmjow-jeagerjaques-102875.html",
       "to": "/decklists/rukia-kuchiki-blue/exburst-rukia-kuchiki-deck-bleach-blue-grimmjow-jeagerjaques-102875.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-rukia-kuchiki-engine-bleach-blue-grimmjow-jeagerjaques-147635.html",
+      "to": "/decklists/ichigo-kurosaki-blue/exburst-rukia-kuchiki-engine-bleach-blue-grimmjow-jeagerjaques-147635.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-rukia-renji-ichigo-mylo-build-bleach-blue-grimmjow-jeag-146812.html",
@@ -8151,6 +8343,10 @@
       "to": "/decklists/ichigo-kurosaki-blue/exburst-rukigo-bleach-blue-grimmjow-jeagerjaques-103989.html"
     },
     {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-saucy-zombie-yhwach-bleach-blue-grimmjow-jeagerjaques-147171.html",
+      "to": "/decklists/giselle-gewelle-yellow/exburst-saucy-zombie-yhwach-bleach-blue-grimmjow-jeagerjaques-147171.html"
+    },
+    {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-shigekuni-genryusai-yamamoto-overdrive-bleach-blue-grim-145759.html",
       "to": "/decklists/shigekuni-genryusai-yamamoto-green/exburst-shigekuni-genryusai-yamamoto-overdrive-bleach-blue-grim-145759.html"
     },
@@ -8163,8 +8359,20 @@
       "to": "/decklists/shunsui-kyoraku-green/exburst-shunsui-bleach-blue-grimmjow-jeagerjaques-146413.html"
     },
     {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-shunsui-bleach-blue-grimmjow-jeagerjaques-147130.html",
+      "to": "/decklists/shunsui-kyoraku-green/exburst-shunsui-bleach-blue-grimmjow-jeagerjaques-147130.html"
+    },
+    {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-shunsui-kyoraku-deck-bleach-blue-grimmjow-jeagerjaques-145856.html",
       "to": "/decklists/shunsui-kyoraku-green/exburst-shunsui-kyoraku-deck-bleach-blue-grimmjow-jeagerjaques-145856.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-shunsui-kyoraku-deck-bleach-blue-grimmjow-jeagerjaques-147054.html",
+      "to": "/decklists/shunsui-kyoraku-green/exburst-shunsui-kyoraku-deck-bleach-blue-grimmjow-jeagerjaques-147054.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-shunsui-kyoraku-deck-bleach-blue-grimmjow-jeagerjaques-147643.html",
+      "to": "/decklists/shunsui-kyoraku-green/exburst-shunsui-kyoraku-deck-bleach-blue-grimmjow-jeagerjaques-147643.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-shunsui-kyoraku-masterclass-bleach-blue-grimmjow-jeager-146557.html",
@@ -8181,6 +8389,10 @@
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-speeds-starter-bleach-blue-grimmjow-jeagerjaques-146691.html",
       "to": "/decklists/ichigo-kurosaki-purple/exburst-speeds-starter-bleach-blue-grimmjow-jeagerjaques-146691.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-squad-0-bleach-blue-grimmjow-jeagerjaques-147616.html",
+      "to": "/decklists/ichibe-hyosube-purple/exburst-squad-0-bleach-blue-grimmjow-jeagerjaques-147616.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-stern-ritters-control-bleach-blue-grimmjow-jeagerjaques-103934.html",
@@ -8207,8 +8419,20 @@
       "to": "/decklists/kenpachi-zaraki-green/exburst-thirteen-court-bleach-blue-grimmjow-jeagerjaques-103549.html"
     },
     {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-this-build-made-me-nut-bleach-blue-grimmjow-jeagerjaque-147167.html",
+      "to": "/decklists/ichigo-kurosaki-purple/exburst-this-build-made-me-nut-bleach-blue-grimmjow-jeagerjaque-147167.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-thunder-god-3-bleach-blue-grimmjow-jeagerjaques-147050.html",
+      "to": "/decklists/yoruichi-shihoin-blue/exburst-thunder-god-3-bleach-blue-grimmjow-jeagerjaques-147050.html"
+    },
+    {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-top-level-bleach-blue-grimmjow-jeagerjaques-146607.html",
       "to": "/decklists/ichigo-kurosaki-purple/exburst-top-level-bleach-blue-grimmjow-jeagerjaques-146607.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-toshi-kenny-bleach-blue-grimmjow-jeagerjaques-147183.html",
+      "to": "/decklists/kenpachi-zaraki-green/exburst-toshi-kenny-bleach-blue-grimmjow-jeagerjaques-147183.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-toshiro-hitsugaya-deck-bleach-blue-grimmjow-jeagerjaque-102964.html",
@@ -8219,6 +8443,14 @@
       "to": "/decklists/kenpachi-zaraki-green/exburst-toshiro-kenpach-vol-1-2-v-3-bleach-blue-grimmjow-jeager-103017.html"
     },
     {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-toshiro-kenpachi-bleach-blue-grimmjow-jeagerjaques-147191.html",
+      "to": "/decklists/kenpachi-zaraki-green/exburst-toshiro-kenpachi-bleach-blue-grimmjow-jeagerjaques-147191.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-unohana-build-bleach-blue-grimmjow-jeagerjaques-90912.html",
+      "to": "/decklists/kenpachi-zaraki-green/exburst-unohana-build-bleach-blue-grimmjow-jeagerjaques-90912.html"
+    },
+    {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-unohana-trials-bleach-blue-grimmjow-jeagerjaques-54564.html",
       "to": "/decklists/kenpachi-zaraki-green/exburst-unohana-trials-bleach-blue-grimmjow-jeagerjaques-54564.html"
     },
@@ -8227,12 +8459,20 @@
       "to": "/decklists/rukia-kuchiki-blue/exburst-vincent-s-rukia-deck-bleach-blue-grimmjow-jeagerjaques-147408.html"
     },
     {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-what-we-got-so-far-bleach-blue-grimmjow-jeagerjaques-147213.html",
+      "to": "/decklists/yoruichi-shihoin-blue/exburst-what-we-got-so-far-bleach-blue-grimmjow-jeagerjaques-147213.html"
+    },
+    {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-working-on-yama-bleach-blue-grimmjow-jeagerjaques-147002.html",
       "to": "/decklists/shigekuni-genryusai-yamamoto-green/exburst-working-on-yama-bleach-blue-grimmjow-jeagerjaques-147002.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-yamabraun-bleach-blue-grimmjow-jeagerjaques-103920.html",
       "to": "/decklists/shigekuni-genryusai-yamamoto-green/exburst-yamabraun-bleach-blue-grimmjow-jeagerjaques-103920.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-yangief-blue-ichigo-bleach-blue-grimmjow-jeagerjaques-55315.html",
+      "to": "/decklists/ichigo-kurosaki-blue/exburst-yangief-blue-ichigo-bleach-blue-grimmjow-jeagerjaques-55315.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-yellow-bambies-bleach-blue-grimmjow-jeagerjaques-146977.html",
@@ -8245,6 +8485,10 @@
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-yorucihi-s-yams-bleach-blue-grimmjow-jeagerjaques-22958.html",
       "to": "/decklists/yoruichi-shihoin-blue/exburst-yorucihi-s-yams-bleach-blue-grimmjow-jeagerjaques-22958.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-yoruichi-actives-bleach-blue-grimmjow-jeagerjaques-147235.html",
+      "to": "/decklists/yoruichi-shihoin-blue/exburst-yoruichi-actives-bleach-blue-grimmjow-jeagerjaques-147235.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/exburst-yoruichi-v0-5-bleach-blue-grimmjow-jeagerjaques-147385.html",
@@ -8343,12 +8587,28 @@
       "to": "/decklists/renji-abarai-purple/tournament-1st-bleach-blue-grimmjow-jeagerjaques-147264.html"
     },
     {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-1st-bleach-blue-grimmjow-jeagerjaques-147712.html",
+      "to": "/decklists/mayuri-kurotsuchi-blue/tournament-1st-bleach-blue-grimmjow-jeagerjaques-147712.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-1st-bleach-blue-grimmjow-jeagerjaques-147726.html",
+      "to": "/decklists/byakuya-kuchiki-purple/tournament-1st-bleach-blue-grimmjow-jeagerjaques-147726.html"
+    },
+    {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-2nd-bleach-blue-grimmjow-jeagerjaques-146345.html",
       "to": "/decklists/kenpachi-zaraki-green/tournament-2nd-bleach-blue-grimmjow-jeagerjaques-146345.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-2nd-bleach-blue-grimmjow-jeagerjaques-146704.html",
       "to": "/decklists/kenpachi-zaraki-green/tournament-2nd-bleach-blue-grimmjow-jeagerjaques-146704.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-2nd-bleach-blue-grimmjow-jeagerjaques-147703.html",
+      "to": "/decklists/kenpachi-zaraki-green/tournament-2nd-bleach-blue-grimmjow-jeagerjaques-147703.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-2nd-bleach-blue-grimmjow-jeagerjaques-147727.html",
+      "to": "/decklists/byakuya-kuchiki-purple/tournament-2nd-bleach-blue-grimmjow-jeagerjaques-147727.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-3rd-bleach-blue-grimmjow-jeagerjaques-146549.html",
@@ -8371,12 +8631,36 @@
       "to": "/decklists/renji-abarai-purple/tournament-3rd-bleach-blue-grimmjow-jeagerjaques-147255.html"
     },
     {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-3rd-bleach-blue-grimmjow-jeagerjaques-147685.html",
+      "to": "/decklists/byakuya-kuchiki-purple/tournament-3rd-bleach-blue-grimmjow-jeagerjaques-147685.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-3rd-bleach-blue-grimmjow-jeagerjaques-147693.html",
+      "to": "/decklists/shunsui-kyoraku-green/tournament-3rd-bleach-blue-grimmjow-jeagerjaques-147693.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-3rd-bleach-blue-grimmjow-jeagerjaques-147704.html",
+      "to": "/decklists/mayuri-kurotsuchi-blue/tournament-3rd-bleach-blue-grimmjow-jeagerjaques-147704.html"
+    },
+    {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-4th-bleach-blue-grimmjow-jeagerjaques-146555.html",
       "to": "/decklists/kenpachi-zaraki-green/tournament-4th-bleach-blue-grimmjow-jeagerjaques-146555.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-4th-bleach-blue-grimmjow-jeagerjaques-146708.html",
       "to": "/decklists/ichigo-kurosaki-blue/tournament-4th-bleach-blue-grimmjow-jeagerjaques-146708.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-4th-bleach-blue-grimmjow-jeagerjaques-147686.html",
+      "to": "/decklists/ichigo-kurosaki-purple/tournament-4th-bleach-blue-grimmjow-jeagerjaques-147686.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-4th-bleach-blue-grimmjow-jeagerjaques-147714.html",
+      "to": "/decklists/byakuya-kuchiki-purple/tournament-4th-bleach-blue-grimmjow-jeagerjaques-147714.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-4th-bleach-blue-grimmjow-jeagerjaques-147724.html",
+      "to": "/decklists/ichibe-hyosube-purple/tournament-4th-bleach-blue-grimmjow-jeagerjaques-147724.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-5th-bleach-blue-grimmjow-jeagerjaques-145673.html",
@@ -8391,8 +8675,24 @@
       "to": "/decklists/kenpachi-zaraki-green/tournament-5th-bleach-blue-grimmjow-jeagerjaques-146705.html"
     },
     {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-5th-bleach-blue-grimmjow-jeagerjaques-147676.html",
+      "to": "/decklists/renji-abarai-purple/tournament-5th-bleach-blue-grimmjow-jeagerjaques-147676.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-5th-bleach-blue-grimmjow-jeagerjaques-147715.html",
+      "to": "/decklists/giselle-gewelle-yellow/tournament-5th-bleach-blue-grimmjow-jeagerjaques-147715.html"
+    },
+    {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-6th-bleach-blue-grimmjow-jeagerjaques-147097.html",
       "to": "/decklists/kenpachi-zaraki-green/tournament-6th-bleach-blue-grimmjow-jeagerjaques-147097.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-6th-bleach-blue-grimmjow-jeagerjaques-147716.html",
+      "to": "/decklists/ichigo-kurosaki-purple/tournament-6th-bleach-blue-grimmjow-jeagerjaques-147716.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-6th-bleach-blue-grimmjow-jeagerjaques-147730.html",
+      "to": "/decklists/ichigo-kurosaki-purple/tournament-6th-bleach-blue-grimmjow-jeagerjaques-147730.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-7th-bleach-blue-grimmjow-jeagerjaques-146608.html",
@@ -8403,8 +8703,28 @@
       "to": "/decklists/byakuya-kuchiki-purple/tournament-7th-bleach-blue-grimmjow-jeagerjaques-147098.html"
     },
     {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-7th-bleach-blue-grimmjow-jeagerjaques-147677.html",
+      "to": "/decklists/ichigo-kurosaki-purple/tournament-7th-bleach-blue-grimmjow-jeagerjaques-147677.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-7th-bleach-blue-grimmjow-jeagerjaques-147689.html",
+      "to": "/decklists/shunsui-kyoraku-green/tournament-7th-bleach-blue-grimmjow-jeagerjaques-147689.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-7th-bleach-blue-grimmjow-jeagerjaques-147717.html",
+      "to": "/decklists/ichigo-kurosaki-purple/tournament-7th-bleach-blue-grimmjow-jeagerjaques-147717.html"
+    },
+    {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-8th-bleach-blue-grimmjow-jeagerjaques-147099.html",
       "to": "/decklists/mayuri-kurotsuchi-blue/tournament-8th-bleach-blue-grimmjow-jeagerjaques-147099.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-8th-bleach-blue-grimmjow-jeagerjaques-147690.html",
+      "to": "/decklists/ichigo-kurosaki-purple/tournament-8th-bleach-blue-grimmjow-jeagerjaques-147690.html"
+    },
+    {
+      "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-8th-bleach-blue-grimmjow-jeagerjaques-147707.html",
+      "to": "/decklists/mayuri-kurotsuchi-blue/tournament-8th-bleach-blue-grimmjow-jeagerjaques-147707.html"
     },
     {
       "from": "/decklists/bleach-blue-grimmjow-jeagerjaques/tournament-9th-bleach-blue-grimmjow-jeagerjaques-147100.html",
@@ -19575,12 +19895,20 @@
       "to": "/decklists/chainsaw-man-red/event-7th-chainsaw-man-red-chainsaw-man-1681889.html"
     },
     {
+      "from": "/decklists/chainsaw-man-red-chainsaw-man/event-7th-chainsaw-man-red-chainsaw-man-1818177.html",
+      "to": "/decklists/chainsaw-man-red/event-7th-chainsaw-man-red-chainsaw-man-1818177.html"
+    },
+    {
       "from": "/decklists/chainsaw-man-red-chainsaw-man/event-8th-chainsaw-man-red-chainsaw-man-1806506.html",
       "to": "/decklists/chainsaw-man-red/event-8th-chainsaw-man-red-chainsaw-man-1806506.html"
     },
     {
       "from": "/decklists/chainsaw-man-red-chainsaw-man/tournament-2nd-chainsaw-man-red-chainsaw-man-144162.html",
       "to": "/decklists/chainsaw-man-red/tournament-2nd-chainsaw-man-red-chainsaw-man-144162.html"
+    },
+    {
+      "from": "/decklists/chainsaw-man-red-chainsaw-man/tournament-5th-chainsaw-man-red-chainsaw-man-147687.html",
+      "to": "/decklists/chainsaw-man-red/tournament-5th-chainsaw-man-red-chainsaw-man-147687.html"
     },
     {
       "from": "/decklists/chainsaw-man/exburst-chainsaw-man-chainsaw-man-141353.html",
@@ -21495,6 +21823,10 @@
       "to": "/decklists/aki-hayakawa-red/tournament-1st-csm-aki-hayakawa-144020.html"
     },
     {
+      "from": "/decklists/csm-aki-hayakawa/tournament-1st-csm-aki-hayakawa-147691.html",
+      "to": "/decklists/aki-hayakawa-red/tournament-1st-csm-aki-hayakawa-147691.html"
+    },
+    {
       "from": "/decklists/csm-aki-hayakawa/tournament-1st-place-csm-aki-hayakawa-122426.html",
       "to": "/decklists/chainsaw-man-red/tournament-1st-place-csm-aki-hayakawa-122426.html"
     },
@@ -23179,6 +23511,10 @@
       "to": "/decklists/makima-purple/event-6th-csm-makima-1435526.html"
     },
     {
+      "from": "/decklists/csm-makima/exburst-10wins-0losses-so-far-csm-makima-134642.html",
+      "to": "/decklists/makima-purple/exburst-10wins-0losses-so-far-csm-makima-134642.html"
+    },
+    {
       "from": "/decklists/csm-makima/exburst-12-big-booms-csm-makima-118996.html",
       "to": "/decklists/riza-hawkeye-blue/exburst-12-big-booms-csm-makima-118996.html"
     },
@@ -23197,6 +23533,10 @@
     {
       "from": "/decklists/csm-makima/exburst-angel-pookie-and-46-other-cards-csm-makima-115596.html",
       "to": "/decklists/makima-purple/exburst-angel-pookie-and-46-other-cards-csm-makima-115596.html"
+    },
+    {
+      "from": "/decklists/csm-makima/exburst-bark-for-me-csm-makima-111388.html",
+      "to": "/decklists/makima-purple/exburst-bark-for-me-csm-makima-111388.html"
     },
     {
       "from": "/decklists/csm-makima/exburst-city-mouse-csm-makima-113953.html",
@@ -23403,6 +23743,10 @@
       "to": "/decklists/makima-purple/exburst-makima-irl-csm-makima-126933.html"
     },
     {
+      "from": "/decklists/csm-makima/exburst-makima-irl-csm-makima-147159.html",
+      "to": "/decklists/makima-purple/exburst-makima-irl-csm-makima-147159.html"
+    },
+    {
       "from": "/decklists/csm-makima/exburst-makima-is-listening-csm-makima-109016.html",
       "to": "/decklists/makima-purple/exburst-makima-is-listening-csm-makima-109016.html"
     },
@@ -23413,6 +23757,10 @@
     {
       "from": "/decklists/csm-makima/exburst-makima-is-listening-csm-makima-110658.html",
       "to": "/decklists/makima-purple/exburst-makima-is-listening-csm-makima-110658.html"
+    },
+    {
+      "from": "/decklists/csm-makima/exburst-makima-is-listening-csm-makima-147106.html",
+      "to": "/decklists/makima-purple/exburst-makima-is-listening-csm-makima-147106.html"
     },
     {
       "from": "/decklists/csm-makima/exburst-makima-maxing-csm-makima-127640.html",
@@ -23593,6 +23941,10 @@
     {
       "from": "/decklists/csm-makima/tournament-3rd-csm-makima-145610.html",
       "to": "/decklists/makima-purple/tournament-3rd-csm-makima-145610.html"
+    },
+    {
+      "from": "/decklists/csm-makima/tournament-3rd-csm-makima-147723.html",
+      "to": "/decklists/makima-purple/tournament-3rd-csm-makima-147723.html"
     },
     {
       "from": "/decklists/csm-makima/tournament-3rd-place-csm-makima-119424.html",
@@ -24031,6 +24383,10 @@
       "to": "/decklists/chainsaw-man-red/exburst-red-chainsaw-csm-power-125291.html"
     },
     {
+      "from": "/decklists/csm-power/exburst-red-chainsaw-csm-power-147759.html",
+      "to": "/decklists/chainsaw-man-red/exburst-red-chainsaw-csm-power-147759.html"
+    },
+    {
       "from": "/decklists/csm-power/exburst-red-chainsaw-deck-csm-power-126727.html",
       "to": "/decklists/chainsaw-man-red/exburst-red-chainsaw-deck-csm-power-126727.html"
     },
@@ -24321,6 +24677,10 @@
     {
       "from": "/decklists/csm-power/tournament-7th-csm-power-115021.html",
       "to": "/decklists/chainsaw-man-red/tournament-7th-csm-power-115021.html"
+    },
+    {
+      "from": "/decklists/csm-power/tournament-7th-csm-power-147564.html",
+      "to": "/decklists/chainsaw-man-red/tournament-7th-csm-power-147564.html"
     },
     {
       "from": "/decklists/csm-power/tournament-7th-place-csm-power-122431.html",
@@ -24721,6 +25081,10 @@
     {
       "from": "/decklists/csm-reze/tournament-2nd-csm-reze-133404.html",
       "to": "/decklists/bomb-devil-purple/tournament-2nd-csm-reze-133404.html"
+    },
+    {
+      "from": "/decklists/csm-reze/tournament-2nd-csm-reze-147722.html",
+      "to": "/decklists/bomb-devil-purple/tournament-2nd-csm-reze-147722.html"
     },
     {
       "from": "/decklists/csm-reze/tournament-3rd-csm-reze-143045.html",
@@ -25723,6 +26087,10 @@
       "to": "/decklists/mitsuri-kanroji-yellow/exburst-hashiras-demon-slayer-red-zenitsu-agatsuma-103415.html"
     },
     {
+      "from": "/decklists/demon-slayer-red-zenitsu-agatsuma/exburst-inosuke-hashibira-deck-demon-slayer-red-zenitsu-agatsum-147606.html",
+      "to": "/decklists/inosuke-hashibira-red/exburst-inosuke-hashibira-deck-demon-slayer-red-zenitsu-agatsum-147606.html"
+    },
+    {
       "from": "/decklists/demon-slayer-red-zenitsu-agatsuma/exburst-inosuke-zenitsu-rush-demon-slayer-red-zenitsu-agatsuma-146241.html",
       "to": "/decklists/inosuke-hashibira-red/exburst-inosuke-zenitsu-rush-demon-slayer-red-zenitsu-agatsuma-146241.html"
     },
@@ -25733,6 +26101,26 @@
     {
       "from": "/decklists/demon-slayer-red-zenitsu-agatsuma/exburst-mitsubishi-muchiri-demon-slayer-red-zenitsu-agatsuma-54321.html",
       "to": "/decklists/mitsuri-kanroji-blue/exburst-mitsubishi-muchiri-demon-slayer-red-zenitsu-agatsuma-54321.html"
+    },
+    {
+      "from": "/decklists/demon-slayer-red-zenitsu-agatsuma/exburst-mitsuri-demon-slayer-red-zenitsu-agatsuma-147558.html",
+      "to": "/decklists/mitsuri-kanroji-blue/exburst-mitsuri-demon-slayer-red-zenitsu-agatsuma-147558.html"
+    },
+    {
+      "from": "/decklists/demon-slayer-red-zenitsu-agatsuma/exburst-mitsuri-demon-slayer-red-zenitsu-agatsuma-147669.html",
+      "to": "/decklists/mitsuri-kanroji-blue/exburst-mitsuri-demon-slayer-red-zenitsu-agatsuma-147669.html"
+    },
+    {
+      "from": "/decklists/demon-slayer-red-zenitsu-agatsuma/exburst-mitsuri-kanroji-demon-slayer-red-zenitsu-agatsuma-147667.html",
+      "to": "/decklists/mitsuri-kanroji-blue/exburst-mitsuri-kanroji-demon-slayer-red-zenitsu-agatsuma-147667.html"
+    },
+    {
+      "from": "/decklists/demon-slayer-red-zenitsu-agatsuma/exburst-muichiro-mitsuri-demon-slayer-red-zenitsu-agatsuma-147666.html",
+      "to": "/decklists/muichiro-tokito-blue/exburst-muichiro-mitsuri-demon-slayer-red-zenitsu-agatsuma-147666.html"
+    },
+    {
+      "from": "/decklists/demon-slayer-red-zenitsu-agatsuma/exburst-muichiro-tokito-deck-demon-slayer-red-zenitsu-agatsuma-147663.html",
+      "to": "/decklists/gyomei-himejima-yellow/exburst-muichiro-tokito-deck-demon-slayer-red-zenitsu-agatsuma-147663.html"
     },
     {
       "from": "/decklists/demon-slayer-red-zenitsu-agatsuma/exburst-muichiro-tokito-deck-demon-slayer-red-zenitsu-agatsuma-54546.html",
@@ -25765,6 +26153,10 @@
     {
       "from": "/decklists/demon-slayer-red-zenitsu-agatsuma/exburst-muzan-removal-demon-slayer-red-zenitsu-agatsuma-102458.html",
       "to": "/decklists/gyokko-purple/exburst-muzan-removal-demon-slayer-red-zenitsu-agatsuma-102458.html"
+    },
+    {
+      "from": "/decklists/demon-slayer-red-zenitsu-agatsuma/exburst-muzzy-demon-slayer-red-zenitsu-agatsuma-147025.html",
+      "to": "/decklists/gyokko-purple/exburst-muzzy-demon-slayer-red-zenitsu-agatsuma-147025.html"
     },
     {
       "from": "/decklists/demon-slayer-red-zenitsu-agatsuma/exburst-nezuko-kamado-deck-demon-slayer-red-zenitsu-agatsuma-144650.html",
@@ -28184,7 +28576,7 @@
     },
     {
       "from": "/decklists/evangelion-purple-evangelion-13.html",
-      "to": "/decklists/shinji-ikari.html"
+      "to": "/decklists/evangelion-proto-type-00.html"
     },
     {
       "from": "/decklists/evangelion-purple-evangelion-13/contender-consensus.html",
@@ -28201,6 +28593,10 @@
     {
       "from": "/decklists/evangelion-purple-evangelion-13/exburst-13-reasons-make-it-26-evangelion-purple-evangelion-13-65849.html",
       "to": "/decklists/evangelion-mark-06-purple/exburst-13-reasons-make-it-26-evangelion-purple-evangelion-13-65849.html"
+    },
+    {
+      "from": "/decklists/evangelion-purple-evangelion-13/exburst-byakuya-wille-evangelion-purple-evangelion-13-147589.html",
+      "to": "/decklists/byakuya-kuchiki-purple/exburst-byakuya-wille-evangelion-purple-evangelion-13-147589.html"
     },
     {
       "from": "/decklists/evangelion-purple-evangelion-13/exburst-colorless-eva-evangelion-purple-evangelion-13-103851.html",
@@ -28235,6 +28631,10 @@
       "to": "/decklists/evangelion-proto-type-00-red/exburst-get-in-the-robot-evangelion-purple-evangelion-13-69376.html"
     },
     {
+      "from": "/decklists/evangelion-purple-evangelion-13/exburst-girls-in-mechs-evangelion-purple-evangelion-13-106912.html",
+      "to": "/decklists/evangelion-test-type-01-spear-of-gaius-purple/exburst-girls-in-mechs-evangelion-purple-evangelion-13-106912.html"
+    },
+    {
       "from": "/decklists/evangelion-purple-evangelion-13/exburst-its-absurd-evangelion-purple-evangelion-13-103426.html",
       "to": "/decklists/shinji-ikari-purple/exburst-its-absurd-evangelion-purple-evangelion-13-103426.html"
     },
@@ -28253,6 +28653,10 @@
     {
       "from": "/decklists/evangelion-purple-evangelion-13/exburst-purple-shinji-evangelion-purple-evangelion-13-60151.html",
       "to": "/decklists/shinji-ikari-purple/exburst-purple-shinji-evangelion-purple-evangelion-13-60151.html"
+    },
+    {
+      "from": "/decklists/evangelion-purple-evangelion-13/exburst-red-asuka-mari-triggerless-evangelion-purple-evangelion-147511.html",
+      "to": "/decklists/asuka-shikinami-langley-red/exburst-red-asuka-mari-triggerless-evangelion-purple-evangelion-147511.html"
     },
     {
       "from": "/decklists/evangelion-purple-evangelion-13/exburst-red-asuka-rei-evangelion-purple-evangelion-13-103677.html",
@@ -28277,6 +28681,10 @@
     {
       "from": "/decklists/evangelion-purple-evangelion-13/exburst-spear-of-muzan-evangelion-purple-evangelion-13-102960.html",
       "to": "/decklists/shinji-ikari-purple/exburst-spear-of-muzan-evangelion-purple-evangelion-13-102960.html"
+    },
+    {
+      "from": "/decklists/evangelion-purple-evangelion-13/exburst-weird-purple-mash-evangelion-purple-evangelion-13-147668.html",
+      "to": "/decklists/shinji-ikari-purple/exburst-weird-purple-mash-evangelion-purple-evangelion-13-147668.html"
     },
     {
       "from": "/decklists/evangelion-purple-evangelion-13/exburst-yellow-purple-eva-evangelion-purple-evangelion-13-103081.html",
@@ -28335,8 +28743,24 @@
       "to": "/decklists/evangelion-proto-type-00-red/tournament-1st-evangelion-purple-evangelion-13-147262.html"
     },
     {
+      "from": "/decklists/evangelion-purple-evangelion-13/tournament-1st-evangelion-purple-evangelion-13-147683.html",
+      "to": "/decklists/evangelion-proto-type-00-red/tournament-1st-evangelion-purple-evangelion-13-147683.html"
+    },
+    {
       "from": "/decklists/evangelion-purple-evangelion-13/tournament-2nd-evangelion-purple-evangelion-13-147093.html",
       "to": "/decklists/shinji-ikari-purple/tournament-2nd-evangelion-purple-evangelion-13-147093.html"
+    },
+    {
+      "from": "/decklists/evangelion-purple-evangelion-13/tournament-3rd-evangelion-purple-evangelion-13-147713.html",
+      "to": "/decklists/evangelion-proto-type-00-red/tournament-3rd-evangelion-purple-evangelion-13-147713.html"
+    },
+    {
+      "from": "/decklists/evangelion-purple-evangelion-13/tournament-7th-evangelion-purple-evangelion-13-147731.html",
+      "to": "/decklists/evangelion-proto-type-00-red/tournament-7th-evangelion-purple-evangelion-13-147731.html"
+    },
+    {
+      "from": "/decklists/evangelion-purple-evangelion-13/tournament-8th-evangelion-purple-evangelion-13-147678.html",
+      "to": "/decklists/mari-makinami-illustrious-yellow/tournament-8th-evangelion-purple-evangelion-13-147678.html"
     },
     {
       "from": "/decklists/evangelion-purple-evangelion-13/tournament-9th-evangelion-purple-evangelion-13-146533.html",
@@ -32063,6 +32487,10 @@
       "to": "/decklists/roy-mustang-blue/contender-consensus.html"
     },
     {
+      "from": "/decklists/fullmetal-alchemist-blue-roy-mustang/exburst-2016-chino-hills-fullmetal-alchemist-blue-roy-mustang-80421.html",
+      "to": "/decklists/edward-elric-yellow/exburst-2016-chino-hills-fullmetal-alchemist-blue-roy-mustang-80421.html"
+    },
+    {
       "from": "/decklists/fullmetal-alchemist-blue-roy-mustang/exburst-4-drop-roy-fullmetal-alchemist-blue-roy-mustang-141948.html",
       "to": "/decklists/roy-mustang-blue/exburst-4-drop-roy-fullmetal-alchemist-blue-roy-mustang-141948.html"
     },
@@ -32211,6 +32639,10 @@
       "to": "/decklists/riza-hawkeye-blue/exburst-riza-hawkeye-deck-fullmetal-alchemist-blue-roy-mustang-145640.html"
     },
     {
+      "from": "/decklists/fullmetal-alchemist-blue-roy-mustang/exburst-riza-hawkeye-deck-fullmetal-alchemist-blue-roy-mustang-147770.html",
+      "to": "/decklists/roy-mustang-blue/exburst-riza-hawkeye-deck-fullmetal-alchemist-blue-roy-mustang-147770.html"
+    },
+    {
       "from": "/decklists/fullmetal-alchemist-blue-roy-mustang/exburst-roy-mustang-tempo-fullmetal-alchemist-blue-roy-mustang-146786.html",
       "to": "/decklists/roy-mustang-blue/exburst-roy-mustang-tempo-fullmetal-alchemist-blue-roy-mustang-146786.html"
     },
@@ -32289,6 +32721,10 @@
     {
       "from": "/decklists/fullmetal-alchemist-blue-roy-mustang/official-4th-place-fullmetal-alchemist-blue-roy-mustang-wictpv.html",
       "to": "/decklists/roy-mustang-blue/official-4th-place-fullmetal-alchemist-blue-roy-mustang-wictpv.html"
+    },
+    {
+      "from": "/decklists/fullmetal-alchemist-blue-roy-mustang/tournament-3rd-fullmetal-alchemist-blue-roy-mustang-147675.html",
+      "to": "/decklists/envy-purple/tournament-3rd-fullmetal-alchemist-blue-roy-mustang-147675.html"
     },
     {
       "from": "/decklists/fullmetal-alchemist-blue-roy-mustang/tournament-4th-fullmetal-alchemist-blue-roy-mustang-141770.html",
@@ -33851,6 +34287,10 @@
       "to": "/decklists/gon-freecss-blue/exburst-blue-greed-island-updated-hunter-x-hunter-yellow-hisoka-103935.html"
     },
     {
+      "from": "/decklists/hunter-x-hunter-yellow-hisoka/exburst-bomber-hunter-x-hunter-yellow-hisoka-147732.html",
+      "to": "/decklists/genthru-blue/exburst-bomber-hunter-x-hunter-yellow-hisoka-147732.html"
+    },
+    {
       "from": "/decklists/hunter-x-hunter-yellow-hisoka/exburst-chrollo-hunter-x-hunter-yellow-hisoka-144757.html",
       "to": "/decklists/chrollo-purple/exburst-chrollo-hunter-x-hunter-yellow-hisoka-144757.html"
     },
@@ -33903,6 +34343,10 @@
       "to": "/decklists/kurapika-green/exburst-green-kurapika-hunter-x-hunter-yellow-hisoka-102968.html"
     },
     {
+      "from": "/decklists/hunter-x-hunter-yellow-hisoka/exburst-hh-hunter-x-hunter-yellow-hisoka-147265.html",
+      "to": "/decklists/kurapika-green/exburst-hh-hunter-x-hunter-yellow-hisoka-147265.html"
+    },
+    {
       "from": "/decklists/hunter-x-hunter-yellow-hisoka/exburst-hisoka-deck-hunter-x-hunter-yellow-hisoka-103204.html",
       "to": "/decklists/hisoka-yellow/exburst-hisoka-deck-hunter-x-hunter-yellow-hisoka-103204.html"
     },
@@ -33917,6 +34361,10 @@
     {
       "from": "/decklists/hunter-x-hunter-yellow-hisoka/exburst-illumi-deck-hunter-x-hunter-yellow-hisoka-143917.html",
       "to": "/decklists/illumi-purple/exburst-illumi-deck-hunter-x-hunter-yellow-hisoka-143917.html"
+    },
+    {
+      "from": "/decklists/hunter-x-hunter-yellow-hisoka/exburst-illumi-deck-hunter-x-hunter-yellow-hisoka-147743.html",
+      "to": "/decklists/illumi-purple/exburst-illumi-deck-hunter-x-hunter-yellow-hisoka-147743.html"
     },
     {
       "from": "/decklists/hunter-x-hunter-yellow-hisoka/exburst-kura-green-hunter-x-hunter-yellow-hisoka-93519.html",
@@ -33941,6 +34389,10 @@
     {
       "from": "/decklists/hunter-x-hunter-yellow-hisoka/exburst-kurapika-hunter-x-hunter-yellow-hisoka-143249.html",
       "to": "/decklists/kurapika-green/exburst-kurapika-hunter-x-hunter-yellow-hisoka-143249.html"
+    },
+    {
+      "from": "/decklists/hunter-x-hunter-yellow-hisoka/exburst-kurapika-hunter-x-hunter-yellow-hisoka-14474.html",
+      "to": "/decklists/kurapika-green/exburst-kurapika-hunter-x-hunter-yellow-hisoka-14474.html"
     },
     {
       "from": "/decklists/hunter-x-hunter-yellow-hisoka/exburst-kurapika-hunter-x-hunter-yellow-hisoka-70381.html",
@@ -34317,6 +34769,10 @@
     {
       "from": "/decklists/iys-inuyasha/exburst-inuyasha-deck-iys-inuyasha-145726.html",
       "to": "/decklists/inuyasha-red/exburst-inuyasha-deck-iys-inuyasha-145726.html"
+    },
+    {
+      "from": "/decklists/iys-inuyasha/exburst-inuyasha-deck-iys-inuyasha-147769.html",
+      "to": "/decklists/inuyasha-red/exburst-inuyasha-deck-iys-inuyasha-147769.html"
     },
     {
       "from": "/decklists/iys-inuyasha/exburst-inuyasha-friends-iys-inuyasha-118695.html",
@@ -34793,6 +35249,10 @@
     {
       "from": "/decklists/iys-inuyasha/tournament-1st-iys-inuyasha-137347.html",
       "to": "/decklists/inuyasha-red/tournament-1st-iys-inuyasha-137347.html"
+    },
+    {
+      "from": "/decklists/iys-inuyasha/tournament-1st-iys-inuyasha-147673.html",
+      "to": "/decklists/inuyasha-red/tournament-1st-iys-inuyasha-147673.html"
     },
     {
       "from": "/decklists/iys-inuyasha/tournament-1st-place-iys-inuyasha-118706.html",
@@ -35419,6 +35879,10 @@
       "to": "/decklists/inuyasha-red/exburst-red-inuyasha-inuyasha-red-inuyasha-144986.html"
     },
     {
+      "from": "/decklists/iys-red-inuyasha/tournament-2nd-inuyasha-red-inuyasha-147692.html",
+      "to": "/decklists/inuyasha-red/tournament-2nd-inuyasha-red-inuyasha-147692.html"
+    },
+    {
       "from": "/decklists/iys-red-inuyasha/tournament-8th-inuyasha-red-inuyasha-141750.html",
       "to": "/decklists/inuyasha-red/tournament-8th-inuyasha-red-inuyasha-141750.html"
     },
@@ -36041,6 +36505,10 @@
     {
       "from": "/decklists/iys-sesshomaru/exburst-sesshomaru-deck-iys-sesshomaru-142451.html",
       "to": "/decklists/sesshomaru-purple/exburst-sesshomaru-deck-iys-sesshomaru-142451.html"
+    },
+    {
+      "from": "/decklists/iys-sesshomaru/exburst-sesshomaru-deck-iys-sesshomaru-147652.html",
+      "to": "/decklists/sesshomaru-purple/exburst-sesshomaru-deck-iys-sesshomaru-147652.html"
     },
     {
       "from": "/decklists/iys-sesshomaru/exburst-sesshomaru-deck-wip-iys-sesshomaru-118637.html",
@@ -37699,6 +38167,10 @@
       "to": "/decklists/mahito-purple/exburst-mahito-overdrive-jujutsu-kaisen-blue-sukuna-145214.html"
     },
     {
+      "from": "/decklists/jujutsu-kaisen-blue-sukuna/exburst-maki-zen-in-deck-jujutsu-kaisen-blue-sukuna-147203.html",
+      "to": "/decklists/sukuna-blue/exburst-maki-zen-in-deck-jujutsu-kaisen-blue-sukuna-147203.html"
+    },
+    {
       "from": "/decklists/jujutsu-kaisen-blue-sukuna/exburst-malaysia-jujutsu-kaisen-blue-sukuna-145302.html",
       "to": "/decklists/kento-nanami-blue/exburst-malaysia-jujutsu-kaisen-blue-sukuna-145302.html"
     },
@@ -37717,6 +38189,10 @@
     {
       "from": "/decklists/jujutsu-kaisen-blue-sukuna/exburst-megumi-fushiguro-deck-jujutsu-kaisen-blue-sukuna-90899.html",
       "to": "/decklists/megumi-fushiguro-yellow/exburst-megumi-fushiguro-deck-jujutsu-kaisen-blue-sukuna-90899.html"
+    },
+    {
+      "from": "/decklists/jujutsu-kaisen-blue-sukuna/exburst-megumi-fushiguro-deck-jujutsu-kaisen-blue-sukuna-91794.html",
+      "to": "/decklists/megumi-fushiguro-yellow/exburst-megumi-fushiguro-deck-jujutsu-kaisen-blue-sukuna-91794.html"
     },
     {
       "from": "/decklists/jujutsu-kaisen-blue-sukuna/exburst-millkuna-jujutsu-kaisen-blue-sukuna-103024.html",
@@ -37753,6 +38229,10 @@
     {
       "from": "/decklists/jujutsu-kaisen-blue-sukuna/exburst-nanami-onli-jujutsu-kaisen-blue-sukuna-145218.html",
       "to": "/decklists/kento-nanami-blue/exburst-nanami-onli-jujutsu-kaisen-blue-sukuna-145218.html"
+    },
+    {
+      "from": "/decklists/jujutsu-kaisen-blue-sukuna/exburst-nanami-pure-jujutsu-kaisen-blue-sukuna-74213.html",
+      "to": "/decklists/kento-nanami-blue/exburst-nanami-pure-jujutsu-kaisen-blue-sukuna-74213.html"
     },
     {
       "from": "/decklists/jujutsu-kaisen-blue-sukuna/exburst-nanamill-jujutsu-kaisen-blue-sukuna-103700.html",
@@ -37891,6 +38371,10 @@
       "to": "/decklists/megumi-fushiguro-yellow/exburst-shadow-army-jujutsu-kaisen-blue-sukuna-145519.html"
     },
     {
+      "from": "/decklists/jujutsu-kaisen-blue-sukuna/exburst-shadow-puppets-jujutsu-kaisen-blue-sukuna-106919.html",
+      "to": "/decklists/megumi-fushiguro-yellow/exburst-shadow-puppets-jujutsu-kaisen-blue-sukuna-106919.html"
+    },
+    {
       "from": "/decklists/jujutsu-kaisen-blue-sukuna/exburst-shibuya-enemies-jujutsu-kaisen-blue-sukuna-142865.html",
       "to": "/decklists/mahito-purple/exburst-shibuya-enemies-jujutsu-kaisen-blue-sukuna-142865.html"
     },
@@ -37995,6 +38479,10 @@
       "to": "/decklists/yuji-itadori-red/exburst-the-shibuya-incident-jujutsu-kaisen-blue-sukuna-145327.html"
     },
     {
+      "from": "/decklists/jujutsu-kaisen-blue-sukuna/exburst-they-really-hate-you-bro-jujutsu-kaisen-blue-sukuna-93292.html",
+      "to": "/decklists/aoi-todo-purple/exburst-they-really-hate-you-bro-jujutsu-kaisen-blue-sukuna-93292.html"
+    },
+    {
       "from": "/decklists/jujutsu-kaisen-blue-sukuna/exburst-to-go-jujutsu-kaisen-blue-sukuna-145521.html",
       "to": "/decklists/satoru-gojo-yellow/exburst-to-go-jujutsu-kaisen-blue-sukuna-145521.html"
     },
@@ -38011,6 +38499,10 @@
       "to": "/decklists/kasumi-miwa-purple/exburst-ultrakill-jujutsu-kaisen-blue-sukuna-144338.html"
     },
     {
+      "from": "/decklists/jujutsu-kaisen-blue-sukuna/exburst-vincent-s-megumi-deck-jujutsu-kaisen-blue-sukuna-147661.html",
+      "to": "/decklists/megumi-fushiguro-yellow/exburst-vincent-s-megumi-deck-jujutsu-kaisen-blue-sukuna-147661.html"
+    },
+    {
       "from": "/decklists/jujutsu-kaisen-blue-sukuna/exburst-we-have-to-save-gojo-jujutsu-kaisen-blue-sukuna-144899.html",
       "to": "/decklists/nobara-kugisaki-red/exburst-we-have-to-save-gojo-jujutsu-kaisen-blue-sukuna-144899.html"
     },
@@ -38021,6 +38513,10 @@
     {
       "from": "/decklists/jujutsu-kaisen-blue-sukuna/exburst-yellow-megumi-fushiguro-deck-jujutsu-kaisen-blue-sukuna-88972.html",
       "to": "/decklists/megumi-fushiguro-yellow/exburst-yellow-megumi-fushiguro-deck-jujutsu-kaisen-blue-sukuna-88972.html"
+    },
+    {
+      "from": "/decklists/jujutsu-kaisen-blue-sukuna/exburst-yellow-megumi-nobara-shikigami-rest-rush-jujutsu-kaisen-119516.html",
+      "to": "/decklists/megumi-fushiguro-yellow/exburst-yellow-megumi-nobara-shikigami-rest-rush-jujutsu-kaisen-119516.html"
     },
     {
       "from": "/decklists/jujutsu-kaisen-blue-sukuna/exburst-yellow-nobara-deck-jujutsu-kaisen-blue-sukuna-88973.html",
@@ -41036,7 +41532,7 @@
     },
     {
       "from": "/decklists/kagurabachi-purple-iori-samura/contender-consensus.html",
-      "to": "/decklists/chihiro-rokuhira-purple/contender-consensus.html"
+      "to": "/decklists/iori-samura-purple/contender-consensus.html"
     },
     {
       "from": "/decklists/kagurabachi-purple-iori-samura/event-3rd-kagurabachi-purple-iori-samura-62157.html",
@@ -41143,6 +41639,10 @@
       "to": "/decklists/genichi-sojo-purple/exburst-genichi-sojo-kagurabachi-purple-iori-samura-143987.html"
     },
     {
+      "from": "/decklists/kagurabachi-purple-iori-samura/exburst-get-enten-kuro-d-kagurabachi-purple-iori-samura-147290.html",
+      "to": "/decklists/chihiro-rokuhira-red/exburst-get-enten-kuro-d-kagurabachi-purple-iori-samura-147290.html"
+    },
+    {
       "from": "/decklists/kagurabachi-purple-iori-samura/exburst-gojo-on-meth-kagurabachi-purple-iori-samura-142037.html",
       "to": "/decklists/genichi-sojo-purple/exburst-gojo-on-meth-kagurabachi-purple-iori-samura-142037.html"
     },
@@ -41167,6 +41667,10 @@
       "to": "/decklists/genichi-sojo-purple/exburst-i-3-cloud-gouger-kagurabachi-purple-iori-samura-142501.html"
     },
     {
+      "from": "/decklists/kagurabachi-purple-iori-samura/exburst-i-3-katana-kagurabachi-purple-iori-samura-147516.html",
+      "to": "/decklists/chihiro-rokuhira-purple/exburst-i-3-katana-kagurabachi-purple-iori-samura-147516.html"
+    },
+    {
       "from": "/decklists/kagurabachi-purple-iori-samura/exburst-iai-kagurabachi-purple-iori-samura-145266.html",
       "to": "/decklists/iori-samura-purple/exburst-iai-kagurabachi-purple-iori-samura-145266.html"
     },
@@ -41185,6 +41689,10 @@
     {
       "from": "/decklists/kagurabachi-purple-iori-samura/exburst-iai-white-purity-style-kagurabachi-purple-iori-samura-145182.html",
       "to": "/decklists/iori-samura-purple/exburst-iai-white-purity-style-kagurabachi-purple-iori-samura-145182.html"
+    },
+    {
+      "from": "/decklists/kagurabachi-purple-iori-samura/exburst-iai-white-purity-style-kagurabachi-purple-iori-samura-147075.html",
+      "to": "/decklists/iori-samura-purple/exburst-iai-white-purity-style-kagurabachi-purple-iori-samura-147075.html"
     },
     {
       "from": "/decklists/kagurabachi-purple-iori-samura/exburst-ishowkfc-kagurabachi-purple-iori-samura-142446.html",
@@ -41209,6 +41717,14 @@
     {
       "from": "/decklists/kagurabachi-purple-iori-samura/exburst-kyora-kagurabachi-purple-iori-samura-74738.html",
       "to": "/decklists/chihiro-rokuhira-purple/exburst-kyora-kagurabachi-purple-iori-samura-74738.html"
+    },
+    {
+      "from": "/decklists/kagurabachi-purple-iori-samura/exburst-kyora-sneak-kagurabachi-purple-iori-samura-147553.html",
+      "to": "/decklists/chihiro-rokuhira-purple/exburst-kyora-sneak-kagurabachi-purple-iori-samura-147553.html"
+    },
+    {
+      "from": "/decklists/kagurabachi-purple-iori-samura/exburst-nah-i-d-proceed-kagurabachi-purple-iori-samura-86055.html",
+      "to": "/decklists/genichi-sojo-purple/exburst-nah-i-d-proceed-kagurabachi-purple-iori-samura-86055.html"
     },
     {
       "from": "/decklists/kagurabachi-purple-iori-samura/exburst-prime-time-enten-kuro-kagurabachi-purple-iori-samura-139699.html",
@@ -41255,12 +41771,20 @@
       "to": "/decklists/chihiro-rokuhira-red/exburst-red-reaper-kagurabachi-purple-iori-samura-102468.html"
     },
     {
+      "from": "/decklists/kagurabachi-purple-iori-samura/exburst-sojo-kyoura-kagurabachi-purple-iori-samura-71381.html",
+      "to": "/decklists/genichi-sojo-purple/exburst-sojo-kyoura-kagurabachi-purple-iori-samura-71381.html"
+    },
+    {
       "from": "/decklists/kagurabachi-purple-iori-samura/exburst-student-of-freedom-kagurabachi-purple-iori-samura-147421.html",
       "to": "/decklists/hiruhiko-purple/exburst-student-of-freedom-kagurabachi-purple-iori-samura-147421.html"
     },
     {
       "from": "/decklists/kagurabachi-purple-iori-samura/exburst-team-kagurabachi-kagurabachi-purple-iori-samura-142504.html",
       "to": "/decklists/chihiro-rokuhira-red/exburst-team-kagurabachi-kagurabachi-purple-iori-samura-142504.html"
+    },
+    {
+      "from": "/decklists/kagurabachi-purple-iori-samura/exburst-temp-chihiro-kagurabachi-purple-iori-samura-131107.html",
+      "to": "/decklists/chihiro-rokuhira-red/exburst-temp-chihiro-kagurabachi-purple-iori-samura-131107.html"
     },
     {
       "from": "/decklists/kagurabachi-purple-iori-samura/exburst-the-auction-will-proceed-kagurabachi-purple-iori-samura-67789.html",
@@ -41281,6 +41805,10 @@
     {
       "from": "/decklists/kagurabachi-purple-iori-samura/exburst-wielder-of-enten-kagurabachi-purple-iori-samura-145185.html",
       "to": "/decklists/chihiro-rokuhira-red/exburst-wielder-of-enten-kagurabachi-purple-iori-samura-145185.html"
+    },
+    {
+      "from": "/decklists/kagurabachi-purple-iori-samura/exburst-wielder-of-enten-kagurabachi-purple-iori-samura-147077.html",
+      "to": "/decklists/chihiro-rokuhira-red/exburst-wielder-of-enten-kagurabachi-purple-iori-samura-147077.html"
     },
     {
       "from": "/decklists/kagurabachi-purple-iori-samura/official-2nd-place-kagurabachi-purple-iori-samura-jmixfy.html",
@@ -41329,6 +41857,10 @@
     {
       "from": "/decklists/kagurabachi-purple-iori-samura/tournament-7th-kagurabachi-purple-iori-samura-144747.html",
       "to": "/decklists/chihiro-rokuhira-red/tournament-7th-kagurabachi-purple-iori-samura-144747.html"
+    },
+    {
+      "from": "/decklists/kagurabachi-purple-iori-samura/tournament-7th-kagurabachi-purple-iori-samura-147550.html",
+      "to": "/decklists/chihiro-rokuhira-red/tournament-7th-kagurabachi-purple-iori-samura-147550.html"
     },
     {
       "from": "/decklists/kagurabachi-purple-iori-samura/web-kagurabachi-purple-iori-samura-9-6-top-union-arena-decks-from-the-.html",
@@ -41425,6 +41957,10 @@
     {
       "from": "/decklists/kagurabachi-red-chihiro-rokuhira/event-6th-kagurabachi-red-chihiro-rokuhira-61802.html",
       "to": "/decklists/chihiro-rokuhira-red/event-6th-kagurabachi-red-chihiro-rokuhira-61802.html"
+    },
+    {
+      "from": "/decklists/kagurabachi-red-chihiro-rokuhira/event-7th-kagurabachi-red-chihiro-rokuhira-1818176.html",
+      "to": "/decklists/chihiro-rokuhira-red/event-7th-kagurabachi-red-chihiro-rokuhira-1818176.html"
     },
     {
       "from": "/decklists/kagurabachi-red-chihiro-rokuhira/event-7th-kagurabachi-red-chihiro-rokuhira-61846.html",
@@ -42495,6 +43031,10 @@
       "to": "/decklists/kikoru-shinomiya-yellow/exburst-kikoru-shinomiya-swarm-kikoru-shinomiya-142201.html"
     },
     {
+      "from": "/decklists/kikoru-shinomiya/exburst-make-you-proud-daddy-kikoru-shinomiya-106921.html",
+      "to": "/decklists/kikoru-shinomiya-yellow/exburst-make-you-proud-daddy-kikoru-shinomiya-106921.html"
+    },
+    {
       "from": "/decklists/kikoru-shinomiya/exburst-reno-kikoru-kikoru-shinomiya-103198.html",
       "to": "/decklists/kikoru-shinomiya-yellow/exburst-reno-kikoru-kikoru-shinomiya-103198.html"
     },
@@ -42575,6 +43115,14 @@
       "to": "/decklists/mina-ashiro-yellow/exburst-hit-the-hay-fast-aslepp-dream-a-dream-you-little-bleep-126161.html"
     },
     {
+      "from": "/decklists/mina-ashiro/exburst-kaiju-no-8-yellow-mina-ashiro-deck-mina-ashiro-147748.html",
+      "to": "/decklists/mina-ashiro-yellow/exburst-kaiju-no-8-yellow-mina-ashiro-deck-mina-ashiro-147748.html"
+    },
+    {
+      "from": "/decklists/mina-ashiro/exburst-kaiju8-mina-ashiro-65904.html",
+      "to": "/decklists/kaiju-no-8-green/exburst-kaiju8-mina-ashiro-65904.html"
+    },
+    {
       "from": "/decklists/mina-ashiro/exburst-mina-ashiro-deck-mina-ashiro-103042.html",
       "to": "/decklists/mina-ashiro-yellow/exburst-mina-ashiro-deck-mina-ashiro-103042.html"
     },
@@ -42603,6 +43151,10 @@
       "to": "/decklists/mina-ashiro-yellow/exburst-mina-kikoru-reno-mina-ashiro-142837.html"
     },
     {
+      "from": "/decklists/mina-ashiro/exburst-mina-mina-ashiro-147187.html",
+      "to": "/decklists/mina-ashiro-yellow/exburst-mina-mina-ashiro-147187.html"
+    },
+    {
       "from": "/decklists/mina-ashiro/exburst-mina-reno-hoshina-mina-ashiro-53822.html",
       "to": "/decklists/mina-ashiro-yellow/exburst-mina-reno-hoshina-mina-ashiro-53822.html"
     },
@@ -42625,6 +43177,10 @@
     {
       "from": "/decklists/mina-ashiro/exburst-yellow-mina-mina-ashiro-145634.html",
       "to": "/decklists/mina-ashiro-yellow/exburst-yellow-mina-mina-ashiro-145634.html"
+    },
+    {
+      "from": "/decklists/mina-ashiro/tournament-5th-mina-ashiro-147694.html",
+      "to": "/decklists/mina-ashiro-yellow/tournament-5th-mina-ashiro-147694.html"
     },
     {
       "from": "/decklists/my-hero-academia-all-for-one.html",
@@ -42667,6 +43223,10 @@
       "to": "/decklists/eijiro-kirishima-red/exburst-let-s-start-a-riot-my-hero-academia-eijiro-kirishima-147016.html"
     },
     {
+      "from": "/decklists/my-hero-academia-eijiro-kirishima/exburst-plus-ultra-my-hero-academia-eijiro-kirishima-147211.html",
+      "to": "/decklists/eijiro-kirishima-red/exburst-plus-ultra-my-hero-academia-eijiro-kirishima-147211.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-eijiro-kirishima/exburst-red-rest-my-hero-academia-eijiro-kirishima-146357.html",
       "to": "/decklists/eijiro-kirishima-red/exburst-red-rest-my-hero-academia-eijiro-kirishima-146357.html"
     },
@@ -42679,8 +43239,16 @@
       "to": "/decklists/eijiro-kirishima-red/exburst-tough-guys-my-hero-academia-eijiro-kirishima-146042.html"
     },
     {
+      "from": "/decklists/my-hero-academia-eijiro-kirishima/exburst-unbreakable-my-hero-academia-eijiro-kirishima-147064.html",
+      "to": "/decklists/eijiro-kirishima-red/exburst-unbreakable-my-hero-academia-eijiro-kirishima-147064.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-hawks.html",
       "to": "/decklists/mirko.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-hawks/exburst-a-my-hero-academia-hawks-147131.html",
+      "to": "/decklists/mirko-red/exburst-a-my-hero-academia-hawks-147131.html"
     },
     {
       "from": "/decklists/my-hero-academia-hawks/exburst-bird-bunny-my-hero-academia-hawks-146485.html",
@@ -42695,8 +43263,16 @@
       "to": "/decklists/hawks-red/exburst-endeavor-deck-my-hero-academia-hawks-146656.html"
     },
     {
+      "from": "/decklists/my-hero-academia-hawks/exburst-endeavor-deck-my-hero-academia-hawks-147248.html",
+      "to": "/decklists/hawks-red/exburst-endeavor-deck-my-hero-academia-hawks-147248.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-hawks/exburst-fire-time-with-bunny-lady-my-hero-academia-hawks-146685.html",
       "to": "/decklists/mirko-red/exburst-fire-time-with-bunny-lady-my-hero-academia-hawks-146685.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-hawks/exburst-hawk-mirko-my-hero-academia-hawks-147623.html",
+      "to": "/decklists/mirko-red/exburst-hawk-mirko-my-hero-academia-hawks-147623.html"
     },
     {
       "from": "/decklists/my-hero-academia-hawks/exburst-hawkmane-my-hero-academia-hawks-146927.html",
@@ -42771,8 +43347,16 @@
       "to": "/decklists/hawks-red/exburst-pro-heros-my-hero-academia-hawks-147344.html"
     },
     {
+      "from": "/decklists/my-hero-academia-hawks/exburst-project-mirko-my-hero-academia-hawks-147741.html",
+      "to": "/decklists/mirko-red/exburst-project-mirko-my-hero-academia-hawks-147741.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-hawks/exburst-red-hawks-mirko-my-hero-academia-hawks-147004.html",
       "to": "/decklists/mirko-red/exburst-red-hawks-mirko-my-hero-academia-hawks-147004.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-hawks/exburst-sauce-mirko-my-hero-academia-hawks-147266.html",
+      "to": "/decklists/mirko-red/exburst-sauce-mirko-my-hero-academia-hawks-147266.html"
     },
     {
       "from": "/decklists/my-hero-academia-hawks/exburst-x8-attack-mayhem-my-hero-academia-hawks-146520.html",
@@ -42785,6 +43369,10 @@
     {
       "from": "/decklists/my-hero-academia-himiko-toga/exburst-afo-nagant-my-hero-academia-himiko-toga-146337.html",
       "to": "/decklists/himiko-toga-purple/exburst-afo-nagant-my-hero-academia-himiko-toga-146337.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-himiko-toga/exburst-afo-straight-nagant-my-hero-academia-himiko-toga-147298.html",
+      "to": "/decklists/himiko-toga-purple/exburst-afo-straight-nagant-my-hero-academia-himiko-toga-147298.html"
     },
     {
       "from": "/decklists/my-hero-academia-himiko-toga/exburst-all-for-one-my-hero-academia-himiko-toga-146360.html",
@@ -42817,6 +43405,10 @@
     {
       "from": "/decklists/my-hero-academia-himiko-toga/exburst-sad-man-s-parade-my-hero-academia-himiko-toga-147396.html",
       "to": "/decklists/himiko-toga-purple/exburst-sad-man-s-parade-my-hero-academia-himiko-toga-147396.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-himiko-toga/exburst-shigaraki-lady-nagant-my-hero-academia-himiko-toga-147212.html",
+      "to": "/decklists/himiko-toga-purple/exburst-shigaraki-lady-nagant-my-hero-academia-himiko-toga-147212.html"
     },
     {
       "from": "/decklists/my-hero-academia-himiko-toga/exburst-shiggy-toga-my-hero-academia-himiko-toga-146447.html",
@@ -42899,6 +43491,10 @@
       "to": "/decklists/all-might-green/exburst-all-might-deck-my-hero-academia-izuku-midoriya-146891.html"
     },
     {
+      "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-all-might-deck-my-hero-academia-izuku-midoriya-147175.html",
+      "to": "/decklists/all-might-green/exburst-all-might-deck-my-hero-academia-izuku-midoriya-147175.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-all-might-deck-my-hero-academia-izuku-midoriya-147318.html",
       "to": "/decklists/all-might-green/exburst-all-might-deck-my-hero-academia-izuku-midoriya-147318.html"
     },
@@ -42947,6 +43543,14 @@
       "to": "/decklists/izuku-midoriya-yellow/exburst-dark-deku-my-hero-academia-izuku-midoriya-146211.html"
     },
     {
+      "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-dark-deku-my-hero-academia-izuku-midoriya-147250.html",
+      "to": "/decklists/izuku-midoriya-yellow/exburst-dark-deku-my-hero-academia-izuku-midoriya-147250.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-deku-and-friends-my-hero-academia-izuku-midoriya-147245.html",
+      "to": "/decklists/izuku-midoriya-green/exburst-deku-and-friends-my-hero-academia-izuku-midoriya-147245.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-deku-deck-my-hero-academia-izuku-midoriya-146757.html",
       "to": "/decklists/izuku-midoriya-yellow/exburst-deku-deck-my-hero-academia-izuku-midoriya-146757.html"
     },
@@ -42987,6 +43591,10 @@
       "to": "/decklists/all-might-green/exburst-detroit-smash-my-hero-academia-izuku-midoriya-145973.html"
     },
     {
+      "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-did-someone-say-street-my-hero-academia-izuku-midoriya-147071.html",
+      "to": "/decklists/izuku-midoriya-yellow/exburst-did-someone-say-street-my-hero-academia-izuku-midoriya-147071.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-emo-deku-my-hero-academia-izuku-midoriya-145993.html",
       "to": "/decklists/izuku-midoriya-yellow/exburst-emo-deku-my-hero-academia-izuku-midoriya-145993.html"
     },
@@ -42999,8 +43607,16 @@
       "to": "/decklists/izuku-midoriya-yellow/exburst-emo-deku-my-hero-academia-izuku-midoriya-146892.html"
     },
     {
+      "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-emo-deku-my-hero-academia-izuku-midoriya-147636.html",
+      "to": "/decklists/izuku-midoriya-yellow/exburst-emo-deku-my-hero-academia-izuku-midoriya-147636.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-faux-100-manchester-smash-squad-my-hero-academia-izuku--146582.html",
       "to": "/decklists/izuku-midoriya-yellow/exburst-faux-100-manchester-smash-squad-my-hero-academia-izuku-146582.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-froppy-my-hero-academia-izuku-midoriya-147645.html",
+      "to": "/decklists/izuku-midoriya-green/exburst-froppy-my-hero-academia-izuku-midoriya-147645.html"
     },
     {
       "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-green-1-a-my-hero-academia-izuku-midoriya-147010.html",
@@ -43103,8 +43719,24 @@
       "to": "/decklists/izuku-midoriya-green/exburst-izuku-midoriya-deck-my-hero-academia-izuku-midoriya-146816.html"
     },
     {
+      "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-izuku-midoriya-deck-my-hero-academia-izuku-midoriya-147289.html",
+      "to": "/decklists/izuku-midoriya-yellow/exburst-izuku-midoriya-deck-my-hero-academia-izuku-midoriya-147289.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-izuku-midoriya-deck-my-hero-academia-izuku-midoriya-147394.html",
       "to": "/decklists/izuku-midoriya-green/exburst-izuku-midoriya-deck-my-hero-academia-izuku-midoriya-147394.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-izuku-midoriya-deck-my-hero-academia-izuku-midoriya-147602.html",
+      "to": "/decklists/izuku-midoriya-yellow/exburst-izuku-midoriya-deck-my-hero-academia-izuku-midoriya-147602.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-izuku-midoriya-deck-my-hero-academia-izuku-midoriya-147610.html",
+      "to": "/decklists/izuku-midoriya-yellow/exburst-izuku-midoriya-deck-my-hero-academia-izuku-midoriya-147610.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-izuku-midoriya-deck-my-hero-academia-izuku-midoriya-147646.html",
+      "to": "/decklists/izuku-midoriya-yellow/exburst-izuku-midoriya-deck-my-hero-academia-izuku-midoriya-147646.html"
     },
     {
       "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-izuku-midoriya-rushdown-my-hero-academia-izuku-midoriya-146313.html",
@@ -43187,6 +43819,10 @@
       "to": "/decklists/izuku-midoriya-yellow/exburst-onlyforall-my-hero-academia-izuku-midoriya-147351.html"
     },
     {
+      "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-open-ip-bouncy-bouncy-my-hero-academia-izuku-midoriya-147035.html",
+      "to": "/decklists/rimuru-green/exburst-open-ip-bouncy-bouncy-my-hero-academia-izuku-midoriya-147035.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-operation-all-might-my-hero-academia-izuku-midoriya-147434.html",
       "to": "/decklists/izuku-midoriya-yellow/exburst-operation-all-might-my-hero-academia-izuku-midoriya-147434.html"
     },
@@ -43205,6 +43841,10 @@
     {
       "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-plus-ultra-my-hero-academia-izuku-midoriya-146432.html",
       "to": "/decklists/mirio-togata-green/exburst-plus-ultra-my-hero-academia-izuku-midoriya-146432.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-plus-ultra-my-hero-academia-izuku-midoriya-147593.html",
+      "to": "/decklists/izuku-midoriya-green/exburst-plus-ultra-my-hero-academia-izuku-midoriya-147593.html"
     },
     {
       "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-power-of-one-for-all-vigilante-deku-deck-my-hero-academ-145891.html",
@@ -43237,6 +43877,10 @@
     {
       "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-vigilante-deku-my-hero-academia-izuku-midoriya-146356.html",
       "to": "/decklists/izuku-midoriya-yellow/exburst-vigilante-deku-my-hero-academia-izuku-midoriya-146356.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-vigilante-deku-my-hero-academia-izuku-midoriya-147585.html",
+      "to": "/decklists/izuku-midoriya-yellow/exburst-vigilante-deku-my-hero-academia-izuku-midoriya-147585.html"
     },
     {
       "from": "/decklists/my-hero-academia-izuku-midoriya/exburst-vigilante-deku-one-for-all-my-hero-academia-izuku-midor-145984.html",
@@ -43281,6 +43925,10 @@
     {
       "from": "/decklists/my-hero-academia-katsuki-bakugo/exburst-bakugo-1-0-my-hero-academia-katsuki-bakugo-146841.html",
       "to": "/decklists/eijiro-kirishima-red/exburst-bakugo-1-0-my-hero-academia-katsuki-bakugo-146841.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-katsuki-bakugo/exburst-bakugo-kirishima-my-hero-academia-katsuki-bakugo-147619.html",
+      "to": "/decklists/eijiro-kirishima-red/exburst-bakugo-kirishima-my-hero-academia-katsuki-bakugo-147619.html"
     },
     {
       "from": "/decklists/my-hero-academia-katsuki-bakugo/exburst-bakugo-my-hero-academia-katsuki-bakugo-146035.html",
@@ -43335,6 +43983,14 @@
       "to": "/decklists/katsuki-bakugo-red/exburst-eijiro-kirishima-deck-my-hero-academia-katsuki-bakugo-146932.html"
     },
     {
+      "from": "/decklists/my-hero-academia-katsuki-bakugo/exburst-eijiro-kirishima-deck-my-hero-academia-katsuki-bakugo-147259.html",
+      "to": "/decklists/katsuki-bakugo-red/exburst-eijiro-kirishima-deck-my-hero-academia-katsuki-bakugo-147259.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-katsuki-bakugo/exburst-eijiro-kirishima-deck-my-hero-academia-katsuki-bakugo-147595.html",
+      "to": "/decklists/katsuki-bakugo-red/exburst-eijiro-kirishima-deck-my-hero-academia-katsuki-bakugo-147595.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-katsuki-bakugo/exburst-explosive-justice-my-hero-academia-katsuki-bakugo-146239.html",
       "to": "/decklists/katsuki-bakugo-red/exburst-explosive-justice-my-hero-academia-katsuki-bakugo-146239.html"
     },
@@ -43343,12 +43999,20 @@
       "to": "/decklists/katsuki-bakugo-red/exburst-flying-bombs-my-hero-academia-katsuki-bakugo-146760.html"
     },
     {
+      "from": "/decklists/my-hero-academia-katsuki-bakugo/exburst-frost-burn-my-hero-academia-katsuki-bakugo-147640.html",
+      "to": "/decklists/katsuki-bakugo-red/exburst-frost-burn-my-hero-academia-katsuki-bakugo-147640.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-katsuki-bakugo/exburst-get-out-of-the-way-you-damn-extras-my-hero-academia-kat-146798.html",
       "to": "/decklists/katsuki-bakugo-red/exburst-get-out-of-the-way-you-damn-extras-my-hero-academia-kat-146798.html"
     },
     {
       "from": "/decklists/my-hero-academia-katsuki-bakugo/exburst-great-explosion-murder-god-dynamight-my-hero-academia-k-146320.html",
       "to": "/decklists/katsuki-bakugo-red/exburst-great-explosion-murder-god-dynamight-my-hero-academia-k-146320.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-katsuki-bakugo/exburst-great-explosion-murder-god-dynamight-my-hero-academia-k-147545.html",
+      "to": "/decklists/katsuki-bakugo-red/exburst-great-explosion-murder-god-dynamight-my-hero-academia-k-147545.html"
     },
     {
       "from": "/decklists/my-hero-academia-katsuki-bakugo/exburst-habaki-deck-my-hero-academia-katsuki-bakugo-146506.html",
@@ -43403,6 +44067,10 @@
       "to": "/decklists/katsuki-bakugo-red/exburst-red-blitz-my-hero-academia-katsuki-bakugo-146325.html"
     },
     {
+      "from": "/decklists/my-hero-academia-katsuki-bakugo/exburst-red-boys-my-hero-academia-katsuki-bakugo-147737.html",
+      "to": "/decklists/katsuki-bakugo-red/exburst-red-boys-my-hero-academia-katsuki-bakugo-147737.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-katsuki-bakugo/exburst-red-riot-bakugo-my-hero-academia-katsuki-bakugo-146005.html",
       "to": "/decklists/eijiro-kirishima-red/exburst-red-riot-bakugo-my-hero-academia-katsuki-bakugo-146005.html"
     },
@@ -43413,6 +44081,10 @@
     {
       "from": "/decklists/my-hero-academia-katsuki-bakugo/exburst-rush-boom-freeze-gg-my-hero-academia-katsuki-bakugo-146220.html",
       "to": "/decklists/eijiro-kirishima-red/exburst-rush-boom-freeze-gg-my-hero-academia-katsuki-bakugo-146220.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-katsuki-bakugo/exburst-sauce-eijiro-kirishima-deck-my-hero-academia-katsuki-ba-147272.html",
+      "to": "/decklists/eijiro-kirishima-red/exburst-sauce-eijiro-kirishima-deck-my-hero-academia-katsuki-ba-147272.html"
     },
     {
       "from": "/decklists/my-hero-academia-katsuki-bakugo/exburst-shock-and-awe-my-hero-academia-katsuki-bakugo-146676.html",
@@ -43453,6 +44125,10 @@
     {
       "from": "/decklists/my-hero-academia-lady-nagant/exburst-all-for-one-deck-my-hero-academia-lady-nagant-146518.html",
       "to": "/decklists/lady-nagant-purple/exburst-all-for-one-deck-my-hero-academia-lady-nagant-146518.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-lady-nagant/exburst-all-for-one-deck-my-hero-academia-lady-nagant-147617.html",
+      "to": "/decklists/all-for-one-purple/exburst-all-for-one-deck-my-hero-academia-lady-nagant-147617.html"
     },
     {
       "from": "/decklists/my-hero-academia-lady-nagant/exburst-everything-belongs-to-me-my-hero-academia-lady-nagant-146267.html",
@@ -43539,6 +44215,10 @@
       "to": "/decklists/mirio-togata-green/exburst-mirio-my-hero-academia-mirio-togata-146053.html"
     },
     {
+      "from": "/decklists/my-hero-academia-mirio-togata/exburst-mirio-my-hero-academia-mirio-togata-147026.html",
+      "to": "/decklists/mirio-togata-green/exburst-mirio-my-hero-academia-mirio-togata-147026.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-mirio-togata/exburst-mirio-sours-my-hero-academia-mirio-togata-147352.html",
       "to": "/decklists/mirio-togata-green/exburst-mirio-sours-my-hero-academia-mirio-togata-147352.html"
     },
@@ -43563,6 +44243,10 @@
       "to": "/decklists/mirio-togata-green/exburst-mirio-togata-deck-my-hero-academia-mirio-togata-146780.html"
     },
     {
+      "from": "/decklists/my-hero-academia-mirio-togata/exburst-mirio-togata-deck-my-hero-academia-mirio-togata-147244.html",
+      "to": "/decklists/mirio-togata-green/exburst-mirio-togata-deck-my-hero-academia-mirio-togata-147244.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-mirio-togata/exburst-phase-through-and-smile-my-hero-academia-mirio-togata-146249.html",
       "to": "/decklists/mirio-togata-green/exburst-phase-through-and-smile-my-hero-academia-mirio-togata-146249.html"
     },
@@ -43579,6 +44263,10 @@
       "to": "/decklists/mirio-togata-green/exburst-the-number-one-hero-my-hero-academia-mirio-togata-146066.html"
     },
     {
+      "from": "/decklists/my-hero-academia-mirio-togata/exburst-vincent-s-mirio-togata-deck-my-hero-academia-mirio-toga-147066.html",
+      "to": "/decklists/mirio-togata-green/exburst-vincent-s-mirio-togata-deck-my-hero-academia-mirio-toga-147066.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-mirko.html",
       "to": "/decklists/mirko.html"
     },
@@ -43587,8 +44275,16 @@
       "to": "/decklists/mirko-red/exburst-big-bird-my-hero-academia-mirko-146255.html"
     },
     {
+      "from": "/decklists/my-hero-academia-mirko/exburst-bun-my-hero-academia-mirko-147058.html",
+      "to": "/decklists/mirko-red/exburst-bun-my-hero-academia-mirko-147058.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-mirko/exburst-bunny-s-and-birds-my-hero-academia-mirko-146250.html",
       "to": "/decklists/mirko-red/exburst-bunny-s-and-birds-my-hero-academia-mirko-146250.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-mirko/exburst-endeavor-deck-my-hero-academia-mirko-147312.html",
+      "to": "/decklists/mirko-red/exburst-endeavor-deck-my-hero-academia-mirko-147312.html"
     },
     {
       "from": "/decklists/my-hero-academia-mirko/exburst-hand-size-matters-my-hero-academia-mirko-145954.html",
@@ -43621,6 +44317,10 @@
     {
       "from": "/decklists/my-hero-academia-mirko/exburst-i-d-enter-my-grief-era-my-hero-academia-mirko-145945.html",
       "to": "/decklists/hawks-red/exburst-i-d-enter-my-grief-era-my-hero-academia-mirko-145945.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-mirko/exburst-mirko-deck-my-hero-academia-mirko-147256.html",
+      "to": "/decklists/mirko-red/exburst-mirko-deck-my-hero-academia-mirko-147256.html"
     },
     {
       "from": "/decklists/my-hero-academia-mirko/exburst-mirko-hawks-2026-my-hero-academia-mirko-146210.html",
@@ -43669,6 +44369,14 @@
     {
       "from": "/decklists/my-hero-academia-ochaco-uraraka/exburst-class-1-a-my-hero-academia-ochaco-uraraka-146081.html",
       "to": "/decklists/ochaco-uraraka-yellow/exburst-class-1-a-my-hero-academia-ochaco-uraraka-146081.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-ochaco-uraraka/exburst-class-1-a-my-hero-academia-ochaco-uraraka-147648.html",
+      "to": "/decklists/ochaco-uraraka-yellow/exburst-class-1-a-my-hero-academia-ochaco-uraraka-147648.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-ochaco-uraraka/exburst-class-1a-my-hero-academia-ochaco-uraraka-147306.html",
+      "to": "/decklists/ochaco-uraraka-yellow/exburst-class-1a-my-hero-academia-ochaco-uraraka-147306.html"
     },
     {
       "from": "/decklists/my-hero-academia-ochaco-uraraka/exburst-class-1a-test-my-hero-academia-ochaco-uraraka-146568.html",
@@ -43735,6 +44443,10 @@
       "to": "/decklists/ochaco-uraraka-yellow/exburst-katsuki-bakugo-deck-my-hero-academia-ochaco-uraraka-147328.html"
     },
     {
+      "from": "/decklists/my-hero-academia-ochaco-uraraka/exburst-mcdonalds-my-hero-academia-ochaco-uraraka-147073.html",
+      "to": "/decklists/ochaco-uraraka-yellow/exburst-mcdonalds-my-hero-academia-ochaco-uraraka-147073.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-ochaco-uraraka/exburst-mirio-togata-deck-my-hero-academia-ochaco-uraraka-146739.html",
       "to": "/decklists/mirio-togata-green/exburst-mirio-togata-deck-my-hero-academia-ochaco-uraraka-146739.html"
     },
@@ -43749,6 +44461,10 @@
     {
       "from": "/decklists/my-hero-academia-ochaco-uraraka/exburst-save-deku-my-hero-academia-ochaco-uraraka-145932.html",
       "to": "/decklists/ochaco-uraraka-yellow/exburst-save-deku-my-hero-academia-ochaco-uraraka-145932.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-ochaco-uraraka/exburst-save-deku-my-hero-academia-ochaco-uraraka-147656.html",
+      "to": "/decklists/izuku-midoriya-yellow/exburst-save-deku-my-hero-academia-ochaco-uraraka-147656.html"
     },
     {
       "from": "/decklists/my-hero-academia-ochaco-uraraka/exburst-save-midoriya-my-hero-academia-ochaco-uraraka-146532.html",
@@ -43823,6 +44539,10 @@
       "to": "/decklists/overhaul-purple/exburst-overhaul-deck-my-hero-academia-overhaul-146677.html"
     },
     {
+      "from": "/decklists/my-hero-academia-overhaul/exburst-overhaul-deck-my-hero-academia-overhaul-147622.html",
+      "to": "/decklists/overhaul-purple/exburst-overhaul-deck-my-hero-academia-overhaul-147622.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-overhaul/exburst-overhaul-my-hero-academia-overhaul-145930.html",
       "to": "/decklists/overhaul-purple/exburst-overhaul-my-hero-academia-overhaul-145930.html"
     },
@@ -43843,8 +44563,16 @@
       "to": "/decklists/overhaul-purple/exburst-overhaul-my-hero-academia-overhaul-146282.html"
     },
     {
+      "from": "/decklists/my-hero-academia-overhaul/exburst-sauce-overhaul-deck-my-hero-academia-overhaul-147303.html",
+      "to": "/decklists/overhaul-purple/exburst-sauce-overhaul-deck-my-hero-academia-overhaul-147303.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-overhaul/exburst-shie-hissaikai-1-0-my-hero-academia-overhaul-146832.html",
       "to": "/decklists/overhaul-purple/exburst-shie-hissaikai-1-0-my-hero-academia-overhaul-146832.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-overhaul/exburst-unlikely-allies-my-hero-academia-overhaul-147160.html",
+      "to": "/decklists/lady-nagant-purple/exburst-unlikely-allies-my-hero-academia-overhaul-147160.html"
     },
     {
       "from": "/decklists/my-hero-academia-shoto-todoroki.html",
@@ -43863,6 +44591,10 @@
       "to": "/decklists/shoto-todoroki-red/exburst-bakutodo-deck-my-hero-academia-shoto-todoroki-147427.html"
     },
     {
+      "from": "/decklists/my-hero-academia-shoto-todoroki/exburst-eijiro-kirishima-deck-my-hero-academia-shoto-todoroki-147588.html",
+      "to": "/decklists/shoto-todoroki-red/exburst-eijiro-kirishima-deck-my-hero-academia-shoto-todoroki-147588.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-shoto-todoroki/exburst-endeavor-for-friend-my-hero-academia-shoto-todoroki-145939.html",
       "to": "/decklists/shoto-todoroki-red/exburst-endeavor-for-friend-my-hero-academia-shoto-todoroki-145939.html"
     },
@@ -43873,6 +44605,10 @@
     {
       "from": "/decklists/my-hero-academia-shoto-todoroki/exburst-frosty-hawksy-my-hero-academia-shoto-todoroki-146034.html",
       "to": "/decklists/hawks-red/exburst-frosty-hawksy-my-hero-academia-shoto-todoroki-146034.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-shoto-todoroki/exburst-frozen-feathers-my-hero-academia-shoto-todoroki-147228.html",
+      "to": "/decklists/shoto-todoroki-red/exburst-frozen-feathers-my-hero-academia-shoto-todoroki-147228.html"
     },
     {
       "from": "/decklists/my-hero-academia-shoto-todoroki/exburst-hawks-is-a-total-rizzcake-my-hero-academia-shoto-todoro-145890.html",
@@ -43895,16 +44631,44 @@
       "to": "/decklists/shoto-todoroki-red/exburst-katsuki-bakugo-deck-my-hero-academia-shoto-todoroki-146456.html"
     },
     {
+      "from": "/decklists/my-hero-academia-shoto-todoroki/exburst-katsuki-todoshima-my-hero-academia-shoto-todoroki-147188.html",
+      "to": "/decklists/eijiro-kirishima-red/exburst-katsuki-todoshima-my-hero-academia-shoto-todoroki-147188.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-shoto-todoroki/exburst-kirishima-bakugo-todoroki-my-hero-academia-shoto-todoro-146085.html",
       "to": "/decklists/eijiro-kirishima-red/exburst-kirishima-bakugo-todoroki-my-hero-academia-shoto-todoro-146085.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-shoto-todoroki/exburst-phoenix-my-hero-academia-shoto-todoroki-147127.html",
+      "to": "/decklists/shoto-todoroki-red/exburst-phoenix-my-hero-academia-shoto-todoroki-147127.html"
     },
     {
       "from": "/decklists/my-hero-academia-shoto-todoroki/exburst-rock-hard-angst-my-hero-academia-shoto-todoroki-145953.html",
       "to": "/decklists/shoto-todoroki-red/exburst-rock-hard-angst-my-hero-academia-shoto-todoroki-145953.html"
     },
     {
+      "from": "/decklists/my-hero-academia-shoto-todoroki/exburst-sauce-articuno-deck-my-hero-academia-shoto-todoroki-147276.html",
+      "to": "/decklists/shoto-todoroki-red/exburst-sauce-articuno-deck-my-hero-academia-shoto-todoroki-147276.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-shoto-todoroki/exburst-shoto-bakugo-my-hero-academia-shoto-todoroki-147627.html",
+      "to": "/decklists/katsuki-bakugo-red/exburst-shoto-bakugo-my-hero-academia-shoto-todoroki-147627.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-shoto-todoroki/exburst-shoto-my-hero-academia-shoto-todoroki-146040.html",
       "to": "/decklists/shoto-todoroki-red/exburst-shoto-my-hero-academia-shoto-todoroki-146040.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-shoto-todoroki/exburst-shoto-todoroki-deck-my-hero-academia-shoto-todoroki-147592.html",
+      "to": "/decklists/shoto-todoroki-red/exburst-shoto-todoroki-deck-my-hero-academia-shoto-todoroki-147592.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-shoto-todoroki/exburst-tigas-my-hero-academia-shoto-todoroki-147141.html",
+      "to": "/decklists/shoto-todoroki-red/exburst-tigas-my-hero-academia-shoto-todoroki-147141.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-shoto-todoroki/exburst-todoroki-bakugo-my-hero-academia-shoto-todoroki-147518.html",
+      "to": "/decklists/katsuki-bakugo-red/exburst-todoroki-bakugo-my-hero-academia-shoto-todoroki-147518.html"
     },
     {
       "from": "/decklists/my-hero-academia-shoto-todoroki/exburst-todoroki-my-hero-academia-shoto-todoroki-146634.html",
@@ -43955,6 +44719,10 @@
       "to": "/decklists/tenya-iida-yellow/exburst-iida-and-friends-my-hero-academia-tenya-iida-146399.html"
     },
     {
+      "from": "/decklists/my-hero-academia-tenya-iida/exburst-im-tenya-iida-yuong-bitchyaiida-if-you-dnt-fk-wit-my-gn-147658.html",
+      "to": "/decklists/tenya-iida-yellow/exburst-im-tenya-iida-yuong-bitchyaiida-if-you-dnt-fk-wit-my-gn-147658.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-tenya-iida/exburst-it-s-like-some-sort-of-hero-academia-my-hero-academia-t-145934.html",
       "to": "/decklists/ochaco-uraraka-yellow/exburst-it-s-like-some-sort-of-hero-academia-my-hero-academia-t-145934.html"
     },
@@ -43983,6 +44751,10 @@
       "to": "/decklists/all-for-one-purple/exburst-afo-deck-my-hero-academia-tomura-shigaraki-147446.html"
     },
     {
+      "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-all-for-lady-my-hero-academia-tomura-shigaraki-147292.html",
+      "to": "/decklists/all-for-one-purple/exburst-all-for-lady-my-hero-academia-tomura-shigaraki-147292.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-all-for-nagant-my-hero-academia-tomura-shigaraki-146344.html",
       "to": "/decklists/tomura-shigaraki-purple/exburst-all-for-nagant-my-hero-academia-tomura-shigaraki-146344.html"
     },
@@ -44005,6 +44777,14 @@
     {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-all-for-one-deck-my-hero-academia-tomura-shigaraki-146930.html",
       "to": "/decklists/tomura-shigaraki-purple/exburst-all-for-one-deck-my-hero-academia-tomura-shigaraki-146930.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-all-for-one-deck-my-hero-academia-tomura-shigaraki-147587.html",
+      "to": "/decklists/tomura-shigaraki-purple/exburst-all-for-one-deck-my-hero-academia-tomura-shigaraki-147587.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-all-for-one-deck-my-hero-academia-tomura-shigaraki-147599.html",
+      "to": "/decklists/tomura-shigaraki-purple/exburst-all-for-one-deck-my-hero-academia-tomura-shigaraki-147599.html"
     },
     {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-all-for-one-gambit-my-hero-academia-tomura-shigaraki-146701.html",
@@ -44031,12 +44811,20 @@
       "to": "/decklists/tomura-shigaraki-purple/exburst-all-for-removal-my-hero-academia-tomura-shigaraki-146421.html"
     },
     {
+      "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-all-to-decay-my-hero-academia-tomura-shigaraki-147294.html",
+      "to": "/decklists/tomura-shigaraki-purple/exburst-all-to-decay-my-hero-academia-tomura-shigaraki-147294.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-bad-guy-my-hero-academia-tomura-shigaraki-146800.html",
       "to": "/decklists/tomura-shigaraki-purple/exburst-bad-guy-my-hero-academia-tomura-shigaraki-146800.html"
     },
     {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-bad-touch-my-hero-academia-tomura-shigaraki-146094.html",
       "to": "/decklists/tomura-shigaraki-purple/exburst-bad-touch-my-hero-academia-tomura-shigaraki-146094.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-bp-removal-my-hero-academia-tomura-shigaraki-147242.html",
+      "to": "/decklists/tomura-shigaraki-purple/exburst-bp-removal-my-hero-academia-tomura-shigaraki-147242.html"
     },
     {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-decay-control-my-hero-academia-tomura-shigaraki-147411.html",
@@ -44059,12 +44847,24 @@
       "to": "/decklists/tomura-shigaraki-purple/exburst-decay-my-hero-academia-tomura-shigaraki-146559.html"
     },
     {
+      "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-decay-my-hero-academia-tomura-shigaraki-147766.html",
+      "to": "/decklists/tomura-shigaraki-purple/exburst-decay-my-hero-academia-tomura-shigaraki-147766.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-eeevvvviiilllll-my-hero-academia-tomura-shigaraki-145961.html",
       "to": "/decklists/tomura-shigaraki-purple/exburst-eeevvvviiilllll-my-hero-academia-tomura-shigaraki-145961.html"
     },
     {
+      "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-gentle-my-hero-academia-tomura-shigaraki-147040.html",
+      "to": "/decklists/tomura-shigaraki-purple/exburst-gentle-my-hero-academia-tomura-shigaraki-147040.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-gentle-shiggy-my-hero-academia-tomura-shigaraki-146867.html",
       "to": "/decklists/tomura-shigaraki-purple/exburst-gentle-shiggy-my-hero-academia-tomura-shigaraki-146867.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-gwain-2-0-my-hero-academia-tomura-shigaraki-147047.html",
+      "to": "/decklists/tomura-shigaraki-purple/exburst-gwain-2-0-my-hero-academia-tomura-shigaraki-147047.html"
     },
     {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-himiko-toga-deck-my-hero-academia-tomura-shigaraki-145965.html",
@@ -44073,6 +44873,14 @@
     {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-himiko-toga-deck-my-hero-academia-tomura-shigaraki-146259.html",
       "to": "/decklists/tomura-shigaraki-purple/exburst-himiko-toga-deck-my-hero-academia-tomura-shigaraki-146259.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-himiko-toga-deck-my-hero-academia-tomura-shigaraki-147612.html",
+      "to": "/decklists/tomura-shigaraki-purple/exburst-himiko-toga-deck-my-hero-academia-tomura-shigaraki-147612.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-himiko-toga-deck-my-hero-academia-tomura-shigaraki-147758.html",
+      "to": "/decklists/tomura-shigaraki-purple/exburst-himiko-toga-deck-my-hero-academia-tomura-shigaraki-147758.html"
     },
     {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-knifedere-my-hero-academia-tomura-shigaraki-146799.html",
@@ -44093,6 +44901,10 @@
     {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-league-of-villains-my-hero-academia-tomura-shigaraki-146872.html",
       "to": "/decklists/tomura-shigaraki-purple/exburst-league-of-villains-my-hero-academia-tomura-shigaraki-146872.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-league-of-villains-my-hero-academia-tomura-shigaraki-147639.html",
+      "to": "/decklists/tomura-shigaraki-purple/exburst-league-of-villains-my-hero-academia-tomura-shigaraki-147639.html"
     },
     {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-league-of-villans-my-hero-academia-tomura-shigaraki-146079.html",
@@ -44123,6 +44935,10 @@
       "to": "/decklists/tomura-shigaraki-purple/exburst-nagant-shiguraki-my-hero-academia-tomura-shigaraki-146082.html"
     },
     {
+      "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-nagantshiga-my-hero-academia-tomura-shigaraki-147116.html",
+      "to": "/decklists/tomura-shigaraki-purple/exburst-nagantshiga-my-hero-academia-tomura-shigaraki-147116.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-one-for-all-no-all-for-one-my-hero-academia-tomura-shig-146673.html",
       "to": "/decklists/tomura-shigaraki-purple/exburst-one-for-all-no-all-for-one-my-hero-academia-tomura-shig-146673.html"
     },
@@ -44145,6 +44961,10 @@
     {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-shigakraki-nagant-my-hero-academia-tomura-shigaraki-146916.html",
       "to": "/decklists/tomura-shigaraki-purple/exburst-shigakraki-nagant-my-hero-academia-tomura-shigaraki-146916.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-shigaraki-byakuya-cross-ip-my-hero-academia-tomura-shig-147574.html",
+      "to": "/decklists/byakuya-kuchiki-purple/exburst-shigaraki-byakuya-cross-ip-my-hero-academia-tomura-shig-147574.html"
     },
     {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-shigaraki-control-my-hero-academia-tomura-shigaraki-146022.html",
@@ -44179,6 +44999,10 @@
       "to": "/decklists/tomura-shigaraki-purple/exburst-shigaraki-my-hero-academia-tomura-shigaraki-146640.html"
     },
     {
+      "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-shigaraki-my-hero-academia-tomura-shigaraki-147136.html",
+      "to": "/decklists/tomura-shigaraki-purple/exburst-shigaraki-my-hero-academia-tomura-shigaraki-147136.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-shigaraki-toga-my-hero-academia-tomura-shigaraki-146214.html",
       "to": "/decklists/tomura-shigaraki-purple/exburst-shigaraki-toga-my-hero-academia-tomura-shigaraki-146214.html"
     },
@@ -44211,6 +45035,14 @@
       "to": "/decklists/tomura-shigaraki-purple/exburst-shigi-decay-them-my-hero-academia-tomura-shigaraki-146462.html"
     },
     {
+      "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-shigiboy-my-hero-academia-tomura-shigaraki-147316.html",
+      "to": "/decklists/tomura-shigaraki-purple/exburst-shigiboy-my-hero-academia-tomura-shigaraki-147316.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-silly-little-twice-my-hero-academia-tomura-shigaraki-147302.html",
+      "to": "/decklists/tomura-shigaraki-purple/exburst-silly-little-twice-my-hero-academia-tomura-shigaraki-147302.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-super-crack-my-hero-academia-tomura-shigaraki-145912.html",
       "to": "/decklists/tomura-shigaraki-purple/exburst-super-crack-my-hero-academia-tomura-shigaraki-145912.html"
     },
@@ -44221,6 +45053,10 @@
     {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-the-magic-touch-my-hero-academia-tomura-shigaraki-146342.html",
       "to": "/decklists/tomura-shigaraki-purple/exburst-the-magic-touch-my-hero-academia-tomura-shigaraki-146342.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-to-ashes-you-say-my-hero-academia-tomura-shigaraki-147164.html",
+      "to": "/decklists/tomura-shigaraki-purple/exburst-to-ashes-you-say-my-hero-academia-tomura-shigaraki-147164.html"
     },
     {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-to-the-removal-u-go-my-hero-academia-tomura-shigaraki-145986.html",
@@ -44255,8 +45091,16 @@
       "to": "/decklists/tomura-shigaraki-purple/exburst-tomura-shigaraki-deck-my-hero-academia-tomura-shigaraki-146745.html"
     },
     {
+      "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-tomura-shigaraki-unleashed-my-hero-academia-tomura-shig-147515.html",
+      "to": "/decklists/tomura-shigaraki-purple/exburst-tomura-shigaraki-unleashed-my-hero-academia-tomura-shig-147515.html"
+    },
+    {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-tomura-x-nagant-hybrid-my-hero-academia-tomura-shigarak-145819.html",
       "to": "/decklists/tomura-shigaraki-purple/exburst-tomura-x-nagant-hybrid-my-hero-academia-tomura-shigarak-145819.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-tomura-x-toga-my-hero-academia-tomura-shigaraki-147546.html",
+      "to": "/decklists/tomura-shigaraki-purple/exburst-tomura-x-toga-my-hero-academia-tomura-shigaraki-147546.html"
     },
     {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-villain-s-welcome-copy-my-hero-academia-tomura-shigarak-146419.html",
@@ -44277,6 +45121,10 @@
     {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-villains-my-hero-academia-tomura-shigaraki-145967.html",
       "to": "/decklists/tomura-shigaraki-purple/exburst-villains-my-hero-academia-tomura-shigaraki-145967.html"
+    },
+    {
+      "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-villianous-decay-my-hero-academia-tomura-shigaraki-147662.html",
+      "to": "/decklists/tomura-shigaraki-purple/exburst-villianous-decay-my-hero-academia-tomura-shigaraki-147662.html"
     },
     {
       "from": "/decklists/my-hero-academia-tomura-shigaraki/exburst-what-league-does-to-a-man-my-hero-academia-tomura-shiga-145958.html",
@@ -47747,6 +48595,14 @@
       "to": "/decklists/cinderella-yellow/event-12th-nikke-yellow-cinderella-1778209.html"
     },
     {
+      "from": "/decklists/nikke-yellow-cinderella/event-1st-nikke-yellow-cinderella-1817852.html",
+      "to": "/decklists/cinderella-yellow/event-1st-nikke-yellow-cinderella-1817852.html"
+    },
+    {
+      "from": "/decklists/nikke-yellow-cinderella/event-4th-nikke-yellow-cinderella-1817850.html",
+      "to": "/decklists/cinderella-yellow/event-4th-nikke-yellow-cinderella-1817850.html"
+    },
+    {
       "from": "/decklists/nikke-yellow-cinderella/event-5th-nikke-yellow-cinderella-1788067.html",
       "to": "/decklists/cinderella-yellow/event-5th-nikke-yellow-cinderella-1788067.html"
     },
@@ -47847,6 +48703,10 @@
       "to": "/decklists/dorothy-purple/exburst-dorothy-tempo-nikke-yellow-cinderella-141631.html"
     },
     {
+      "from": "/decklists/nikke-yellow-cinderella/exburst-exotic-dancers-nikke-yellow-cinderella-145410.html",
+      "to": "/decklists/yuni-yellow/exburst-exotic-dancers-nikke-yellow-cinderella-145410.html"
+    },
+    {
       "from": "/decklists/nikke-yellow-cinderella/exburst-goddess-nikke-yellow-cinderella-143664.html",
       "to": "/decklists/red-hood-purple/exburst-goddess-nikke-yellow-cinderella-143664.html"
     },
@@ -47891,6 +48751,10 @@
       "to": "/decklists/laplace-green/exburst-green-missilis-nikke-yellow-cinderella-145084.html"
     },
     {
+      "from": "/decklists/nikke-yellow-cinderella/exburst-green-nikke-nikke-yellow-cinderella-147029.html",
+      "to": "/decklists/laplace-green/exburst-green-nikke-nikke-yellow-cinderella-147029.html"
+    },
+    {
       "from": "/decklists/nikke-yellow-cinderella/exburst-heretic-doro-nikke-yellow-cinderella-142461.html",
       "to": "/decklists/dorothy-purple/exburst-heretic-doro-nikke-yellow-cinderella-142461.html"
     },
@@ -47899,8 +48763,16 @@
       "to": "/decklists/scarlet-purple/exburst-horni-drunk-foodie-dumbass-nikke-yellow-cinderella-144071.html"
     },
     {
+      "from": "/decklists/nikke-yellow-cinderella/exburst-is-this-what-it-feels-like-to-take-adderall-nikke-yello-134644.html",
+      "to": "/decklists/yuni-yellow/exburst-is-this-what-it-feels-like-to-take-adderall-nikke-yello-134644.html"
+    },
+    {
       "from": "/decklists/nikke-yellow-cinderella/exburst-laplace-deck-nikke-yellow-cinderella-145169.html",
       "to": "/decklists/laplace-green/exburst-laplace-deck-nikke-yellow-cinderella-145169.html"
+    },
+    {
+      "from": "/decklists/nikke-yellow-cinderella/exburst-laplace-deck-nikke-yellow-cinderella-147157.html",
+      "to": "/decklists/laplace-green/exburst-laplace-deck-nikke-yellow-cinderella-147157.html"
     },
     {
       "from": "/decklists/nikke-yellow-cinderella/exburst-laplace-green-nikke-nikke-yellow-cinderella-147110.html",
@@ -47947,6 +48819,10 @@
       "to": "/decklists/rapi-yellow/exburst-modernia-build-nikke-yellow-cinderella-99352.html"
     },
     {
+      "from": "/decklists/nikke-yellow-cinderella/exburst-modernia-deck-nikke-yellow-cinderella-134647.html",
+      "to": "/decklists/rapi-yellow/exburst-modernia-deck-nikke-yellow-cinderella-134647.html"
+    },
+    {
       "from": "/decklists/nikke-yellow-cinderella/exburst-modernia-deck-nikke-yellow-cinderella-144632.html",
       "to": "/decklists/rapi-yellow/exburst-modernia-deck-nikke-yellow-cinderella-144632.html"
     },
@@ -47977,6 +48853,14 @@
     {
       "from": "/decklists/nikke-yellow-cinderella/exburst-nothin-nikke-yellow-cinderella-141587.html",
       "to": "/decklists/dorothy-purple/exburst-nothin-nikke-yellow-cinderella-141587.html"
+    },
+    {
+      "from": "/decklists/nikke-yellow-cinderella/exburst-old-tales-nikke-yellow-cinderella-133668.html",
+      "to": "/decklists/grave-yellow/exburst-old-tales-nikke-yellow-cinderella-133668.html"
+    },
+    {
+      "from": "/decklists/nikke-yellow-cinderella/exburst-one-hand-holding-cards-the-other-touching-my-co-nikke-y-145471.html",
+      "to": "/decklists/rapi-yellow/exburst-one-hand-holding-cards-the-other-touching-my-co-nikke-y-145471.html"
     },
     {
       "from": "/decklists/nikke-yellow-cinderella/exburst-p-goddess-nikke-yellow-cinderella-144067.html",
@@ -48039,6 +48923,10 @@
       "to": "/decklists/rapi-yellow/exburst-rapipipipi-nikke-yellow-cinderella-144070.html"
     },
     {
+      "from": "/decklists/nikke-yellow-cinderella/exburst-red-hood-deck-nikke-yellow-cinderella-134643.html",
+      "to": "/decklists/red-hood-purple/exburst-red-hood-deck-nikke-yellow-cinderella-134643.html"
+    },
+    {
       "from": "/decklists/nikke-yellow-cinderella/exburst-red-hood-deck-nikke-yellow-cinderella-135144.html",
       "to": "/decklists/red-hood-purple/exburst-red-hood-deck-nikke-yellow-cinderella-135144.html"
     },
@@ -48057,6 +48945,10 @@
     {
       "from": "/decklists/nikke-yellow-cinderella/exburst-red-hood-nikke-yellow-cinderella-142525.html",
       "to": "/decklists/red-hood-purple/exburst-red-hood-nikke-yellow-cinderella-142525.html"
+    },
+    {
+      "from": "/decklists/nikke-yellow-cinderella/exburst-red-wife-nikke-yellow-cinderella-137009.html",
+      "to": "/decklists/red-hood-purple/exburst-red-wife-nikke-yellow-cinderella-137009.html"
     },
     {
       "from": "/decklists/nikke-yellow-cinderella/exburst-rupee-alice-in-wonderland-nikke-yellow-cinderella-53435.html",
@@ -48119,6 +49011,10 @@
       "to": "/decklists/cinderella-yellow/exburst-y-old-tales-nikke-yellow-cinderella-144065.html"
     },
     {
+      "from": "/decklists/nikke-yellow-cinderella/exburst-yellow-aggro-nikke-yellow-cinderella-147557.html",
+      "to": "/decklists/rapi-yellow/exburst-yellow-aggro-nikke-yellow-cinderella-147557.html"
+    },
+    {
       "from": "/decklists/nikke-yellow-cinderella/exburst-yellow-cinderella-nikke-yellow-cinderella-133812.html",
       "to": "/decklists/cinderella-yellow/exburst-yellow-cinderella-nikke-yellow-cinderella-133812.html"
     },
@@ -48145,6 +49041,10 @@
     {
       "from": "/decklists/nikke-yellow-cinderella/exburst-yellow-nikke-nikke-yellow-cinderella-54745.html",
       "to": "/decklists/rapi-yellow/exburst-yellow-nikke-nikke-yellow-cinderella-54745.html"
+    },
+    {
+      "from": "/decklists/nikke-yellow-cinderella/exburst-yellow-reborn-nikke-yellow-cinderella-147053.html",
+      "to": "/decklists/rapi-yellow/exburst-yellow-reborn-nikke-yellow-cinderella-147053.html"
     },
     {
       "from": "/decklists/nikke-yellow-cinderella/exburst-yellow-viper-deck-nikke-yellow-cinderella-135148.html",
@@ -48247,6 +49147,10 @@
       "to": "/decklists/cinderella-yellow/tournament-5th-nikke-yellow-cinderella-145046.html"
     },
     {
+      "from": "/decklists/nikke-yellow-cinderella/tournament-6th-nikke-yellow-cinderella-147733.html",
+      "to": "/decklists/laplace-green/tournament-6th-nikke-yellow-cinderella-147733.html"
+    },
+    {
       "from": "/decklists/nikke-yellow-modernia.html",
       "to": "/decklists/rapi.html"
     },
@@ -48285,6 +49189,10 @@
     {
       "from": "/decklists/nikke-yellow-rapi.html",
       "to": "/decklists/rapi.html"
+    },
+    {
+      "from": "/decklists/nikke-yellow-rapi/event-3rd-nikke-yellow-rapi-1817851.html",
+      "to": "/decklists/rapi-yellow/event-3rd-nikke-yellow-rapi-1817851.html"
     },
     {
       "from": "/decklists/nikke-yellow-rapi/event-4th-nikke-yellow-rapi-61807.html",
@@ -48397,6 +49305,10 @@
     {
       "from": "/decklists/one-punch-man-green-saitama/exburst-biggus-greenus-one-punch-man-green-saitama-144094.html",
       "to": "/decklists/saitama-green/exburst-biggus-greenus-one-punch-man-green-saitama-144094.html"
+    },
+    {
+      "from": "/decklists/one-punch-man-green-saitama/exburst-copied-sister-one-punch-man-green-saitama-39406.html",
+      "to": "/decklists/terrible-tornado-yellow/exburst-copied-sister-one-punch-man-green-saitama-39406.html"
     },
     {
       "from": "/decklists/one-punch-man-green-saitama/exburst-dog-saitama-one-punch-man-green-saitama-103440.html",
@@ -48531,6 +49443,10 @@
       "to": "/decklists/saitama-yellow/exburst-one-punch-man-yellow-saitama-one-punch-man-green-saitam-103822.html"
     },
     {
+      "from": "/decklists/one-punch-man-green-saitama/exburst-one-punch-one-punch-man-green-saitama-147709.html",
+      "to": "/decklists/saitama-green/exburst-one-punch-one-punch-man-green-saitama-147709.html"
+    },
+    {
       "from": "/decklists/one-punch-man-green-saitama/exburst-open-ip-esper-memory-one-punch-man-green-saitama-103689.html",
       "to": "/decklists/hellish-blizzard-yellow/exburst-open-ip-esper-memory-one-punch-man-green-saitama-103689.html"
     },
@@ -48597,6 +49513,14 @@
     {
       "from": "/decklists/one-punch-man-green-saitama/exburst-yellow-saitama-one-punch-man-green-saitama-103022.html",
       "to": "/decklists/genos-yellow/exburst-yellow-saitama-one-punch-man-green-saitama-103022.html"
+    },
+    {
+      "from": "/decklists/one-punch-man-green-saitama/exburst-yellow-saitama-one-punch-man-green-saitama-147700.html",
+      "to": "/decklists/saitama-yellow/exburst-yellow-saitama-one-punch-man-green-saitama-147700.html"
+    },
+    {
+      "from": "/decklists/one-punch-man-green-saitama/exburst-yellow-saitama-one-punch-man-green-saitama-14790.html",
+      "to": "/decklists/genos-yellow/exburst-yellow-saitama-one-punch-man-green-saitama-14790.html"
     },
     {
       "from": "/decklists/one-punch-man-green-saitama/exburst-yellow-saitama-one-punch-man-green-saitama-93909.html",
@@ -50555,6 +51479,10 @@
       "to": "/decklists/rem-blue/exburst-blue-unleashed-re-zero-starting-life-in-another-world-b-146591.html"
     },
     {
+      "from": "/decklists/re-zero-starting-life-in-another-world-blue-crusch-karsten/exburst-bruxas-re-zero-starting-life-in-another-world-blue-crus-147179.html",
+      "to": "/decklists/emilia-purple/exburst-bruxas-re-zero-starting-life-in-another-world-blue-crus-147179.html"
+    },
+    {
       "from": "/decklists/re-zero-starting-life-in-another-world-blue-crusch-karsten/exburst-choose-me-beatrice-re-zero-starting-life-in-another-wor-144435.html",
       "to": "/decklists/subaru-natsuki-purple/exburst-choose-me-beatrice-re-zero-starting-life-in-another-wor-144435.html"
     },
@@ -50573,6 +51501,10 @@
     {
       "from": "/decklists/re-zero-starting-life-in-another-world-blue-crusch-karsten/exburst-demon-sisters-aggro-re-zero-starting-life-in-another-wo-143824.html",
       "to": "/decklists/rem-yellow/exburst-demon-sisters-aggro-re-zero-starting-life-in-another-wo-143824.html"
+    },
+    {
+      "from": "/decklists/re-zero-starting-life-in-another-world-blue-crusch-karsten/exburst-demon-sisters-copy-re-zero-starting-life-in-another-wor-147162.html",
+      "to": "/decklists/rem-yellow/exburst-demon-sisters-copy-re-zero-starting-life-in-another-wor-147162.html"
     },
     {
       "from": "/decklists/re-zero-starting-life-in-another-world-blue-crusch-karsten/exburst-demon-sisters-re-zero-starting-life-in-another-world-bl-144603.html",
@@ -50709,6 +51641,10 @@
     {
       "from": "/decklists/re-zero-starting-life-in-another-world-blue-crusch-karsten/exburst-rem-deck-re-zero-starting-life-in-another-world-blue-cr-145723.html",
       "to": "/decklists/rem-yellow/exburst-rem-deck-re-zero-starting-life-in-another-world-blue-cr-145723.html"
+    },
+    {
+      "from": "/decklists/re-zero-starting-life-in-another-world-blue-crusch-karsten/exburst-rem-deck-re-zero-starting-life-in-another-world-blue-cr-147112.html",
+      "to": "/decklists/rem-blue/exburst-rem-deck-re-zero-starting-life-in-another-world-blue-cr-147112.html"
     },
     {
       "from": "/decklists/re-zero-starting-life-in-another-world-blue-crusch-karsten/exburst-rem-ram-re-zero-starting-life-in-another-world-blue-cru-144727.html",
@@ -56847,6 +57783,10 @@
       "to": "/decklists/kenshin-himura-red/exburst-kenshin-rurouni-kenshin-purple-hajime-saito-103971.html"
     },
     {
+      "from": "/decklists/rurouni-kenshin-purple-hajime-saito/exburst-kenshin-testing-rurouni-kenshin-purple-hajime-saito-147749.html",
+      "to": "/decklists/kenshin-himura-red/exburst-kenshin-testing-rurouni-kenshin-purple-hajime-saito-147749.html"
+    },
+    {
       "from": "/decklists/rurouni-kenshin-purple-hajime-saito/exburst-multi-ip-aoshi-rurouni-kenshin-purple-hajime-saito-103511.html",
       "to": "/decklists/aoshi-shinomori-blue/exburst-multi-ip-aoshi-rurouni-kenshin-purple-hajime-saito-103511.html"
     },
@@ -56857,6 +57797,10 @@
     {
       "from": "/decklists/rurouni-kenshin-purple-hajime-saito/exburst-oniwaban-rurouni-kenshin-purple-hajime-saito-48070.html",
       "to": "/decklists/aoshi-shinomori-blue/exburst-oniwaban-rurouni-kenshin-purple-hajime-saito-48070.html"
+    },
+    {
+      "from": "/decklists/rurouni-kenshin-purple-hajime-saito/exburst-oops-all-swords-rurouni-kenshin-purple-hajime-saito-48073.html",
+      "to": "/decklists/sojiro-seta-purple/exburst-oops-all-swords-rurouni-kenshin-purple-hajime-saito-48073.html"
     },
     {
       "from": "/decklists/rurouni-kenshin-purple-hajime-saito/exburst-push-rurouni-kenshin-purple-hajime-saito-144919.html",
@@ -56887,6 +57831,10 @@
       "to": "/decklists/sanosuke-sagara-red/exburst-sanosuke-sagara-blitz-rurouni-kenshin-purple-hajime-sai-146881.html"
     },
     {
+      "from": "/decklists/rurouni-kenshin-purple-hajime-saito/exburst-strongy-rurouni-kenshin-purple-hajime-saito-147137.html",
+      "to": "/decklists/seijuro-hiko-blue/exburst-strongy-rurouni-kenshin-purple-hajime-saito-147137.html"
+    },
+    {
       "from": "/decklists/rurouni-kenshin-purple-hajime-saito/exburst-ten-swords-rurouni-kenshin-purple-hajime-saito-102860.html",
       "to": "/decklists/sojiro-seta-purple/exburst-ten-swords-rurouni-kenshin-purple-hajime-saito-102860.html"
     },
@@ -56903,8 +57851,16 @@
       "to": "/decklists/seijuro-hiko-blue/exburst-the-13th-master-rurouni-kenshin-purple-hajime-saito-53706.html"
     },
     {
+      "from": "/decklists/rurouni-kenshin-purple-hajime-saito/exburst-vincent-s-aoshi-shinomori-deck-rurouni-kenshin-purple-h-147660.html",
+      "to": "/decklists/aoshi-shinomori-blue/exburst-vincent-s-aoshi-shinomori-deck-rurouni-kenshin-purple-h-147660.html"
+    },
+    {
       "from": "/decklists/rurouni-kenshin-purple-hajime-saito/exburst-vincent-s-kenshin-deck-rurouni-kenshin-purple-hajime-sa-144457.html",
       "to": "/decklists/kenshin-himura-red/exburst-vincent-s-kenshin-deck-rurouni-kenshin-purple-hajime-sa-144457.html"
+    },
+    {
+      "from": "/decklists/rurouni-kenshin-purple-hajime-saito/exburst-vincent-s-makoto-shishio-deck-rurouni-kenshin-purple-ha-147659.html",
+      "to": "/decklists/sojiro-seta-purple/exburst-vincent-s-makoto-shishio-deck-rurouni-kenshin-purple-ha-147659.html"
     },
     {
       "from": "/decklists/rurouni-kenshin-purple-hajime-saito/exburst-vincent-s-sanosuke-sagara-deck-rurouni-kenshin-purple-h-146941.html",
@@ -56991,6 +57947,10 @@
       "to": "/decklists/kenshin-himura-red/tournament-4th-rurouni-kenshin-purple-hajime-saito-144783.html"
     },
     {
+      "from": "/decklists/rurouni-kenshin-purple-hajime-saito/tournament-4th-rurouni-kenshin-purple-hajime-saito-147728.html",
+      "to": "/decklists/kenshin-himura-red/tournament-4th-rurouni-kenshin-purple-hajime-saito-147728.html"
+    },
+    {
       "from": "/decklists/rurouni-kenshin-purple-hajime-saito/tournament-5th-rurouni-kenshin-purple-hajime-saito-144735.html",
       "to": "/decklists/sanosuke-sagara-red/tournament-5th-rurouni-kenshin-purple-hajime-saito-144735.html"
     },
@@ -57005,6 +57965,10 @@
     {
       "from": "/decklists/rurouni-kenshin-purple-hajime-saito/tournament-6th-rurouni-kenshin-purple-hajime-saito-144785.html",
       "to": "/decklists/hajime-saito-purple/tournament-6th-rurouni-kenshin-purple-hajime-saito-144785.html"
+    },
+    {
+      "from": "/decklists/rurouni-kenshin-purple-hajime-saito/tournament-9th-rurouni-kenshin-purple-hajime-saito-147679.html",
+      "to": "/decklists/kenshin-himura-red/tournament-9th-rurouni-kenshin-purple-hajime-saito-147679.html"
     },
     {
       "from": "/decklists/rurouni-kenshin-purple-hajime-saito/web-rurouni-kenshin-purple-hajime-saito-11-6-top-union-arena-decks-fro.html",
@@ -58895,6 +59859,10 @@
       "to": "/decklists/heisuke-mashimo-yellow/exburst-heisuke-mashimo-deck-sakamoto-days-purple-natsuki-seba-145653.html"
     },
     {
+      "from": "/decklists/sakamoto-days-purple-natsuki-seba/exburst-heisuke-mashimo-deck-sakamoto-days-purple-natsuki-seba-147670.html",
+      "to": "/decklists/taro-sakamoto-yellow/exburst-heisuke-mashimo-deck-sakamoto-days-purple-natsuki-seba-147670.html"
+    },
+    {
       "from": "/decklists/sakamoto-days-purple-natsuki-seba/exburst-heisuke-shin-deck-sakamoto-days-purple-natsuki-seba-89939.html",
       "to": "/decklists/heisuke-mashimo-yellow/exburst-heisuke-shin-deck-sakamoto-days-purple-natsuki-seba-89939.html"
     },
@@ -59047,8 +60015,16 @@
       "to": "/decklists/osaragi-purple/exburst-order-2-sakamoto-days-purple-natsuki-seba-143886.html"
     },
     {
+      "from": "/decklists/sakamoto-days-purple-natsuki-seba/exburst-order-ap-sakamoto-days-purple-natsuki-seba-147701.html",
+      "to": "/decklists/osaragi-purple/exburst-order-ap-sakamoto-days-purple-natsuki-seba-147701.html"
+    },
+    {
       "from": "/decklists/sakamoto-days-purple-natsuki-seba/exburst-order-is-needed-sakamoto-days-purple-natsuki-seba-145054.html",
       "to": "/decklists/osaragi-purple/exburst-order-is-needed-sakamoto-days-purple-natsuki-seba-145054.html"
+    },
+    {
+      "from": "/decklists/sakamoto-days-purple-natsuki-seba/exburst-order-trigger-sakamoto-days-purple-natsuki-seba-147698.html",
+      "to": "/decklists/nagumo-purple/exburst-order-trigger-sakamoto-days-purple-natsuki-seba-147698.html"
     },
     {
       "from": "/decklists/sakamoto-days-purple-natsuki-seba/exburst-osa-shiba-deck-sakamoto-days-purple-natsuki-seba-89945.html",
@@ -59091,6 +60067,10 @@
       "to": "/decklists/taro-sakamoto-yellow/exburst-pure-store-sakamoto-days-purple-natsuki-seba-145351.html"
     },
     {
+      "from": "/decklists/sakamoto-days-purple-natsuki-seba/exburst-purple-nagumo-sakamoto-days-purple-natsuki-seba-101857.html",
+      "to": "/decklists/taro-sakamoto-purple/exburst-purple-nagumo-sakamoto-days-purple-natsuki-seba-101857.html"
+    },
+    {
       "from": "/decklists/sakamoto-days-purple-natsuki-seba/exburst-purple-order-deck-sakamoto-days-purple-natsuki-seba-103361.html",
       "to": "/decklists/osaragi-purple/exburst-purple-order-deck-sakamoto-days-purple-natsuki-seba-103361.html"
     },
@@ -59113,6 +60093,10 @@
     {
       "from": "/decklists/sakamoto-days-purple-natsuki-seba/exburst-saka-deck-in-testing-sakamoto-days-purple-natsuki-seba-143170.html",
       "to": "/decklists/taro-sakamoto-yellow/exburst-saka-deck-in-testing-sakamoto-days-purple-natsuki-seba-143170.html"
+    },
+    {
+      "from": "/decklists/sakamoto-days-purple-natsuki-seba/exburst-saka-hybrid-sakamoto-days-purple-natsuki-seba-147756.html",
+      "to": "/decklists/taro-sakamoto-yellow/exburst-saka-hybrid-sakamoto-days-purple-natsuki-seba-147756.html"
     },
     {
       "from": "/decklists/sakamoto-days-purple-natsuki-seba/exburst-saka-naga-deck-sakamoto-days-purple-natsuki-seba-89946.html",
@@ -59211,6 +60195,10 @@
       "to": "/decklists/taro-sakamoto-yellow/exburst-shop-sakamoto-days-purple-natsuki-seba-107701.html"
     },
     {
+      "from": "/decklists/sakamoto-days-purple-natsuki-seba/exburst-shopping-district-madness-sakamoto-days-purple-natsuki-s-90593.html",
+      "to": "/decklists/taro-sakamoto-yellow/exburst-shopping-district-madness-sakamoto-days-purple-natsuki-s-90593.html"
+    },
+    {
       "from": "/decklists/sakamoto-days-purple-natsuki-seba/exburst-sniping-i-guess-sakamoto-days-purple-natsuki-seba-118490.html",
       "to": "/decklists/taro-sakamoto-yellow/exburst-sniping-i-guess-sakamoto-days-purple-natsuki-seba-118490.html"
     },
@@ -59233,6 +60221,10 @@
     {
       "from": "/decklists/sakamoto-days-purple-natsuki-seba/exburst-taro-sakamoto-squad-sakamoto-days-purple-natsuki-seba-146883.html",
       "to": "/decklists/taro-sakamoto-yellow/exburst-taro-sakamoto-squad-sakamoto-days-purple-natsuki-seba-146883.html"
+    },
+    {
+      "from": "/decklists/sakamoto-days-purple-natsuki-seba/exburst-the-dollar-general-sakamoto-days-purple-natsuki-seba-90686.html",
+      "to": "/decklists/taro-sakamoto-yellow/exburst-the-dollar-general-sakamoto-days-purple-natsuki-seba-90686.html"
     },
     {
       "from": "/decklists/sakamoto-days-purple-natsuki-seba/exburst-trigger-sakamoto-days-purple-natsuki-seba-143863.html",
@@ -59261,6 +60253,10 @@
     {
       "from": "/decklists/sakamoto-days-purple-natsuki-seba/exburst-yellow-hybrid-testing-sakamoto-days-purple-natsuki-seba-141640.html",
       "to": "/decklists/taro-sakamoto-yellow/exburst-yellow-hybrid-testing-sakamoto-days-purple-natsuki-seba-141640.html"
+    },
+    {
+      "from": "/decklists/sakamoto-days-purple-natsuki-seba/exburst-yellow-sakamoto-hybrid-sakamoto-days-purple-natsuki-seb-143465.html",
+      "to": "/decklists/shin-asakura-yellow/exburst-yellow-sakamoto-hybrid-sakamoto-days-purple-natsuki-seb-143465.html"
     },
     {
       "from": "/decklists/sakamoto-days-purple-natsuki-seba/exburst-yellow-sakamoto-sakamoto-days-purple-natsuki-seba-90236.html",
@@ -59357,6 +60353,10 @@
     {
       "from": "/decklists/sakamoto-days-purple-natsuki-seba/tournament-6th-sakamoto-days-purple-natsuki-seba-142750.html",
       "to": "/decklists/natsuki-seba-purple/tournament-6th-sakamoto-days-purple-natsuki-seba-142750.html"
+    },
+    {
+      "from": "/decklists/sakamoto-days-purple-natsuki-seba/tournament-6th-sakamoto-days-purple-natsuki-seba-147688.html",
+      "to": "/decklists/shin-asakura-yellow/tournament-6th-sakamoto-days-purple-natsuki-seba-147688.html"
     },
     {
       "from": "/decklists/sakamoto-days-purple-natsuki-seba/tournament-7th-sakamoto-days-purple-natsuki-seba-141734.html",
@@ -61544,7 +62544,7 @@
     },
     {
       "from": "/decklists/sakamoto-days-yellow-heisuke-mashimo/contender-consensus.html",
-      "to": "/decklists/taro-sakamoto-yellow/contender-consensus.html"
+      "to": "/decklists/heisuke-mashimo-yellow/contender-consensus.html"
     },
     {
       "from": "/decklists/sakamoto-days-yellow-heisuke-mashimo/event-15th-sakamoto-days-yellow-heisuke-mashimo-1778210.html",
@@ -61624,7 +62624,11 @@
     },
     {
       "from": "/decklists/sakamoto-days-yellow-taro-sakamoto/contender-consensus.html",
-      "to": "/decklists/taro-sakamoto-yellow/contender-consensus-2.html"
+      "to": "/decklists/taro-sakamoto-yellow/contender-consensus.html"
+    },
+    {
+      "from": "/decklists/sakamoto-days-yellow-taro-sakamoto/event-4th-sakamoto-days-yellow-taro-sakamoto-1817849.html",
+      "to": "/decklists/taro-sakamoto-yellow/event-4th-sakamoto-days-yellow-taro-sakamoto-1817849.html"
     },
     {
       "from": "/decklists/sakamoto-days-yellow-taro-sakamoto/exburst-sakasnipe-sakamoto-days-yellow-taro-sakamoto-109382.html",
@@ -62339,6 +63343,10 @@
       "to": "/decklists/choi-jong-in-green/exburst-cha-cha-slide-solo-leveling-green-choi-jong-in-103885.html"
     },
     {
+      "from": "/decklists/solo-leveling-green-choi-jong-in/exburst-cha-hae-in-deck-solo-leveling-green-choi-jong-in-147061.html",
+      "to": "/decklists/cha-hae-in-green/exburst-cha-hae-in-deck-solo-leveling-green-choi-jong-in-147061.html"
+    },
+    {
       "from": "/decklists/solo-leveling-green-choi-jong-in/exburst-chamaxxing-solo-leveling-green-choi-jong-in-103007.html",
       "to": "/decklists/cha-hae-in-green/exburst-chamaxxing-solo-leveling-green-choi-jong-in-103007.html"
     },
@@ -62373,6 +63381,10 @@
     {
       "from": "/decklists/solo-leveling-green-choi-jong-in/exburst-purple-sung-jin-woo-solo-leveling-green-choi-jong-in-91117.html",
       "to": "/decklists/sung-jinwoo-purple/exburst-purple-sung-jin-woo-solo-leveling-green-choi-jong-in-91117.html"
+    },
+    {
+      "from": "/decklists/solo-leveling-green-choi-jong-in/exburst-shadow-army-pb-test-solo-leveling-green-choi-jong-in-147184.html",
+      "to": "/decklists/sung-jinwoo-purple/exburst-shadow-army-pb-test-solo-leveling-green-choi-jong-in-147184.html"
     },
     {
       "from": "/decklists/solo-leveling-green-choi-jong-in/exburst-shadow-army-solo-leveling-green-choi-jong-in-103746.html",
@@ -62437,6 +63449,30 @@
     {
       "from": "/decklists/solo-leveling-green-choi-jong-in/official-4th-place-solo-leveling-green-choi-jong-in-dvgfeq.html",
       "to": "/decklists/sung-jinwoo-purple/official-4th-place-solo-leveling-green-choi-jong-in-dvgfeq.html"
+    },
+    {
+      "from": "/decklists/solo-leveling-green-choi-jong-in/tournament-1st-solo-leveling-green-choi-jong-in-147702.html",
+      "to": "/decklists/sung-jinwoo-purple/tournament-1st-solo-leveling-green-choi-jong-in-147702.html"
+    },
+    {
+      "from": "/decklists/solo-leveling-green-choi-jong-in/tournament-2nd-solo-leveling-green-choi-jong-in-147684.html",
+      "to": "/decklists/sung-jinwoo-purple/tournament-2nd-solo-leveling-green-choi-jong-in-147684.html"
+    },
+    {
+      "from": "/decklists/solo-leveling-green-choi-jong-in/tournament-5th-solo-leveling-green-choi-jong-in-147705.html",
+      "to": "/decklists/sung-jinwoo-purple/tournament-5th-solo-leveling-green-choi-jong-in-147705.html"
+    },
+    {
+      "from": "/decklists/solo-leveling-green-choi-jong-in/tournament-5th-solo-leveling-green-choi-jong-in-147729.html",
+      "to": "/decklists/sung-jinwoo-purple/tournament-5th-solo-leveling-green-choi-jong-in-147729.html"
+    },
+    {
+      "from": "/decklists/solo-leveling-green-choi-jong-in/tournament-6th-solo-leveling-green-choi-jong-in-147706.html",
+      "to": "/decklists/sung-jinwoo-purple/tournament-6th-solo-leveling-green-choi-jong-in-147706.html"
+    },
+    {
+      "from": "/decklists/solo-leveling-green-choi-jong-in/tournament-8th-solo-leveling-green-choi-jong-in-147718.html",
+      "to": "/decklists/sung-jinwoo-purple/tournament-8th-solo-leveling-green-choi-jong-in-147718.html"
     },
     {
       "from": "/decklists/solo-leveling-green-choi-jong-in/web-solo-leveling-green-choi-jong-in-0-6-top-union-arena-decks-from-th.html",
@@ -62753,6 +63789,10 @@
     {
       "from": "/decklists/solo-leveling-purple-sung-jinwoo/exburst-go-to-sleep-solo-leveling-purple-sung-jinwoo-76928.html",
       "to": "/decklists/sung-jinwoo-purple/exburst-go-to-sleep-solo-leveling-purple-sung-jinwoo-76928.html"
+    },
+    {
+      "from": "/decklists/solo-leveling-purple-sung-jinwoo/exburst-purple-sung-jinwoo-solo-leveling-purple-sung-jinwoo-147233.html",
+      "to": "/decklists/sung-jinwoo-purple/exburst-purple-sung-jinwoo-solo-leveling-purple-sung-jinwoo-147233.html"
     },
     {
       "from": "/decklists/solo-leveling-purple-sung-jinwoo/exburst-shadow-army-solo-leveling-purple-sung-jinwoo-73630.html",
@@ -67411,6 +68451,10 @@
       "to": "/decklists/soshiro-hoshina-green/exburst-hoshi-kafka-soshiro-hoshina-100268.html"
     },
     {
+      "from": "/decklists/soshiro-hoshina/exburst-hoshikafka-soshiro-hoshina-147719.html",
+      "to": "/decklists/soshiro-hoshina-green/exburst-hoshikafka-soshiro-hoshina-147719.html"
+    },
+    {
       "from": "/decklists/soshiro-hoshina/exburst-hoshina-kafka-soshiro-hoshina-128609.html",
       "to": "/decklists/soshiro-hoshina-green/exburst-hoshina-kafka-soshiro-hoshina-128609.html"
     },
@@ -67947,6 +68991,10 @@
       "to": "/decklists/sinon-green/event-6th-sword-art-online-green-kirito-61837.html"
     },
     {
+      "from": "/decklists/sword-art-online-green-kirito/exburst-aincrad-pure-sword-art-online-green-kirito-147514.html",
+      "to": "/decklists/kirito-blue/exburst-aincrad-pure-sword-art-online-green-kirito-147514.html"
+    },
+    {
       "from": "/decklists/sword-art-online-green-kirito/exburst-aincrad-switch-sword-art-online-green-kirito-146896.html",
       "to": "/decklists/kirito-blue/exburst-aincrad-switch-sword-art-online-green-kirito-146896.html"
     },
@@ -67965,6 +69013,14 @@
     {
       "from": "/decklists/sword-art-online-green-kirito/exburst-alice-synthesis-thirty-deck-sword-art-online-green-kiri-143594.html",
       "to": "/decklists/kirito-yellow/exburst-alice-synthesis-thirty-deck-sword-art-online-green-kiri-143594.html"
+    },
+    {
+      "from": "/decklists/sword-art-online-green-kirito/exburst-alice-synthesis-thirty-deck-sword-art-online-green-kiri-147069.html",
+      "to": "/decklists/kirito-yellow/exburst-alice-synthesis-thirty-deck-sword-art-online-green-kiri-147069.html"
+    },
+    {
+      "from": "/decklists/sword-art-online-green-kirito/exburst-alice-trio-sword-art-online-green-kirito-147170.html",
+      "to": "/decklists/alice-synthesis-thirty-yellow/exburst-alice-trio-sword-art-online-green-kirito-147170.html"
     },
     {
       "from": "/decklists/sword-art-online-green-kirito/exburst-alice-yellow-sword-art-online-green-kirito-103439.html",
@@ -68011,6 +69067,10 @@
       "to": "/decklists/kirito-blue/exburst-bait-n-switch-sword-art-online-green-kirito-144505.html"
     },
     {
+      "from": "/decklists/sword-art-online-green-kirito/exburst-blue-asuna-deck-sword-art-online-green-kirito-134635.html",
+      "to": "/decklists/kirito-blue/exburst-blue-asuna-deck-sword-art-online-green-kirito-134635.html"
+    },
+    {
       "from": "/decklists/sword-art-online-green-kirito/exburst-blue-sao-aincrad-waltz-sword-art-online-green-kirito-32877.html",
       "to": "/decklists/asuna-blue/exburst-blue-sao-aincrad-waltz-sword-art-online-green-kirito-32877.html"
     },
@@ -68025,6 +69085,10 @@
     {
       "from": "/decklists/sword-art-online-green-kirito/exburst-ggo-sword-art-online-green-kirito-69140.html",
       "to": "/decklists/sinon-green/exburst-ggo-sword-art-online-green-kirito-69140.html"
+    },
+    {
+      "from": "/decklists/sword-art-online-green-kirito/exburst-ggo-sword-art-online-green-kirito-88677.html",
+      "to": "/decklists/sinon-green/exburst-ggo-sword-art-online-green-kirito-88677.html"
     },
     {
       "from": "/decklists/sword-art-online-green-kirito/exburst-goddess-sword-art-online-green-kirito-103416.html",
@@ -68051,8 +69115,16 @@
       "to": "/decklists/kirito-green/exburst-green-ggo-sinon-sword-art-online-green-kirito-142066.html"
     },
     {
+      "from": "/decklists/sword-art-online-green-kirito/exburst-green-mother-s-rosario-yuuki-aggro-sword-art-online-gre-111839.html",
+      "to": "/decklists/yuuki-green/exburst-green-mother-s-rosario-yuuki-aggro-sword-art-online-gre-111839.html"
+    },
+    {
       "from": "/decklists/sword-art-online-green-kirito/exburst-kirito-asuna-sword-art-online-green-kirito-54628.html",
       "to": "/decklists/kirito-blue/exburst-kirito-asuna-sword-art-online-green-kirito-54628.html"
+    },
+    {
+      "from": "/decklists/sword-art-online-green-kirito/exburst-kirito-sword-art-online-green-kirito-147104.html",
+      "to": "/decklists/kirito-blue/exburst-kirito-sword-art-online-green-kirito-147104.html"
     },
     {
       "from": "/decklists/sword-art-online-green-kirito/exburst-knights-sword-art-online-green-kirito-103642.html",
@@ -68061,6 +69133,10 @@
     {
       "from": "/decklists/sword-art-online-green-kirito/exburst-knights-sword-art-online-green-kirito-146744.html",
       "to": "/decklists/alice-synthesis-thirty-yellow/exburst-knights-sword-art-online-green-kirito-146744.html"
+    },
+    {
+      "from": "/decklists/sword-art-online-green-kirito/exburst-konners-deck-sword-art-online-green-kirito-147556.html",
+      "to": "/decklists/sinon-green/exburst-konners-deck-sword-art-online-green-kirito-147556.html"
     },
     {
       "from": "/decklists/sword-art-online-green-kirito/exburst-leafa-deck-sword-art-online-green-kirito-103504.html",
@@ -68127,6 +69203,10 @@
       "to": "/decklists/kirito-purple/exburst-purple-song-sword-art-online-green-kirito-103889.html"
     },
     {
+      "from": "/decklists/sword-art-online-green-kirito/exburst-rosario-lightsabers-sword-art-online-green-kirito-88727.html",
+      "to": "/decklists/yuuki-green/exburst-rosario-lightsabers-sword-art-online-green-kirito-88727.html"
+    },
+    {
       "from": "/decklists/sword-art-online-green-kirito/exburst-sao-blue-aincrad-sword-art-online-green-kirito-103789.html",
       "to": "/decklists/kirito-blue/exburst-sao-blue-aincrad-sword-art-online-green-kirito-103789.html"
     },
@@ -68179,6 +69259,14 @@
       "to": "/decklists/kirito-purple/exburst-smile-for-you-song-sword-art-online-green-kirito-142123.html"
     },
     {
+      "from": "/decklists/sword-art-online-green-kirito/exburst-song-and-dance-sword-art-online-green-kirito-88730.html",
+      "to": "/decklists/asuna-purple/exburst-song-and-dance-sword-art-online-green-kirito-88730.html"
+    },
+    {
+      "from": "/decklists/sword-art-online-green-kirito/exburst-starburst-stream-sword-art-online-green-kirito-88675.html",
+      "to": "/decklists/kirito-blue/exburst-starburst-stream-sword-art-online-green-kirito-88675.html"
+    },
+    {
       "from": "/decklists/sword-art-online-green-kirito/exburst-switch-v2-sword-art-online-green-kirito-18266.html",
       "to": "/decklists/asuna-blue/exburst-switch-v2-sword-art-online-green-kirito-18266.html"
     },
@@ -68199,6 +69287,10 @@
       "to": "/decklists/kirito-yellow/exburst-three-sword-art-online-green-kirito-70577.html"
     },
     {
+      "from": "/decklists/sword-art-online-green-kirito/exburst-ultimate-sniper-sword-art-online-green-kirito-147597.html",
+      "to": "/decklists/sinon-green/exburst-ultimate-sniper-sword-art-online-green-kirito-147597.html"
+    },
+    {
       "from": "/decklists/sword-art-online-green-kirito/exburst-upgraded-sao-starter-2-in-1-sword-art-online-green-kiri-142830.html",
       "to": "/decklists/kirito-blue/exburst-upgraded-sao-starter-2-in-1-sword-art-online-green-kiri-142830.html"
     },
@@ -68217,6 +69309,10 @@
     {
       "from": "/decklists/sword-art-online-green-kirito/exburst-yellow-leafa-earth-goddess-terraria-build-sword-art-onl-146649.html",
       "to": "/decklists/leafa-earth-goddess-terraria-yellow/exburst-yellow-leafa-earth-goddess-terraria-build-sword-art-onl-146649.html"
+    },
+    {
+      "from": "/decklists/sword-art-online-green-kirito/exburst-yellow-sao-goddess-final-sword-art-online-green-kirito-23823.html",
+      "to": "/decklists/leafa-earth-goddess-terraria-yellow/exburst-yellow-sao-goddess-final-sword-art-online-green-kirito-23823.html"
     },
     {
       "from": "/decklists/sword-art-online-green-kirito/exburst-yuna-deck-sword-art-online-green-kirito-60616.html",
@@ -70335,6 +71431,10 @@
       "to": "/decklists/benimaru-yellow/exburst-kijin-chaos-that-time-i-got-reincarnated-as-a-slime-blu-102900.html"
     },
     {
+      "from": "/decklists/that-time-i-got-reincarnated-as-a-slime-blue-rimuru/exburst-kijin-if-it-was-somewhat-better-that-time-i-got-reincar-147571.html",
+      "to": "/decklists/shion-blue/exburst-kijin-if-it-was-somewhat-better-that-time-i-got-reincar-147571.html"
+    },
+    {
       "from": "/decklists/that-time-i-got-reincarnated-as-a-slime-blue-rimuru/exburst-kijin-rush-that-time-i-got-reincarnated-as-a-slime-blue-102827.html",
       "to": "/decklists/benimaru-yellow/exburst-kijin-rush-that-time-i-got-reincarnated-as-a-slime-blue-102827.html"
     },
@@ -70543,6 +71643,10 @@
       "to": "/decklists/rimuru-purple/exburst-purple-slime-that-time-i-got-reincarnated-as-a-slime-bl-102477.html"
     },
     {
+      "from": "/decklists/that-time-i-got-reincarnated-as-a-slime-blue-rimuru/exburst-purple-slime-that-time-i-got-reincarnated-as-a-slime-bl-147246.html",
+      "to": "/decklists/shion-purple/exburst-purple-slime-that-time-i-got-reincarnated-as-a-slime-bl-147246.html"
+    },
+    {
       "from": "/decklists/that-time-i-got-reincarnated-as-a-slime-blue-rimuru/exburst-purple-test-that-time-i-got-reincarnated-as-a-slime-blu-103721.html",
       "to": "/decklists/shion-purple/exburst-purple-test-that-time-i-got-reincarnated-as-a-slime-blu-103721.html"
     },
@@ -70565,6 +71669,10 @@
     {
       "from": "/decklists/that-time-i-got-reincarnated-as-a-slime-blue-rimuru/exburst-rimuru-and-milim-that-time-i-got-reincarnated-as-a-slim-103271.html",
       "to": "/decklists/milim-green/exburst-rimuru-and-milim-that-time-i-got-reincarnated-as-a-slim-103271.html"
+    },
+    {
+      "from": "/decklists/that-time-i-got-reincarnated-as-a-slime-blue-rimuru/exburst-rimuru-blue-that-time-i-got-reincarnated-as-a-slime-blu-147539.html",
+      "to": "/decklists/rimuru-blue/exburst-rimuru-blue-that-time-i-got-reincarnated-as-a-slime-blu-147539.html"
     },
     {
       "from": "/decklists/that-time-i-got-reincarnated-as-a-slime-blue-rimuru/exburst-rimuru-build-that-time-i-got-reincarnated-as-a-slime-bl-102638.html",
@@ -70633,6 +71741,10 @@
     {
       "from": "/decklists/that-time-i-got-reincarnated-as-a-slime-blue-rimuru/exburst-rimuru-shion-that-time-i-got-reincarnated-as-a-slime-bl-142378.html",
       "to": "/decklists/rimuru-blue/exburst-rimuru-shion-that-time-i-got-reincarnated-as-a-slime-bl-142378.html"
+    },
+    {
+      "from": "/decklists/that-time-i-got-reincarnated-as-a-slime-blue-rimuru/exburst-rimuru-shion-that-time-i-got-reincarnated-as-a-slime-bl-147559.html",
+      "to": "/decklists/rimuru-purple/exburst-rimuru-shion-that-time-i-got-reincarnated-as-a-slime-bl-147559.html"
     },
     {
       "from": "/decklists/that-time-i-got-reincarnated-as-a-slime-blue-rimuru/exburst-rimuru-shizu-that-time-i-got-reincarnated-as-a-slime-bl-102967.html",
@@ -70861,6 +71973,14 @@
     {
       "from": "/decklists/that-time-i-got-reincarnated-as-a-slime-blue-rimuru/exburst-yellow-shuna-build-that-time-i-got-reincarnated-as-a-sl-102606.html",
       "to": "/decklists/shuna-yellow/exburst-yellow-shuna-build-that-time-i-got-reincarnated-as-a-sl-102606.html"
+    },
+    {
+      "from": "/decklists/that-time-i-got-reincarnated-as-a-slime-blue-rimuru/exburst-yellow-slime-that-time-i-got-reincarnated-as-a-slime-bl-147237.html",
+      "to": "/decklists/rimuru-yellow/exburst-yellow-slime-that-time-i-got-reincarnated-as-a-slime-bl-147237.html"
+    },
+    {
+      "from": "/decklists/that-time-i-got-reincarnated-as-a-slime-blue-rimuru/tournament-2nd-that-time-i-got-reincarnated-as-a-slime-blue-rim-147674.html",
+      "to": "/decklists/rimuru-blue/tournament-2nd-that-time-i-got-reincarnated-as-a-slime-blue-rim-147674.html"
     },
     {
       "from": "/decklists/that-time-i-got-reincarnated-as-a-slime-blue-rimuru/tournament-4th-that-time-i-got-reincarnated-as-a-slime-blue-rim-145572.html",
@@ -73235,6 +74355,10 @@
       "to": "/decklists/kusuri-yakuzen-green/exburst-100-events-shizuka-the-100-girlfriends-green-kusuri-yak-103506.html"
     },
     {
+      "from": "/decklists/the-100-girlfriends-green-kusuri-yakuzen/exburst-100-events-shizuka-the-100-girlfriends-green-kusuri-yak-147695.html",
+      "to": "/decklists/kusuri-yakuzen-green/exburst-100-events-shizuka-the-100-girlfriends-green-kusuri-yak-147695.html"
+    },
+    {
       "from": "/decklists/the-100-girlfriends-green-kusuri-yakuzen/exburst-100-events-the-100-girlfriends-green-kusuri-yakuzen-102453.html",
       "to": "/decklists/shizuka-yoshimoto-green/exburst-100-events-the-100-girlfriends-green-kusuri-yakuzen-102453.html"
     },
@@ -73297,6 +74421,10 @@
     {
       "from": "/decklists/the-100-girlfriends-green-kusuri-yakuzen/exburst-family-matters-the-100-girlfriends-green-kusuri-yakuzen-102380.html",
       "to": "/decklists/hakari-hanazono-yellow/exburst-family-matters-the-100-girlfriends-green-kusuri-yakuzen-102380.html"
+    },
+    {
+      "from": "/decklists/the-100-girlfriends-green-kusuri-yakuzen/exburst-first-two-loves-the-100-girlfriends-green-kusuri-yakuze-147641.html",
+      "to": "/decklists/karane-inda-yellow/exburst-first-two-loves-the-100-girlfriends-green-kusuri-yakuze-147641.html"
     },
     {
       "from": "/decklists/the-100-girlfriends-green-kusuri-yakuzen/exburst-full-nano-deck-with-snipe-the-100-girlfriends-green-kus-102876.html",
@@ -73515,6 +74643,10 @@
       "to": "/decklists/kusuri-yakuzen-green/exburst-kusuri-nano-the-100-girlfriends-green-kusuri-yakuzen-146511.html"
     },
     {
+      "from": "/decklists/the-100-girlfriends-green-kusuri-yakuzen/exburst-kusuri-nano-the-100-girlfriends-green-kusuri-yakuzen-147205.html",
+      "to": "/decklists/nano-eiai-green/exburst-kusuri-nano-the-100-girlfriends-green-kusuri-yakuzen-147205.html"
+    },
+    {
       "from": "/decklists/the-100-girlfriends-green-kusuri-yakuzen/exburst-kusuri-nano-v1-the-100-girlfriends-green-kusuri-yakuzen-103969.html",
       "to": "/decklists/nano-eiai-green/exburst-kusuri-nano-v1-the-100-girlfriends-green-kusuri-yakuzen-103969.html"
     },
@@ -73627,6 +74759,10 @@
       "to": "/decklists/kusuri-yakuzen-green/exburst-science-the-100-girlfriends-green-kusuri-yakuzen-102803.html"
     },
     {
+      "from": "/decklists/the-100-girlfriends-green-kusuri-yakuzen/exburst-shizuka-control-the-100-girlfriends-green-kusuri-yakuze-147519.html",
+      "to": "/decklists/shizuka-yoshimoto-green/exburst-shizuka-control-the-100-girlfriends-green-kusuri-yakuze-147519.html"
+    },
+    {
       "from": "/decklists/the-100-girlfriends-green-kusuri-yakuzen/exburst-shizuka-deck-the-100-girlfriends-green-kusuri-yakuzen-102751.html",
       "to": "/decklists/nano-eiai-green/exburst-shizuka-deck-the-100-girlfriends-green-kusuri-yakuzen-102751.html"
     },
@@ -73689,6 +74825,10 @@
     {
       "from": "/decklists/the-100-girlfriends-green-kusuri-yakuzen/exburst-vincent-s-karane-inda-deck-the-100-girlfriends-green-ku-146948.html",
       "to": "/decklists/karane-inda-yellow/exburst-vincent-s-karane-inda-deck-the-100-girlfriends-green-ku-146948.html"
+    },
+    {
+      "from": "/decklists/the-100-girlfriends-green-kusuri-yakuzen/exburst-vincent-s-karane-inda-deck-the-100-girlfriends-green-ku-147198.html",
+      "to": "/decklists/karane-inda-yellow/exburst-vincent-s-karane-inda-deck-the-100-girlfriends-green-ku-147198.html"
     },
     {
       "from": "/decklists/the-100-girlfriends-green-kusuri-yakuzen/exburst-vincent-s-shizukai-deck-the-100-girlfriends-green-kusur-146606.html",
@@ -75783,6 +76923,10 @@
       "to": "/decklists/ken-kaneki-red/exburst-aogiri-tree-tokyo-ghoul-purple-ken-kaneki-145583.html"
     },
     {
+      "from": "/decklists/tokyo-ghoul-purple-ken-kaneki/exburst-arima-ccg-tokyo-ghoul-purple-ken-kaneki-88705.html",
+      "to": "/decklists/kisho-arima-yellow/exburst-arima-ccg-tokyo-ghoul-purple-ken-kaneki-88705.html"
+    },
+    {
       "from": "/decklists/tokyo-ghoul-purple-ken-kaneki/exburst-big-kaneki-tokyo-ghoul-purple-ken-kaneki-142320.html",
       "to": "/decklists/ken-kaneki-purple/exburst-big-kaneki-tokyo-ghoul-purple-ken-kaneki-142320.html"
     },
@@ -75865,6 +77009,10 @@
     {
       "from": "/decklists/tokyo-ghoul-purple-ken-kaneki/exburst-ken-kaneki-deck-tokyo-ghoul-purple-ken-kaneki-146351.html",
       "to": "/decklists/ken-kaneki-purple/exburst-ken-kaneki-deck-tokyo-ghoul-purple-ken-kaneki-146351.html"
+    },
+    {
+      "from": "/decklists/tokyo-ghoul-purple-ken-kaneki/exburst-ken-kaneki-shu-tokyo-ghoul-purple-ken-kaneki-147517.html",
+      "to": "/decklists/ken-kaneki-purple/exburst-ken-kaneki-shu-tokyo-ghoul-purple-ken-kaneki-147517.html"
     },
     {
       "from": "/decklists/tokyo-ghoul-purple-ken-kaneki/exburst-kenwoo-tokyo-ghoul-purple-ken-kaneki-103949.html",
@@ -75963,6 +77111,10 @@
       "to": "/decklists/kotaro-amon-red/exburst-red-ccg-desu-ka-tokyo-ghoul-purple-ken-kaneki-102417.html"
     },
     {
+      "from": "/decklists/tokyo-ghoul-purple-ken-kaneki/exburst-red-ccg-tokyo-ghoul-purple-ken-kaneki-84809.html",
+      "to": "/decklists/kotaro-amon-red/exburst-red-ccg-tokyo-ghoul-purple-ken-kaneki-84809.html"
+    },
+    {
       "from": "/decklists/tokyo-ghoul-purple-ken-kaneki/exburst-saiko-tokyo-ghoul-purple-ken-kaneki-142662.html",
       "to": "/decklists/haise-sasaki-yellow/exburst-saiko-tokyo-ghoul-purple-ken-kaneki-142662.html"
     },
@@ -76003,6 +77155,10 @@
       "to": "/decklists/haise-sasaki-yellow/exburst-toru-mutsuki-tempo-tokyo-ghoul-purple-ken-kaneki-146884.html"
     },
     {
+      "from": "/decklists/tokyo-ghoul-purple-ken-kaneki/exburst-touka-kaneki-tokyo-ghoul-purple-ken-kaneki-119813.html",
+      "to": "/decklists/touka-kirishima-purple/exburst-touka-kaneki-tokyo-ghoul-purple-ken-kaneki-119813.html"
+    },
+    {
       "from": "/decklists/tokyo-ghoul-purple-ken-kaneki/exburst-touka-kaneki-tokyo-ghoul-purple-ken-kaneki-141967.html",
       "to": "/decklists/touka-kirishima-purple/exburst-touka-kaneki-tokyo-ghoul-purple-ken-kaneki-141967.html"
     },
@@ -76013,6 +77169,10 @@
     {
       "from": "/decklists/tokyo-ghoul-purple-ken-kaneki/exburst-touka-kirishima-deck-tokyo-ghoul-purple-ken-kaneki-93372.html",
       "to": "/decklists/touka-kirishima-purple/exburst-touka-kirishima-deck-tokyo-ghoul-purple-ken-kaneki-93372.html"
+    },
+    {
+      "from": "/decklists/tokyo-ghoul-purple-ken-kaneki/exburst-touka-tokyo-ghoul-purple-ken-kaneki-93464.html",
+      "to": "/decklists/touka-kirishima-purple/exburst-touka-tokyo-ghoul-purple-ken-kaneki-93464.html"
     },
     {
       "from": "/decklists/tokyo-ghoul-purple-ken-kaneki/exburst-touken-tokyo-ghoul-purple-ken-kaneki-142389.html",
@@ -76049,6 +77209,10 @@
     {
       "from": "/decklists/tokyo-ghoul-purple-ken-kaneki/tournament-1st-tokyo-ghoul-purple-ken-kaneki-144055.html",
       "to": "/decklists/haise-sasaki-yellow/tournament-1st-tokyo-ghoul-purple-ken-kaneki-144055.html"
+    },
+    {
+      "from": "/decklists/tokyo-ghoul-purple-ken-kaneki/tournament-1st-tokyo-ghoul-purple-ken-kaneki-147721.html",
+      "to": "/decklists/ken-kaneki-purple/tournament-1st-tokyo-ghoul-purple-ken-kaneki-147721.html"
     },
     {
       "from": "/decklists/tokyo-ghoul-purple-ken-kaneki/tournament-20th-tokyo-ghoul-purple-ken-kaneki-145106.html",
@@ -77743,6 +78907,10 @@
       "to": "/decklists/kazuma-kuwabara-green/exburst-gen-kawabunga-yu-yu-hakusho-purple-younger-toguro-56951.html"
     },
     {
+      "from": "/decklists/yu-yu-hakusho-purple-younger-toguro/exburst-green-kuwabara-friends-yu-yu-hakusho-purple-younger-tog-147226.html",
+      "to": "/decklists/kazuma-kuwabara-green/exburst-green-kuwabara-friends-yu-yu-hakusho-purple-younger-tog-147226.html"
+    },
+    {
       "from": "/decklists/yu-yu-hakusho-purple-younger-toguro/exburst-hhhh-yu-yu-hakusho-purple-younger-toguro-103571.html",
       "to": "/decklists/zeru-purple/exburst-hhhh-yu-yu-hakusho-purple-younger-toguro-103571.html"
     },
@@ -77847,6 +79015,10 @@
       "to": "/decklists/kazuma-kuwabara-green/exburst-kuwabara-yu-yu-hakusho-purple-younger-toguro-143598.html"
     },
     {
+      "from": "/decklists/yu-yu-hakusho-purple-younger-toguro/exburst-purple-jin-yu-yu-hakusho-purple-younger-toguro-147221.html",
+      "to": "/decklists/jin-purple/exburst-purple-jin-yu-yu-hakusho-purple-younger-toguro-147221.html"
+    },
+    {
       "from": "/decklists/yu-yu-hakusho-purple-younger-toguro/exburst-purple-toguro-brothers-yu-yu-hakusho-purple-younger-tog-102384.html",
       "to": "/decklists/younger-toguro-purple/exburst-purple-toguro-brothers-yu-yu-hakusho-purple-younger-tog-102384.html"
     },
@@ -77857,6 +79029,14 @@
     {
       "from": "/decklists/yu-yu-hakusho-purple-younger-toguro/exburst-purple-yyh-big-boy-yu-yu-hakusho-purple-younger-toguro-103234.html",
       "to": "/decklists/younger-toguro-purple/exburst-purple-yyh-big-boy-yu-yu-hakusho-purple-younger-toguro-103234.html"
+    },
+    {
+      "from": "/decklists/yu-yu-hakusho-purple-younger-toguro/exburst-red-hiei-kurama-yu-yu-hakusho-purple-younger-toguro-147222.html",
+      "to": "/decklists/youko-kurama-green/exburst-red-hiei-kurama-yu-yu-hakusho-purple-younger-toguro-147222.html"
+    },
+    {
+      "from": "/decklists/yu-yu-hakusho-purple-younger-toguro/exburst-red-hiei-yukina-yu-yu-hakusho-purple-younger-toguro-147223.html",
+      "to": "/decklists/hiei-red/exburst-red-hiei-yukina-yu-yu-hakusho-purple-younger-toguro-147223.html"
     },
     {
       "from": "/decklists/yu-yu-hakusho-purple-younger-toguro/exburst-red-yyh-events-yu-yu-hakusho-purple-younger-toguro-103229.html",
@@ -77875,12 +79055,20 @@
       "to": "/decklists/younger-toguro-purple/exburst-togobros-yu-yu-hakusho-purple-younger-toguro-118740.html"
     },
     {
+      "from": "/decklists/yu-yu-hakusho-purple-younger-toguro/exburst-toguro-100-power-yu-yu-hakusho-purple-younger-toguro-56143.html",
+      "to": "/decklists/younger-toguro-purple/exburst-toguro-100-power-yu-yu-hakusho-purple-younger-toguro-56143.html"
+    },
+    {
       "from": "/decklists/yu-yu-hakusho-purple-younger-toguro/exburst-toguro-brothers-yu-yu-hakusho-purple-younger-toguro-54215.html",
       "to": "/decklists/younger-toguro-purple/exburst-toguro-brothers-yu-yu-hakusho-purple-younger-toguro-54215.html"
     },
     {
       "from": "/decklists/yu-yu-hakusho-purple-younger-toguro/exburst-toguro-deck-yu-yu-hakusho-purple-younger-toguro-143098.html",
       "to": "/decklists/younger-toguro-purple/exburst-toguro-deck-yu-yu-hakusho-purple-younger-toguro-143098.html"
+    },
+    {
+      "from": "/decklists/yu-yu-hakusho-purple-younger-toguro/exburst-toguro-is-the-trigger-yu-yu-hakusho-purple-younger-togur-48602.html",
+      "to": "/decklists/younger-toguro-purple/exburst-toguro-is-the-trigger-yu-yu-hakusho-purple-younger-togur-48602.html"
     },
     {
       "from": "/decklists/yu-yu-hakusho-purple-younger-toguro/exburst-toguro-yu-yu-hakusho-purple-younger-toguro-142876.html",
@@ -77953,6 +79141,10 @@
     {
       "from": "/decklists/yu-yu-hakusho-purple-younger-toguro/exburst-yusuke-urameshi-yu-yu-hakusho-purple-younger-toguro-144677.html",
       "to": "/decklists/yusuke-urameshi-green/exburst-yusuke-urameshi-yu-yu-hakusho-purple-younger-toguro-144677.html"
+    },
+    {
+      "from": "/decklists/yu-yu-hakusho-purple-younger-toguro/exburst-yusuke-yu-yu-hakusho-purple-younger-toguro-56166.html",
+      "to": "/decklists/yusuke-urameshi-green/exburst-yusuke-yu-yu-hakusho-purple-younger-toguro-56166.html"
     },
     {
       "from": "/decklists/yu-yu-hakusho-purple-younger-toguro/exburst-yusuke-yu-yu-hakusho-purple-younger-toguro-70544.html",
@@ -78403,6 +79595,10 @@
       "to": "/decklists/asta-purple.html"
     },
     {
+      "from": "/decklists/asta-red/contender-consensus.html",
+      "to": "/decklists/asta-red.html"
+    },
+    {
       "from": "/decklists/asuka-shikinami-langley-purple.html",
       "to": "/decklists/asuka-shikinami-langley.html"
     },
@@ -78533,6 +79729,10 @@
     {
       "from": "/decklists/black-clover-asta/contender-consensus.html",
       "to": "/decklists/asta.html"
+    },
+    {
+      "from": "/decklists/black-clover-red-asta/contender-consensus.html",
+      "to": "/characters.html"
     },
     {
       "from": "/decklists/bleach-90-only-kenny/contender-consensus.html",
@@ -78688,6 +79888,10 @@
     },
     {
       "from": "/decklists/chihiro-rokuhira-purple/contender-consensus-2.html",
+      "to": "/decklists/chihiro-rokuhira-purple.html"
+    },
+    {
+      "from": "/decklists/chihiro-rokuhira-purple/contender-consensus.html",
       "to": "/decklists/chihiro-rokuhira-purple.html"
     },
     {
@@ -80159,10 +81363,6 @@
       "to": "/decklists/heisuke-mashimo-yellow.html"
     },
     {
-      "from": "/decklists/heisuke-mashimo-yellow/contender-consensus.html",
-      "to": "/decklists/heisuke-mashimo-yellow.html"
-    },
-    {
       "from": "/decklists/hiei-green.html",
       "to": "/decklists/hiei.html"
     },
@@ -80276,10 +81476,6 @@
     },
     {
       "from": "/decklists/iori-samura-purple/contender-consensus-2.html",
-      "to": "/decklists/iori-samura-purple.html"
-    },
-    {
-      "from": "/decklists/iori-samura-purple/contender-consensus.html",
       "to": "/decklists/iori-samura-purple.html"
     },
     {
@@ -81369,6 +82565,10 @@
     {
       "from": "/decklists/takamura.html",
       "to": "/characters.html"
+    },
+    {
+      "from": "/decklists/taro-sakamoto-yellow/contender-consensus-2.html",
+      "to": "/decklists/taro-sakamoto-yellow.html"
     },
     {
       "from": "/decklists/taro-sakamoto-yellow/contender-consensus-3.html",
