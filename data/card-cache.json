@@ -130746,11 +130746,13 @@
     "cost": "1",
     "ap": "1",
     "bp": "1500",
-    "trigger": "",
+    "trigger": "-",
     "types": "",
     "title": "My Hero Academia",
     "image": "https://tcgcontender.com/cdn/cards/unionarena/1374167/2440937.webp",
-    "source": "https://tcgcontender.com/unionarena/cards/fumikage-tokoyami-077"
+    "source": "https://tcgcontender.com/unionarena/cards/fumikage-tokoyami-077",
+    "effect": "[When Played] Return one other character on your field with 1 or less required energy to your hand. If you cannot, return this character to your hand.",
+    "rarity": "U"
   },
   "MHA-1-007": {
     "id": "MHA-1-007",
@@ -133152,5 +133154,22 @@
     "category": "Character",
     "source": "https://www.unionarena-tcg.com/na/cardlist/detail.php?card_no=UE25BT/MHA-1-069",
     "image": "https://www.unionarena-tcg.com/na/images/cardlist/card/UE25BT_MHA-1-069.png"
+  },
+  "UE25BT/MHA-1-077": {
+    "id": "UE25BT/MHA-1-077",
+    "name": "Fumikage Tokoyami",
+    "rarity": "U",
+    "type": "Character",
+    "bp": "1500",
+    "ap": "1",
+    "effect": "[When Played] Return one other character on your field with 1 or less required energy to your hand. If you cannot, return this character to your hand.",
+    "trigger": "-",
+    "title": "My Hero Academia",
+    "color": "Red",
+    "cost": "1",
+    "generated": "Red",
+    "category": "Character",
+    "source": "https://www.unionarena-tcg.com/na/cardlist/detail.php?card_no=UE25BT/MHA-1-077",
+    "image": "https://www.unionarena-tcg.com/na/images/cardlist/card/UE25BT_MHA-1-077.png"
   }
 }
