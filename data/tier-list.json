@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12",
-  "recent_from": "2026-10-28",
+  "updated": "2026-12-13",
+  "recent_from": "2026-10-29",
   "characters": [
     {
       "name": "Ichigo Kurosaki",
@@ -9,9 +9,9 @@
       "page": "decklists/ichigo-kurosaki.html",
       "recent_top8": 84,
       "recent_results": 101,
-      "meta_share": 0.20384234860612688,
+      "meta_share": 0.3029247635539686,
       "contender_tier": "1",
-      "score": 639.492
+      "score": 645.446
     },
     {
       "name": "Renji Abarai",
@@ -20,9 +20,9 @@
       "page": "decklists/renji-abarai.html",
       "recent_top8": 29,
       "recent_results": 49,
-      "meta_share": 0.04433109894929514,
+      "meta_share": 0.036456672890447836,
       "contender_tier": "2",
-      "score": 289.917
+      "score": 290.023
     },
     {
       "name": "Kenpachi Zaraki",
@@ -31,20 +31,9 @@
       "page": "decklists/kenpachi-zaraki.html",
       "recent_top8": 36,
       "recent_results": 39,
-      "meta_share": 0.11904130934398587,
+      "meta_share": 0.09108282986057596,
       "contender_tier": "1",
-      "score": 276.402
-    },
-    {
-      "name": "Evangelion Proto Type-00",
-      "title": "Evangelion",
-      "tier": "A",
-      "page": "decklists/evangelion-proto-type-00.html",
-      "recent_top8": 36,
-      "recent_results": 44,
-      "meta_share": 0.026240796450606833,
-      "contender_tier": "1",
-      "score": 271.262
+      "score": 276.004
     },
     {
       "name": "Taro Sakamoto",
@@ -53,20 +42,31 @@
       "page": "decklists/taro-sakamoto.html",
       "recent_top8": 29,
       "recent_results": 41,
-      "meta_share": 0.03504702774863163,
+      "meta_share": 0.03710544121345079,
       "contender_tier": "1",
-      "score": 252.302
+      "score": 252.905
+    },
+    {
+      "name": "Evangelion Proto Type-00",
+      "title": "Evangelion",
+      "tier": "A",
+      "page": "decklists/evangelion-proto-type-00.html",
+      "recent_top8": 31,
+      "recent_results": 39,
+      "meta_share": 0.015571454725237114,
+      "contender_tier": "2",
+      "score": 238.729
     },
     {
       "name": "Kenshin Himura",
       "title": "Rurouni Kenshin",
       "tier": "A",
       "page": "decklists/kenshin-himura.html",
-      "recent_top8": 32,
-      "recent_results": 36,
-      "meta_share": 0.013944967114305231,
-      "contender_tier": "3",
-      "score": 203.747
+      "recent_top8": 31,
+      "recent_results": 34,
+      "meta_share": 0.024411424700489015,
+      "contender_tier": "2",
+      "score": 203.421
     },
     {
       "name": "Cinderella",
@@ -75,9 +75,9 @@
       "page": "decklists/cinderella.html",
       "recent_top8": 29,
       "recent_results": 35,
-      "meta_share": 0.031701487216522294,
+      "meta_share": 0.03514035222811437,
       "contender_tier": "3",
-      "score": 201.585
+      "score": 200.757
     },
     {
       "name": "Sung Jinwoo",
@@ -86,9 +86,9 @@
       "page": "decklists/sung-jinwoo.html",
       "recent_top8": 34,
       "recent_results": 41,
-      "meta_share": 0.028263517638127723,
-      "contender_tier": "1",
-      "score": 200.713
+      "meta_share": 0.016906584562050013,
+      "contender_tier": "2",
+      "score": 192.395
     },
     {
       "name": "Mayuri Kurotsuchi",
@@ -97,9 +97,9 @@
       "page": "decklists/mayuri-kurotsuchi.html",
       "recent_top8": 21,
       "recent_results": 31,
-      "meta_share": 0.0528691025241416,
+      "meta_share": 0.031791419993404374,
       "contender_tier": "2",
-      "score": 180.693
+      "score": 180.14
     },
     {
       "name": "Byakuya Kuchiki",
@@ -108,9 +108,20 @@
       "page": "decklists/byakuya-kuchiki.html",
       "recent_top8": 16,
       "recent_results": 25,
-      "meta_share": 0.043538527441504014,
+      "meta_share": 0.02618072835935074,
       "contender_tier": "2",
-      "score": 164.677
+      "score": 164.059
+    },
+    {
+      "name": "Shunsui Kyoraku",
+      "title": "Bleach",
+      "tier": "B",
+      "page": "decklists/shunsui-kyoraku.html",
+      "recent_top8": 13,
+      "recent_results": 13,
+      "meta_share": 0.023263582496297258,
+      "contender_tier": "1",
+      "score": 157.813
     },
     {
       "name": "Rem",
@@ -119,9 +130,9 @@
       "page": "decklists/rem.html",
       "recent_top8": 18,
       "recent_results": 23,
-      "meta_share": 0.01593729869491434,
+      "meta_share": 0.009531948738850654,
       "contender_tier": "2",
-      "score": 152.947
+      "score": 152.127
     },
     {
       "name": "Eren Jaeger (Attack Titan)",
@@ -130,20 +141,9 @@
       "page": "decklists/eren-jaeger-attack-titan.html",
       "recent_top8": 18,
       "recent_results": 27,
-      "meta_share": 0.03316196217859834,
+      "meta_share": 0.01994105852172924,
       "contender_tier": "2",
-      "score": 147.508
-    },
-    {
-      "name": "Shunsui Kyoraku",
-      "title": "Bleach",
-      "tier": "B",
-      "page": "decklists/shunsui-kyoraku.html",
-      "recent_top8": 11,
-      "recent_results": 11,
-      "meta_share": 0.009167400438482009,
-      "contender_tier": "2",
-      "score": 138.258
+      "score": 146.847
     },
     {
       "name": "Chainsaw Man",
@@ -152,9 +152,9 @@
       "page": "decklists/chainsaw-man.html",
       "recent_top8": 19,
       "recent_results": 22,
-      "meta_share": 0.04295426092129678,
-      "contender_tier": "2",
-      "score": 104.248
+      "meta_share": 0.025688950562632144,
+      "contender_tier": "1",
+      "score": 110.384
     },
     {
       "name": "Mari Makinami Illustrious",
@@ -163,9 +163,9 @@
       "page": "decklists/mari-makinami-illustrious.html",
       "recent_top8": 17,
       "recent_results": 23,
-      "meta_share": 0.003996693226266854,
+      "meta_share": 0.0024033045176627367,
       "contender_tier": "3",
-      "score": 99.1
+      "score": 99.02
     },
     {
       "name": "Shin Asakura",
@@ -174,53 +174,20 @@
       "page": "decklists/shin-asakura.html",
       "recent_top8": 15,
       "recent_results": 18,
-      "meta_share": 0.008197736071270969,
+      "meta_share": 0.021007000451659638,
       "contender_tier": "2",
-      "score": 77.81
-    },
-    {
-      "name": "Inuyasha",
-      "title": "Inuyasha",
-      "tier": "B",
-      "page": "decklists/inuyasha.html",
-      "recent_top8": 13,
-      "recent_results": 13,
-      "meta_share": 0.0004612486888575043,
-      "contender_tier": "5",
-      "score": 77.423
-    },
-    {
-      "name": "Rimuru",
-      "title": "That Time I Got Reincarnated As A Slime",
-      "tier": "C",
-      "page": "decklists/rimuru.html",
-      "recent_top8": 11,
-      "recent_results": 13,
-      "meta_share": 0.002746276175261146,
-      "contender_tier": "3",
-      "score": 72.287
+      "score": 78.45
     },
     {
       "name": "Aki Hayakawa",
       "title": "Chainsaw Man",
-      "tier": "C",
+      "tier": "B",
       "page": "decklists/aki-hayakawa.html",
       "recent_top8": 10,
       "recent_results": 12,
-      "meta_share": 0.001513514429527908,
-      "contender_tier": "4",
-      "score": 71.676
-    },
-    {
-      "name": "Bomb Devil",
-      "title": "Chainsaw Man",
-      "tier": "C",
-      "page": "decklists/bomb-devil.html",
-      "recent_top8": 7,
-      "recent_results": 11,
-      "meta_share": 0.004332765436982626,
-      "contender_tier": "2",
-      "score": 67.517
+      "meta_share": 0.015471893793636384,
+      "contender_tier": "3",
+      "score": 74.374
     },
     {
       "name": "Eren Jaeger (Doomsday Titan)",
@@ -234,6 +201,39 @@
       "score": 66.6
     },
     {
+      "name": "Inuyasha",
+      "title": "Inuyasha",
+      "tier": "C",
+      "page": "decklists/inuyasha.html",
+      "recent_top8": 11,
+      "recent_results": 11,
+      "meta_share": 0.0002773595557477095,
+      "contender_tier": "5",
+      "score": 66.314
+    },
+    {
+      "name": "Bomb Devil",
+      "title": "Chainsaw Man",
+      "tier": "C",
+      "page": "decklists/bomb-devil.html",
+      "recent_top8": 7,
+      "recent_results": 11,
+      "meta_share": 0.0025587302631402986,
+      "contender_tier": "3",
+      "score": 64.678
+    },
+    {
+      "name": "Shinji Ikari",
+      "title": "Evangelion",
+      "tier": "C",
+      "page": "decklists/shinji-ikari.html",
+      "recent_top8": 7,
+      "recent_results": 9,
+      "meta_share": 0.024116266862440762,
+      "contender_tier": "2",
+      "score": 63.156
+    },
+    {
       "name": "Bambietta Basterbine",
       "title": "Bleach",
       "tier": "C",
@@ -242,7 +242,7 @@
       "recent_results": 7,
       "meta_share": 0.0,
       "contender_tier": "",
-      "score": 62.35
+      "score": 62.6
     },
     {
       "name": "Emilia",
@@ -252,8 +252,8 @@
       "recent_top8": 6,
       "recent_results": 7,
       "meta_share": 0.0,
-      "contender_tier": "4",
-      "score": 53.1
+      "contender_tier": "",
+      "score": 51.1
     },
     {
       "name": "Beatrice",
@@ -262,9 +262,9 @@
       "page": "decklists/beatrice.html",
       "recent_top8": 3,
       "recent_results": 3,
-      "meta_share": 0.004966357593477892,
+      "meta_share": 0.0029863862360741344,
       "contender_tier": "4",
-      "score": 24.648
+      "score": 24.549
     }
   ]
 }
