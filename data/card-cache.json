@@ -131754,11 +131754,13 @@
     "cost": "1",
     "ap": "1",
     "bp": "1500",
-    "trigger": "",
+    "trigger": "-",
     "types": "Class A",
     "title": "My Hero Academia",
     "image": "https://tcgcontender.com/cdn/cards/unionarena/1374000/2440703.webp",
-    "source": "https://tcgcontender.com/unionarena/cards/minoru-mineta"
+    "source": "https://tcgcontender.com/unionarena/cards/minoru-mineta",
+    "effect": "[When Played] Return one other character on your field with 1 or less required energy to your hand. If you cannot, return this character to your hand.",
+    "rarity": "U"
   },
   "MHA-1-049": {
     "id": "MHA-1-049",
@@ -133171,5 +133173,22 @@
     "category": "Character",
     "source": "https://www.unionarena-tcg.com/na/cardlist/detail.php?card_no=UE25BT/MHA-1-077",
     "image": "https://www.unionarena-tcg.com/na/images/cardlist/card/UE25BT_MHA-1-077.png"
+  },
+  "UE25BT/MHA-2-027": {
+    "id": "UE25BT/MHA-2-027",
+    "name": "Minoru Mineta",
+    "rarity": "U",
+    "type": "Character",
+    "bp": "1500",
+    "ap": "1",
+    "effect": "[When Played] Return one other character on your field with 1 or less required energy to your hand. If you cannot, return this character to your hand.",
+    "trigger": "-",
+    "title": "My Hero Academia",
+    "color": "Yellow",
+    "cost": "1",
+    "generated": "Yellow",
+    "category": "Character",
+    "source": "https://www.unionarena-tcg.com/na/cardlist/detail.php?card_no=UE25BT/MHA-2-027",
+    "image": "https://www.unionarena-tcg.com/na/images/cardlist/card/UE25BT_MHA-2-027.png"
   }
 }
