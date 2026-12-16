@@ -6540,13 +6540,13 @@
     "energyCurve": [
       {
         "cost": 0,
-        "totalCopies": 880,
-        "avgPerDeck": 10.7
+        "totalCopies": 884,
+        "avgPerDeck": 10.8
       },
       {
         "cost": 1,
-        "totalCopies": 388,
-        "avgPerDeck": 4.7
+        "totalCopies": 372,
+        "avgPerDeck": 4.5
       },
       {
         "cost": 2,
@@ -6555,8 +6555,8 @@
       },
       {
         "cost": 3,
-        "totalCopies": 1025,
-        "avgPerDeck": 12.5
+        "totalCopies": 1037,
+        "avgPerDeck": 12.6
       },
       {
         "cost": 4,
@@ -6586,7 +6586,7 @@
     ],
     "evidence": {
       "newestListDate": "2026-12-14",
-      "ageDays": 1,
+      "ageDays": 2,
       "stale": false
     },
     "newestSet": {
@@ -6598,7 +6598,7 @@
       "sinceBanlistDate": "2026-02-14",
       "sinceBanlistSource": "firstTournament",
       "totalSampleSize": 231,
-      "recent30dSampleSize": 177,
+      "recent30dSampleSize": 170,
       "sinceBanlistSampleSize": 2955,
       "hhi": 1122.7208,
       "top3Share": 0.43111303
