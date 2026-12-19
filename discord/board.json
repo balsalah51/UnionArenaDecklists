@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "site": "https://unionarenadecklists.com",
   "discord_invite": "https://discord.gg/aY9RfB662",
   "welcome": {
@@ -10,7 +10,7 @@
     {
       "id": "format-pulse",
       "title": "Format pulse",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "body": "English events are single-title Standard: 50 cards, usually one IP. Names showing up most on public lists right now: Bleach - Ichigo Kurosaki, Bleach - Mayuri Kurotsuchi, Sakamoto Days - Taro Sakamoto, Bleach - Renji Abarai."
     },
     {
@@ -22,13 +22,13 @@
     {
       "id": "how-lists-land",
       "title": "How lists land here",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "body": "Consensus 50s come from TCG Contender Standard snapshots. Official top-placing recipes and public YouTube lists sit next to them. The board refreshes with the weekly site ingest."
     },
     {
       "id": "share-a-50",
       "title": "Share a 50",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "body": "Paste `NxSET/CODE` lines in the matching anime or manga thread. Copy on any list page dumps that format. One thread per title: Solo Leveling, Yu Yu Hakusho, Evangelion, and the rest."
     }
   ],
@@ -1712,8 +1712,43 @@
           ],
           "sim_text": "4xUEX08BT/BLC-4-030\n4xUEX08BT/BLC-4-036\n4xUEX01BT/BLC-2-016\n4xUEX01BT/BLC-2-019\n4xUEX08BT/BLC-4-022\n4xUEX08BT/BLC-4-032\n4xUEX08BT/BLC-4-033\n3xUEX08BT/BLC-4-024\n2xUEX08BT/BLC-4-027\n2xUEPR/BLC-2-015\n4xUEX08BT/BLC-4-045\n2xUEX01BT/BLC-2-046\n2xUEX01BT/BLC-2-047\n2xUEX08BT/BLC-4-026\n2xUEX08BT/BLC-4-044\n2xUEX01BT/BLC-2-021\n1xUEX08BT/BLC-4-031",
           "cards": 50,
-          "list_count": 576,
+          "list_count": 589,
           "recent_lists": [
+            {
+              "slug": "exburst-renji-abarai-deck-bleach-blue-grimmjow-jeagerjaques-153049",
+              "kind": "web",
+              "title": "Bleach - Renji Abarai",
+              "date": "2026-12-19",
+              "href": "decklists/bleach-blue-grimmjow-jeagerjaques/exburst-renji-abarai-deck-bleach-blue-grimmjow-jeagerjaques-153049.html"
+            },
+            {
+              "slug": "exburst-green-bleach-13-court-guard-squad-bleach-blue-grimmjow-j-88505",
+              "kind": "web",
+              "title": "Bleach - Kenpachi Zaraki",
+              "date": "2026-12-19",
+              "href": "decklists/bleach-blue-grimmjow-jeagerjaques/exburst-green-bleach-13-court-guard-squad-bleach-blue-grimmjow-j-88505.html"
+            },
+            {
+              "slug": "exburst-renji-abarai-deck-bleach-blue-grimmjow-jeagerjaques-152994",
+              "kind": "web",
+              "title": "Bleach - Renji Abarai",
+              "date": "2026-12-19",
+              "href": "decklists/bleach-blue-grimmjow-jeagerjaques/exburst-renji-abarai-deck-bleach-blue-grimmjow-jeagerjaques-152994.html"
+            },
+            {
+              "slug": "exburst-ichigo-kurosaki-deck-bleach-blue-grimmjow-jeagerjaques-152933",
+              "kind": "web",
+              "title": "Bleach - Ichigo Kurosaki",
+              "date": "2026-12-19",
+              "href": "decklists/bleach-blue-grimmjow-jeagerjaques/exburst-ichigo-kurosaki-deck-bleach-blue-grimmjow-jeagerjaques-152933.html"
+            },
+            {
+              "slug": "exburst-grimmjow-jeagerjaques-deck-bleach-blue-grimmjow-jeagerj-152935",
+              "kind": "web",
+              "title": "Bleach - Ichigo Kurosaki",
+              "date": "2026-12-19",
+              "href": "decklists/bleach-blue-grimmjow-jeagerjaques/exburst-grimmjow-jeagerjaques-deck-bleach-blue-grimmjow-jeagerj-152935.html"
+            },
             {
               "slug": "official-2nd-place-bleach-blue-grimmjow-jeagerjaques-cg31io",
               "kind": "official",
@@ -1734,41 +1769,6 @@
               "title": "Bleach - Mayuri Kurotsuchi",
               "date": "2026-12-18",
               "href": "decklists/bleach-blue-grimmjow-jeagerjaques/official-4th-place-bleach-blue-grimmjow-jeagerjaques-67fd84.html"
-            },
-            {
-              "slug": "event-2nd-bleach-blue-grimmjow-jeagerjaques-1854338",
-              "kind": "event",
-              "title": "Bleach - Yoruichi Shihoin",
-              "date": "2026-12-18",
-              "href": "decklists/bleach-blue-grimmjow-jeagerjaques/event-2nd-bleach-blue-grimmjow-jeagerjaques-1854338.html"
-            },
-            {
-              "slug": "tournament-2nd-bleach-blue-grimmjow-jeagerjaques-152622",
-              "kind": "tournament",
-              "title": "Bleach - Yoruichi Shihoin",
-              "date": "2026-12-18",
-              "href": "decklists/bleach-blue-grimmjow-jeagerjaques/tournament-2nd-bleach-blue-grimmjow-jeagerjaques-152622.html"
-            },
-            {
-              "slug": "exburst-renji-x-rukia-x-ichigo-bleach-blue-grimmjow-jeagerjaque-152776",
-              "kind": "web",
-              "title": "Bleach - Renji Abarai",
-              "date": "2026-12-18",
-              "href": "decklists/bleach-blue-grimmjow-jeagerjaques/exburst-renji-x-rukia-x-ichigo-bleach-blue-grimmjow-jeagerjaque-152776.html"
-            },
-            {
-              "slug": "exburst-freeze-swap-the-removal-gambit-bleach-blue-grimmjow-jea-152762",
-              "kind": "web",
-              "title": "Bleach - Shunsui Kyoraku",
-              "date": "2026-12-18",
-              "href": "decklists/bleach-blue-grimmjow-jeagerjaques/exburst-freeze-swap-the-removal-gambit-bleach-blue-grimmjow-jea-152762.html"
-            },
-            {
-              "slug": "exburst-hakka-no-togame-bleach-blue-grimmjow-jeagerjaques-152718",
-              "kind": "web",
-              "title": "Bleach - Rukia Kuchiki",
-              "date": "2026-12-18",
-              "href": "decklists/bleach-blue-grimmjow-jeagerjaques/exburst-hakka-no-togame-bleach-blue-grimmjow-jeagerjaques-152718.html"
             }
           ]
         },
@@ -11627,8 +11627,43 @@
           ],
           "sim_text": "4xUE15BT/EVA-1-039\n4xUE15BT/EVA-1-024\n4xUE15BT/EVA-1-026\n4xUEPR/EVA-1-027\n4xUE15BT/EVA-1-028\n2xUEPR/EVA-1-038\n4xUE15BT/EVA-1-034\n4xUE15BT/EVA-1-035\n4xUE15BT/EVA-1-036\n4xUE15ST/EVA-1-112\n4xUE15BT/EVA-1-058\n4xUE15BT/EVA-1-059\n3xUE15BT/EVA-1-065\n1xUE15BT/EVA-1-063",
           "cards": 50,
-          "list_count": 110,
+          "list_count": 115,
           "recent_lists": [
+            {
+              "slug": "exburst-what-a-cute-two-evangelion-purple-evangelion-13-152968",
+              "kind": "web",
+              "title": "Evangelion - Shinji Ikari",
+              "date": "2026-12-19",
+              "href": "decklists/evangelion-purple-evangelion-13/exburst-what-a-cute-two-evangelion-purple-evangelion-13-152968.html"
+            },
+            {
+              "slug": "exburst-maybe-the-evangelion-was-the-friends-we-made-along-the--152969",
+              "kind": "web",
+              "title": "Evangelion - Shinji Ikari",
+              "date": "2026-12-19",
+              "href": "decklists/evangelion-purple-evangelion-13/exburst-maybe-the-evangelion-was-the-friends-we-made-along-the--152969.html"
+            },
+            {
+              "slug": "exburst-the-baddest-of-them-all-evangelion-purple-evangelion-13-152967",
+              "kind": "web",
+              "title": "Evangelion - Evangelion Production Model-08",
+              "date": "2026-12-19",
+              "href": "decklists/evangelion-purple-evangelion-13/exburst-the-baddest-of-them-all-evangelion-purple-evangelion-13-152967.html"
+            },
+            {
+              "slug": "exburst-evangelion-number-13-evangelion-purple-evangelion-13-152965",
+              "kind": "web",
+              "title": "Evangelion - Evangelion 13",
+              "date": "2026-12-19",
+              "href": "decklists/evangelion-purple-evangelion-13/exburst-evangelion-number-13-evangelion-purple-evangelion-13-152965.html"
+            },
+            {
+              "slug": "exburst-the-spear-of-gaius-evangelion-purple-evangelion-13-152961",
+              "kind": "web",
+              "title": "Evangelion - Shinji Ikari",
+              "date": "2026-12-19",
+              "href": "decklists/evangelion-purple-evangelion-13/exburst-the-spear-of-gaius-evangelion-purple-evangelion-13-152961.html"
+            },
             {
               "slug": "official-2nd-place-evangelion-purple-evangelion-13-h91wuo",
               "kind": "official",
@@ -11649,41 +11684,6 @@
               "title": "Evangelion - Mari Makinami Illustrious",
               "date": "2026-12-18",
               "href": "decklists/evangelion-purple-evangelion-13/official-4th-place-evangelion-purple-evangelion-13-tedmjh.html"
-            },
-            {
-              "slug": "official-3rd-place-evangelion-purple-evangelion-13-v5ukjn",
-              "kind": "official",
-              "title": "Evangelion - Mari Makinami Illustrious",
-              "date": "2026-12-18",
-              "href": "decklists/evangelion-purple-evangelion-13/official-3rd-place-evangelion-purple-evangelion-13-v5ukjn.html"
-            },
-            {
-              "slug": "exburst-evangelion-triggerless-purple-yellow-meta-evangelion-pur-75743",
-              "kind": "web",
-              "title": "Evangelion - Evangelion Production Model-02 (Beast Form)",
-              "date": "2026-12-18",
-              "href": "decklists/evangelion-purple-evangelion-13/exburst-evangelion-triggerless-purple-yellow-meta-evangelion-pur-75743.html"
-            },
-            {
-              "slug": "contender-consensus",
-              "kind": "contender",
-              "title": "Evangelion - Evangelion Mark.06",
-              "date": "2026-12-17",
-              "href": "decklists/evangelion-purple-evangelion-13/contender-consensus.html"
-            },
-            {
-              "slug": "tournament-3rd-evangelion-purple-evangelion-13-152391",
-              "kind": "tournament",
-              "title": "Evangelion - Mari Makinami Illustrious",
-              "date": "2026-12-17",
-              "href": "decklists/evangelion-purple-evangelion-13/tournament-3rd-evangelion-purple-evangelion-13-152391.html"
-            },
-            {
-              "slug": "exburst-yangief-red-eva-evangelion-purple-evangelion-13-69172",
-              "kind": "web",
-              "title": "Evangelion - Evangelion Proto Type-00",
-              "date": "2026-12-17",
-              "href": "decklists/evangelion-purple-evangelion-13/exburst-yangief-red-eva-evangelion-purple-evangelion-13-69172.html"
             }
           ]
         },
@@ -17533,8 +17533,50 @@
           ],
           "sim_text": "4xUE24BT/REZ-1-055\n4xUE24BT/REZ-1-056\n4xUE24BT/REZ-1-057\n4xUE24BT/REZ-1-058\n4xUE24BT/REZ-1-042\n4xUE24BT/REZ-1-044\n4xUE24BT/REZ-1-038\n3xUE24BT/REZ-1-043\n4xUE24ST/REZ-1-111\n4xUE24BT/REZ-1-066\n4xUE24BT/REZ-1-064\n4xUE24BT/REZ-1-065\n3xUE24BT/REZ-1-034",
           "cards": 50,
-          "list_count": 157,
+          "list_count": 163,
           "recent_lists": [
+            {
+              "slug": "exburst-crusch-ferris-wilhelm-removal-re-zero-starting-life-in--153076",
+              "kind": "web",
+              "title": "Re:Zero - Crusch Karsten",
+              "date": "2026-12-19",
+              "href": "decklists/re-zero-starting-life-in-another-world-blue-crusch-karsten/exburst-crusch-ferris-wilhelm-removal-re-zero-starting-life-in--153076.html"
+            },
+            {
+              "slug": "exburst-emilia-test-re-zero-starting-life-in-another-world-blue-153013",
+              "kind": "web",
+              "title": "Re:Zero - Emilia",
+              "date": "2026-12-19",
+              "href": "decklists/re-zero-starting-life-in-another-world-blue-crusch-karsten/exburst-emilia-test-re-zero-starting-life-in-another-world-blue-153013.html"
+            },
+            {
+              "slug": "exburst-no-more-front-line-re-zero-starting-life-in-another-wor-152998",
+              "kind": "web",
+              "title": "Re:Zero - Crusch Karsten",
+              "date": "2026-12-19",
+              "href": "decklists/re-zero-starting-life-in-another-world-blue-crusch-karsten/exburst-no-more-front-line-re-zero-starting-life-in-another-wor-152998.html"
+            },
+            {
+              "slug": "exburst-beako-i-suppose-re-zero-starting-life-in-another-world--152985",
+              "kind": "web",
+              "title": "Re:Zero - Beatrice",
+              "date": "2026-12-19",
+              "href": "decklists/re-zero-starting-life-in-another-world-blue-crusch-karsten/exburst-beako-i-suppose-re-zero-starting-life-in-another-world--152985.html"
+            },
+            {
+              "slug": "exburst-yellow-emelia-re-zero-starting-life-in-another-world-bl-152976",
+              "kind": "web",
+              "title": "Re:Zero - Emilia",
+              "date": "2026-12-19",
+              "href": "decklists/re-zero-starting-life-in-another-world-blue-crusch-karsten/exburst-yellow-emelia-re-zero-starting-life-in-another-world-bl-152976.html"
+            },
+            {
+              "slug": "exburst-echidna-deck-re-zero-starting-life-in-another-world-blu-152936",
+              "kind": "web",
+              "title": "Re:Zero - Emilia",
+              "date": "2026-12-19",
+              "href": "decklists/re-zero-starting-life-in-another-world-blue-crusch-karsten/exburst-echidna-deck-re-zero-starting-life-in-another-world-blu-152936.html"
+            },
             {
               "slug": "exburst-echidna-deck-re-zero-starting-life-in-another-world-blu-152710",
               "kind": "web",
@@ -17548,48 +17590,6 @@
               "title": "Re:Zero - Crusch Karsten",
               "date": "2026-12-17",
               "href": "decklists/re-zero-starting-life-in-another-world-blue-crusch-karsten/contender-consensus.html"
-            },
-            {
-              "slug": "exburst-rem-sub-re-zero-starting-life-in-another-world-blue-cru-152404",
-              "kind": "web",
-              "title": "Re:Zero - Rem",
-              "date": "2026-12-17",
-              "href": "decklists/re-zero-starting-life-in-another-world-blue-crusch-karsten/exburst-rem-sub-re-zero-starting-life-in-another-world-blue-cru-152404.html"
-            },
-            {
-              "slug": "exburst-let-s-run-away-together-re-zero-starting-life-in-anothe-152368",
-              "kind": "web",
-              "title": "Re:Zero - Rem",
-              "date": "2026-12-17",
-              "href": "decklists/re-zero-starting-life-in-another-world-blue-crusch-karsten/exburst-let-s-run-away-together-re-zero-starting-life-in-anothe-152368.html"
-            },
-            {
-              "slug": "exburst-rem-subaru-swarm-re-zero-starting-life-in-another-world-152362",
-              "kind": "web",
-              "title": "Re:Zero - Rem",
-              "date": "2026-12-17",
-              "href": "decklists/re-zero-starting-life-in-another-world-blue-crusch-karsten/exburst-rem-subaru-swarm-re-zero-starting-life-in-another-world-152362.html"
-            },
-            {
-              "slug": "exburst-echidna-deck-re-zero-starting-life-in-another-world-blu-152066",
-              "kind": "web",
-              "title": "Re:Zero - Emilia",
-              "date": "2026-12-16",
-              "href": "decklists/re-zero-starting-life-in-another-world-blue-crusch-karsten/exburst-echidna-deck-re-zero-starting-life-in-another-world-blu-152066.html"
-            },
-            {
-              "slug": "exburst-e-m-t-rising-re-zero-starting-life-in-another-world-blu-151994",
-              "kind": "web",
-              "title": "Re:Zero - Emilia",
-              "date": "2026-12-16",
-              "href": "decklists/re-zero-starting-life-in-another-world-blue-crusch-karsten/exburst-e-m-t-rising-re-zero-starting-life-in-another-world-blu-151994.html"
-            },
-            {
-              "slug": "exburst-budget-yellow-emilia-re-zero-starting-life-in-another-w-152179",
-              "kind": "web",
-              "title": "Re:Zero - Emilia",
-              "date": "2026-12-16",
-              "href": "decklists/re-zero-starting-life-in-another-world-blue-crusch-karsten/exburst-budget-yellow-emilia-re-zero-starting-life-in-another-w-152179.html"
             }
           ]
         },
@@ -19203,8 +19203,29 @@
           ],
           "sim_text": "4xUE17BT/SLG-1-055\n4xUE17BT/SLG-1-058\n4xUE17BT/SLG-1-062\n4xUE17BT/SLG-1-063\n4xUE17BT/SLG-1-064\n4xUE17BT/SLG-1-078\n4xUE17BT/SLG-1-074\n4xUE17BT/SLG-1-077\n4xUE17BT/SLG-1-066\n4xUE17BT/SLG-1-061\n4xUE17BT/SLG-1-072\n4xUE17BT/SLG-1-067\n2xUE17BT/SLG-1-071",
           "cards": 50,
-          "list_count": 92,
+          "list_count": 95,
           "recent_lists": [
+            {
+              "slug": "exburst-jinwoo-mill-solo-leveling-green-choi-jong-in-139736",
+              "kind": "web",
+              "title": "Solo Leveling - Sung Jinwoo",
+              "date": "2026-12-19",
+              "href": "decklists/solo-leveling-green-choi-jong-in/exburst-jinwoo-mill-solo-leveling-green-choi-jong-in-139736.html"
+            },
+            {
+              "slug": "exburst-cha-hae-in-deck-solo-leveling-green-choi-jong-in-152981",
+              "kind": "web",
+              "title": "Solo Leveling - Sung Jinwoo",
+              "date": "2026-12-19",
+              "href": "decklists/solo-leveling-green-choi-jong-in/exburst-cha-hae-in-deck-solo-leveling-green-choi-jong-in-152981.html"
+            },
+            {
+              "slug": "exburst-millwoo-solo-leveling-green-choi-jong-in-152914",
+              "kind": "web",
+              "title": "Solo Leveling - Sung Jinwoo",
+              "date": "2026-12-19",
+              "href": "decklists/solo-leveling-green-choi-jong-in/exburst-millwoo-solo-leveling-green-choi-jong-in-152914.html"
+            },
             {
               "slug": "exburst-millwoo-solo-leveling-green-choi-jong-in-152725",
               "kind": "web",
@@ -19239,27 +19260,6 @@
               "title": "Solo Leveling - Sung Jinwoo",
               "date": "2026-12-17",
               "href": "decklists/solo-leveling-green-choi-jong-in/exburst-shadow-army-solo-leveling-green-choi-jong-in-152561.html"
-            },
-            {
-              "slug": "exburst-shadow-army-solo-leveling-green-choi-jong-in-152161",
-              "kind": "web",
-              "title": "Solo Leveling - Sung Jinwoo",
-              "date": "2026-12-16",
-              "href": "decklists/solo-leveling-green-choi-jong-in/exburst-shadow-army-solo-leveling-green-choi-jong-in-152161.html"
-            },
-            {
-              "slug": "tournament-4th-solo-leveling-green-choi-jong-in-151625",
-              "kind": "tournament",
-              "title": "Solo Leveling - Sung Jinwoo",
-              "date": "2026-12-15",
-              "href": "decklists/solo-leveling-green-choi-jong-in/tournament-4th-solo-leveling-green-choi-jong-in-151625.html"
-            },
-            {
-              "slug": "exburst-shadow-army-solo-leveling-green-choi-jong-in-151750",
-              "kind": "web",
-              "title": "Solo Leveling - Sung Jinwoo",
-              "date": "2026-12-15",
-              "href": "decklists/solo-leveling-green-choi-jong-in/exburst-shadow-army-solo-leveling-green-choi-jong-in-151750.html"
             }
           ]
         },
@@ -30459,8 +30459,22 @@
           ],
           "sim_text": "4xUEPR/NIK-1-098\n4xUP01BT/NIK-2-049\n4xUP01BT/NIK-2-050\n4xUE14BT/NIK-1-090\n4xUEPR/NIK-1-091\n4xUE14BT/NIK-1-092\n4xUE14BT/NIK-1-086\n4xUE14BT/NIK-P-003\n4xUE14BT/NIK-1-094\n4xUE14BT/NIK-1-100\n4xUE14BT/NIK-1-084\n4xUE14BT/NIK-1-082\n2xUP01BT/NIK-2-045",
           "cards": 50,
-          "list_count": 46,
+          "list_count": 48,
           "recent_lists": [
+            {
+              "slug": "exburst-who-needs-triggers-anyways-nikke-green-laplace-153015",
+              "kind": "web",
+              "title": "Nikke - Dorothy",
+              "date": "2026-12-19",
+              "href": "decklists/nikke-green-laplace/exburst-who-needs-triggers-anyways-nikke-green-laplace-153015.html"
+            },
+            {
+              "slug": "exburst-a-c-p-u-deck-nikke-green-laplace-152996",
+              "kind": "web",
+              "title": "Nikke - Rapi: Red Hood",
+              "date": "2026-12-19",
+              "href": "decklists/nikke-green-laplace/exburst-a-c-p-u-deck-nikke-green-laplace-152996.html"
+            },
             {
               "slug": "tournament-3rd-nikke-green-laplace-152623",
               "kind": "tournament",
@@ -30502,20 +30516,6 @@
               "title": "Nikke - Red Hood",
               "date": "2026-12-16",
               "href": "decklists/nikke-green-laplace/exburst-impact-1-or-damage-2-nikke-green-laplace-152135.html"
-            },
-            {
-              "slug": "exburst-we-all-thank-bandai-for-this-beautiful-gift-nikke-green-152279",
-              "kind": "web",
-              "title": "Nikke - Viper",
-              "date": "2026-12-16",
-              "href": "decklists/nikke-green-laplace/exburst-we-all-thank-bandai-for-this-beautiful-gift-nikke-green-152279.html"
-            },
-            {
-              "slug": "tournament-7th-nikke-green-laplace-151621",
-              "kind": "tournament",
-              "title": "Nikke - Cinderella",
-              "date": "2026-12-15",
-              "href": "decklists/nikke-green-laplace/tournament-7th-nikke-green-laplace-151621.html"
             }
           ]
         },
@@ -31529,8 +31529,22 @@
           ],
           "sim_text": "4xUE21BT/RLY-1-054\n4xUE21BT/RLY-1-059\n4xUE21BT/RLY-1-060\n4xUE21BT/RLY-1-047\n4xUE21BT/RLY-1-049\n4xUE21BT/RLY-1-053\n4xUE21BT/RLY-1-061\n4xUE21BT/RLY-1-082\n3xUE21BT/RLY-1-056\n3xUE21BT/RLY-1-058\n2xUE21BT/RLY-1-050\n1xUE21BT/RLY-1-066\n4xUE21BT/RLY-1-080\n3xUE21BT/RLY-1-076\n2xUE21BT/RLY-1-079",
           "cards": 50,
-          "list_count": 161,
+          "list_count": 163,
           "recent_lists": [
+            {
+              "slug": "exburst-nano-kusuri-casual-the-100-girlfriends-green-kusuri-yak-152962",
+              "kind": "web",
+              "title": "The 100 Girlfriends - Nano Eiai",
+              "date": "2026-12-19",
+              "href": "decklists/the-100-girlfriends-green-kusuri-yakuzen/exburst-nano-kusuri-casual-the-100-girlfriends-green-kusuri-yak-152962.html"
+            },
+            {
+              "slug": "exburst-shizuka-c3-the-100-girlfriends-green-kusuri-yakuzen-152923",
+              "kind": "web",
+              "title": "The 100 Girlfriends - Shizuka Yoshimoto",
+              "date": "2026-12-19",
+              "href": "decklists/the-100-girlfriends-green-kusuri-yakuzen/exburst-shizuka-c3-the-100-girlfriends-green-kusuri-yakuzen-152923.html"
+            },
             {
               "slug": "contender-consensus",
               "kind": "contender",
@@ -31572,20 +31586,6 @@
               "title": "The 100 Girlfriends - Rentaro Aijo",
               "date": "2026-12-15",
               "href": "decklists/the-100-girlfriends-green-kusuri-yakuzen/exburst-yellow-rentaro-the-100-girlfriends-green-kusuri-yakuzen-151716.html"
-            },
-            {
-              "slug": "exburst-yellow-hanazono-family-the-100-girlfriends-green-kusuri-151710",
-              "kind": "web",
-              "title": "The 100 Girlfriends - Hahari Hanazono",
-              "date": "2026-12-15",
-              "href": "decklists/the-100-girlfriends-green-kusuri-yakuzen/exburst-yellow-hanazono-family-the-100-girlfriends-green-kusuri-151710.html"
-            },
-            {
-              "slug": "exburst-yellow-karane-hakari-the-100-girlfriends-green-kusuri-y-151712",
-              "kind": "web",
-              "title": "The 100 Girlfriends - Karane Inda",
-              "date": "2026-12-15",
-              "href": "decklists/the-100-girlfriends-green-kusuri-yakuzen/exburst-yellow-karane-hakari-the-100-girlfriends-green-kusuri-y-151712.html"
             }
           ]
         },
@@ -33239,8 +33239,36 @@
           ],
           "sim_text": "4xUEX05BT/KMY-3-022\n4xUEX05BT/KMY-P-001\n4xUEX05BT/KMY-3-020\n4xUEX05BT/KMY-3-021\n4xUEX05BT/KMY-3-014\n4xUEX05BT/KMY-3-016\n3xUEPR/KMY-3-019\n3xUEX05BT/KMY-3-015\n3xUEX05BT/KMY-3-017\n4xUEX05BT/KMY-3-045\n4xUEX05BT/KMY-3-025\n4xUEX05BT/KMY-3-044\n3xUEX05BT/KMY-3-041\n2xUEX05BT/KMY-3-046",
           "cards": 50,
-          "list_count": 6,
+          "list_count": 10,
           "recent_lists": [
+            {
+              "slug": "exburst-muzan-kibutsuji-rising-demon-slayer-blue-tanjiro-kamado-153008",
+              "kind": "web",
+              "title": "Demon Slayer - Muzan Kibutsuji",
+              "date": "2026-12-19",
+              "href": "decklists/demon-slayer-blue-tanjiro-kamado/exburst-muzan-kibutsuji-rising-demon-slayer-blue-tanjiro-kamado-153008.html"
+            },
+            {
+              "slug": "exburst-zohakuten-gang-demon-slayer-blue-tanjiro-kamado-58119",
+              "kind": "web",
+              "title": "Demon Slayer - Muzan Kibutsuji",
+              "date": "2026-12-19",
+              "href": "decklists/demon-slayer-blue-tanjiro-kamado/exburst-zohakuten-gang-demon-slayer-blue-tanjiro-kamado-58119.html"
+            },
+            {
+              "slug": "exburst-yellow-siblings-demon-slayer-blue-tanjiro-kamado-101882",
+              "kind": "web",
+              "title": "Demon Slayer - Tanjiro Kamado",
+              "date": "2026-12-19",
+              "href": "decklists/demon-slayer-blue-tanjiro-kamado/exburst-yellow-siblings-demon-slayer-blue-tanjiro-kamado-101882.html"
+            },
+            {
+              "slug": "exburst-tanjiro-and-mitsuri-demon-slayer-blue-tanjiro-kamado-152906",
+              "kind": "web",
+              "title": "Demon Slayer - Mitsuri Kanroji",
+              "date": "2026-12-18",
+              "href": "decklists/demon-slayer-blue-tanjiro-kamado/exburst-tanjiro-and-mitsuri-demon-slayer-blue-tanjiro-kamado-152906.html"
+            },
             {
               "slug": "contender-consensus",
               "kind": "contender",
@@ -33268,20 +33296,6 @@
               "title": "Demon Slayer - Zenitsu Agatsuma",
               "date": "2026-12-17",
               "href": "decklists/demon-slayer-blue-tanjiro-kamado/exburst-tanjiro-kamado-deck-demon-slayer-blue-tanjiro-kamado-152467.html"
-            },
-            {
-              "slug": "exburst-blue-chiro-mitsur-blue-demon-slayer-blue-tanjiro-kamado-152445",
-              "kind": "web",
-              "title": "Demon Slayer - Mitsuri Kanroji",
-              "date": "2026-12-17",
-              "href": "decklists/demon-slayer-blue-tanjiro-kamado/exburst-blue-chiro-mitsur-blue-demon-slayer-blue-tanjiro-kamado-152445.html"
-            },
-            {
-              "slug": "exburst-tanjiro-was-his-name-o-demon-slayer-blue-tanjiro-kamado-151204",
-              "kind": "web",
-              "title": "Demon Slayer - Tanjiro Kamado",
-              "date": "2026-12-16",
-              "href": "decklists/demon-slayer-blue-tanjiro-kamado/exburst-tanjiro-was-his-name-o-demon-slayer-blue-tanjiro-kamado-151204.html"
             }
           ]
         },
@@ -34727,8 +34741,15 @@
           ],
           "sim_text": "4xUE18BT/TKG-1-038\n4xUE18BT/TKG-1-055\n4xUE18BT/TKG-1-049\n4xUE18BT/TKG-1-052\n4xUE18BT/TKG-1-037\n4xUE18BT/TKG-1-041\n4xUE18BT/TKG-1-042\n2xUE18BT/TKG-1-039\n2xUEPR/TKG-1-050\n3xUE18BT/TKG-1-061\n3xUE18BT/TKG-1-106\n3xUE18BT/TKG-1-057\n1xUE18BT/TKG-1-062\n2xUE18BT/TKG-1-064\n2xUE18BT/TKG-1-066\n2xUE18BT/TKG-1-063\n2xUE18BT/TKG-1-065",
           "cards": 50,
-          "list_count": 134,
+          "list_count": 135,
           "recent_lists": [
+            {
+              "slug": "exburst-kisho-arima-deck-tokyo-ghoul-purple-ken-kaneki-152834",
+              "kind": "web",
+              "title": "Tokyo Ghoul - Juzo Suzuya",
+              "date": "2026-12-18",
+              "href": "decklists/tokyo-ghoul-purple-ken-kaneki/exburst-kisho-arima-deck-tokyo-ghoul-purple-ken-kaneki-152834.html"
+            },
             {
               "slug": "contender-consensus",
               "kind": "contender",
@@ -34777,13 +34798,6 @@
               "title": "Tokyo Ghoul - Ken Kaneki",
               "date": "2026-12-15",
               "href": "decklists/tokyo-ghoul-purple-ken-kaneki/exburst-interesting-tokyo-ghoul-purple-ken-kaneki-151966.html"
-            },
-            {
-              "slug": "exburst-big-ccg-tokyo-ghoul-purple-ken-kaneki-151785",
-              "kind": "web",
-              "title": "Tokyo Ghoul - Kotaro Amon",
-              "date": "2026-12-15",
-              "href": "decklists/tokyo-ghoul-purple-ken-kaneki/exburst-big-ccg-tokyo-ghoul-purple-ken-kaneki-151785.html"
             }
           ]
         },
@@ -37857,7 +37871,7 @@
           ],
           "sim_text": "4xUE10BT/AOT-1-050\n4xUEPR/AOT-1-051\n4xUEX07BT/AOT-2-051\n4xUEX07BT/AOT-2-050\n4xUEX07BT/AOT-2-054\n4xUEX07BT/AOT-2-055\n4xUE10BT/AOT-1-058\n4xUEX07BT/AOT-2-060\n4xUE10BT/AOT-1-053\n4xUE10BT/AOT-1-065\n4xUEX07BT/AOT-2-056\n4xUEX07BT/AOT-2-061\n2xUEX07BT/AOT-2-059",
           "cards": 50,
-          "list_count": 35,
+          "list_count": 37,
           "recent_lists": [
             {
               "slug": "exburst-levi-attack-on-titan-green-annie-leonhart-32526",
@@ -37902,18 +37916,18 @@
               "href": "decklists/attack-on-titan-green-annie-leonhart/exburst-blue-levi-attack-on-titan-green-annie-leonhart-74984.html"
             },
             {
-              "slug": "contender-consensus",
-              "kind": "contender",
-              "title": "Attack On Titan - Annie Leonhart (Female Titan)",
-              "date": "2026-12-17",
-              "href": "decklists/attack-on-titan-green-annie-leonhart/contender-consensus.html"
+              "slug": "exburst-freedom-attack-on-titan-green-annie-leonhart-152899",
+              "kind": "web",
+              "title": "Attack On Titan - Zeke Jaeger (Beast Titan)",
+              "date": "2026-12-18",
+              "href": "decklists/attack-on-titan-green-annie-leonhart/exburst-freedom-attack-on-titan-green-annie-leonhart-152899.html"
             },
             {
-              "slug": "exburst-8c-eren-attack-on-titan-green-annie-leonhart-152474",
+              "slug": "exburst-new-zeke-attack-on-titan-green-annie-leonhart-152868",
               "kind": "web",
-              "title": "Attack On Titan - Eren Jaeger (Attack Titan)",
-              "date": "2026-12-17",
-              "href": "decklists/attack-on-titan-green-annie-leonhart/exburst-8c-eren-attack-on-titan-green-annie-leonhart-152474.html"
+              "title": "Attack On Titan - Zeke Jaeger (Beast Titan)",
+              "date": "2026-12-18",
+              "href": "decklists/attack-on-titan-green-annie-leonhart/exburst-new-zeke-attack-on-titan-green-annie-leonhart-152868.html"
             }
           ]
         },
@@ -42541,8 +42555,36 @@
           ],
           "sim_text": "4xUE16BT/KGR-1-012\n4xUEPR/KGR-1-013\n4xUE16BT/KGR-1-015\n4xUE16BT/KGR-1-004\n4xUE16BT/KGR-1-006\n4xUE16BT/KGR-1-018\n3xUE16BT/KGR-1-005\n3xUE16BT/KGR-1-020\n4xUE16BT/KGR-1-038\n4xUE16BT/KGR-1-039\n4xUE16BT/KGR-1-003\n4xUE16BT/KGR-1-032\n4xUE16BT/KGR-1-016",
           "cards": 50,
-          "list_count": 128,
+          "list_count": 134,
           "recent_lists": [
+            {
+              "slug": "exburst-true-villains-kagurabachi-purple-iori-samura-153044",
+              "kind": "web",
+              "title": "Kagurabachi - Genichi Sojo",
+              "date": "2026-12-19",
+              "href": "decklists/kagurabachi-purple-iori-samura/exburst-true-villains-kagurabachi-purple-iori-samura-153044.html"
+            },
+            {
+              "slug": "exburst-hybrid-kagurabachi-purple-iori-samura-153025",
+              "kind": "web",
+              "title": "Kagurabachi - Genichi Sojo",
+              "date": "2026-12-19",
+              "href": "decklists/kagurabachi-purple-iori-samura/exburst-hybrid-kagurabachi-purple-iori-samura-153025.html"
+            },
+            {
+              "slug": "exburst-flameboning-kagurabachi-purple-iori-samura-153004",
+              "kind": "web",
+              "title": "Kagurabachi - Hiyuki Kagari",
+              "date": "2026-12-19",
+              "href": "decklists/kagurabachi-purple-iori-samura/exburst-flameboning-kagurabachi-purple-iori-samura-153004.html"
+            },
+            {
+              "slug": "exburst-genichi-sojo-deck-kagurabachi-purple-iori-samura-153002",
+              "kind": "web",
+              "title": "Kagurabachi - Genichi Sojo",
+              "date": "2026-12-19",
+              "href": "decklists/kagurabachi-purple-iori-samura/exburst-genichi-sojo-deck-kagurabachi-purple-iori-samura-153002.html"
+            },
             {
               "slug": "exburst-cloud-gouger-kagurabachi-purple-iori-samura-77797",
               "kind": "web",
@@ -42558,46 +42600,18 @@
               "href": "decklists/kagurabachi-purple-iori-samura/exburst-wip-if-you-laugh-you-go-to-hell-list-kagurabachi-purple-152700.html"
             },
             {
-              "slug": "contender-consensus",
-              "kind": "contender",
+              "slug": "exburst-white-purity-style-kagurabachi-purple-iori-samura-152875",
+              "kind": "web",
               "title": "Kagurabachi - Iori Samura",
-              "date": "2026-12-17",
-              "href": "decklists/kagurabachi-purple-iori-samura/contender-consensus.html"
+              "date": "2026-12-18",
+              "href": "decklists/kagurabachi-purple-iori-samura/exburst-white-purity-style-kagurabachi-purple-iori-samura-152875.html"
             },
             {
-              "slug": "exburst-chihiro-sojo-kagurabachi-purple-iori-samura-70555",
+              "slug": "exburst-iai-white-purity-style-kagurabachi-purple-iori-samura-66950",
               "kind": "web",
-              "title": "Kagurabachi - Chihiro Rokuhira",
-              "date": "2026-12-17",
-              "href": "decklists/kagurabachi-purple-iori-samura/exburst-chihiro-sojo-kagurabachi-purple-iori-samura-70555.html"
-            },
-            {
-              "slug": "exburst-muahahaha-now-what-you-will-do-now-you-have-to-support--152503",
-              "kind": "web",
-              "title": "Kagurabachi - Chihiro Rokuhira",
-              "date": "2026-12-17",
-              "href": "decklists/kagurabachi-purple-iori-samura/exburst-muahahaha-now-what-you-will-do-now-you-have-to-support--152503.html"
-            },
-            {
-              "slug": "exburst-genichi-sojo-deck-kagurabachi-purple-iori-samura-74763",
-              "kind": "web",
-              "title": "Kagurabachi - Genichi Sojo",
-              "date": "2026-12-16",
-              "href": "decklists/kagurabachi-purple-iori-samura/exburst-genichi-sojo-deck-kagurabachi-purple-iori-samura-74763.html"
-            },
-            {
-              "slug": "exburst-kyora-chihiro-deck-kagurabachi-purple-iori-samura-74765",
-              "kind": "web",
-              "title": "Kagurabachi - Kyora Sazanami",
-              "date": "2026-12-16",
-              "href": "decklists/kagurabachi-purple-iori-samura/exburst-kyora-chihiro-deck-kagurabachi-purple-iori-samura-74765.html"
-            },
-            {
-              "slug": "exburst-suicidal-maniac-kagurabachi-purple-iori-samura-101368",
-              "kind": "web",
-              "title": "Kagurabachi - Genichi Sojo",
-              "date": "2026-12-16",
-              "href": "decklists/kagurabachi-purple-iori-samura/exburst-suicidal-maniac-kagurabachi-purple-iori-samura-101368.html"
+              "title": "Kagurabachi - Iori Samura",
+              "date": "2026-12-18",
+              "href": "decklists/kagurabachi-purple-iori-samura/exburst-iai-white-purity-style-kagurabachi-purple-iori-samura-66950.html"
             }
           ]
         },
@@ -45717,8 +45731,43 @@
           ],
           "sim_text": "4xUE03BT/JJK-1-043\n4xUE03BT/JJK-1-047\n4xUEX02BT/JJK-2-006\n4xUE03BT/JJK-1-037\n4xUE03BT/JJK-1-038\n4xUE03BT/JJK-1-040\n4xUE03ST/JJK-1-101\n3xUEPR/JJK-1-067\n2xUE03BT/JJK-1-045\n4xUE03BT/JJK-1-062\n4xUE03ST/JJK-1-105\n4xUE03BT/JJK-1-063\n3xUE03BT/JJK-1-061\n2xUEX02BT/JJK-3-045",
           "cards": 50,
-          "list_count": 251,
+          "list_count": 256,
           "recent_lists": [
+            {
+              "slug": "exburst-me-like-clapping-jujutsu-kaisen-blue-sukuna-152916",
+              "kind": "web",
+              "title": "Jujutsu Kaisen - Aoi Todo",
+              "date": "2026-12-19",
+              "href": "decklists/jujutsu-kaisen-blue-sukuna/exburst-me-like-clapping-jujutsu-kaisen-blue-sukuna-152916.html"
+            },
+            {
+              "slug": "exburst-eat-the-finger-jujutsu-kaisen-blue-sukuna-152904",
+              "kind": "web",
+              "title": "Jujutsu Kaisen - Sukuna",
+              "date": "2026-12-18",
+              "href": "decklists/jujutsu-kaisen-blue-sukuna/exburst-eat-the-finger-jujutsu-kaisen-blue-sukuna-152904.html"
+            },
+            {
+              "slug": "exburst-thukuna-jujutsu-kaisen-blue-sukuna-152885",
+              "kind": "web",
+              "title": "Jujutsu Kaisen - Sukuna",
+              "date": "2026-12-18",
+              "href": "decklists/jujutsu-kaisen-blue-sukuna/exburst-thukuna-jujutsu-kaisen-blue-sukuna-152885.html"
+            },
+            {
+              "slug": "exburst-angy-emo-kid-and-his-pokemon-jujutsu-kaisen-blue-sukuna-152883",
+              "kind": "web",
+              "title": "Jujutsu Kaisen - Megumi Fushiguro",
+              "date": "2026-12-18",
+              "href": "decklists/jujutsu-kaisen-blue-sukuna/exburst-angy-emo-kid-and-his-pokemon-jujutsu-kaisen-blue-sukuna-152883.html"
+            },
+            {
+              "slug": "exburst-kento-jujutsu-kaisen-blue-sukuna-120254",
+              "kind": "web",
+              "title": "Jujutsu Kaisen - Kento Nanami",
+              "date": "2026-12-18",
+              "href": "decklists/jujutsu-kaisen-blue-sukuna/exburst-kento-jujutsu-kaisen-blue-sukuna-120254.html"
+            },
             {
               "slug": "contender-consensus",
               "kind": "contender",
@@ -45739,41 +45788,6 @@
               "title": "Jujutsu Kaisen - Megumi Fushiguro",
               "date": "2026-12-17",
               "href": "decklists/jujutsu-kaisen-blue-sukuna/exburst-megumer-deck-jujutsu-kaisen-blue-sukuna-77202.html"
-            },
-            {
-              "slug": "exburst-hexc-blukuna-restrictions-lifted-jujutsu-kaisen-blue-su-152319",
-              "kind": "web",
-              "title": "Jujutsu Kaisen - Sukuna",
-              "date": "2026-12-17",
-              "href": "decklists/jujutsu-kaisen-blue-sukuna/exburst-hexc-blukuna-restrictions-lifted-jujutsu-kaisen-blue-su-152319.html"
-            },
-            {
-              "slug": "exburst-kento-nanami-deck-jujutsu-kaisen-blue-sukuna-152488",
-              "kind": "web",
-              "title": "Jujutsu Kaisen - Kento Nanami",
-              "date": "2026-12-17",
-              "href": "decklists/jujutsu-kaisen-blue-sukuna/exburst-kento-nanami-deck-jujutsu-kaisen-blue-sukuna-152488.html"
-            },
-            {
-              "slug": "exburst-yellow-megumi-jujutsu-kaisen-blue-sukuna-82784",
-              "kind": "web",
-              "title": "Jujutsu Kaisen - Megumi Fushiguro",
-              "date": "2026-12-17",
-              "href": "decklists/jujutsu-kaisen-blue-sukuna/exburst-yellow-megumi-jujutsu-kaisen-blue-sukuna-82784.html"
-            },
-            {
-              "slug": "exburst-yellow-megumi-jujutsu-kaisen-blue-sukuna-152225",
-              "kind": "web",
-              "title": "Jujutsu Kaisen - Megumi Fushiguro",
-              "date": "2026-12-16",
-              "href": "decklists/jujutsu-kaisen-blue-sukuna/exburst-yellow-megumi-jujutsu-kaisen-blue-sukuna-152225.html"
-            },
-            {
-              "slug": "exburst-satoru-gojo-deck-jujutsu-kaisen-blue-sukuna-152219",
-              "kind": "web",
-              "title": "Jujutsu Kaisen - Satoru Gojo",
-              "date": "2026-12-16",
-              "href": "decklists/jujutsu-kaisen-blue-sukuna/exburst-satoru-gojo-deck-jujutsu-kaisen-blue-sukuna-152219.html"
             }
           ]
         },
@@ -48929,8 +48943,15 @@
           ],
           "sim_text": "4xUEPR/OPM-1-046\n4xUEPR/OPM-1-047\n4xUEPR/OPM-1-039\n4xUEPR/OPM-1-040\n4xUE06BT/OPM-1-041\n4xUE06BT/OPM-1-061\n4xUE06BT/OPM-1-049\n4xUE06BT/OPM-1-111\n3xUE06BT/OPM-1-060\n3xUE06BT/OPM-1-062\n4xUE06BT/OPM-1-065\n4xUE06BT/OPM-1-064\n4xUEPR/OPM-1-034",
           "cards": 50,
-          "list_count": 105,
+          "list_count": 108,
           "recent_lists": [
+            {
+              "slug": "exburst-calling-all-hero-one-punch-man-green-saitama-152964",
+              "kind": "web",
+              "title": "One Punch Man - Saitama",
+              "date": "2026-12-19",
+              "href": "decklists/one-punch-man-green-saitama/exburst-calling-all-hero-one-punch-man-green-saitama-152964.html"
+            },
             {
               "slug": "tournament-5th-one-punch-man-green-saitama-152625",
               "kind": "tournament",
@@ -48960,32 +48981,25 @@
               "href": "decklists/one-punch-man-green-saitama/exburst-hero-metal-bat-one-punch-man-green-saitama-152606.html"
             },
             {
+              "slug": "exburst-wagyu-one-punch-man-green-saitama-152880",
+              "kind": "web",
+              "title": "One Punch Man - Garou",
+              "date": "2026-12-18",
+              "href": "decklists/one-punch-man-green-saitama/exburst-wagyu-one-punch-man-green-saitama-152880.html"
+            },
+            {
+              "slug": "exburst-yellow-pain-one-punch-man-green-saitama-152827",
+              "kind": "web",
+              "title": "One Punch Man - Genos",
+              "date": "2026-12-18",
+              "href": "decklists/one-punch-man-green-saitama/exburst-yellow-pain-one-punch-man-green-saitama-152827.html"
+            },
+            {
               "slug": "contender-consensus",
               "kind": "contender",
               "title": "One Punch Man - Saitama",
               "date": "2026-12-17",
               "href": "decklists/one-punch-man-green-saitama/contender-consensus.html"
-            },
-            {
-              "slug": "exburst-genos-deck-one-punch-man-green-saitama-152081",
-              "kind": "web",
-              "title": "One Punch Man - Genos",
-              "date": "2026-12-16",
-              "href": "decklists/one-punch-man-green-saitama/exburst-genos-deck-one-punch-man-green-saitama-152081.html"
-            },
-            {
-              "slug": "exburst-saitama-gambit-one-punch-man-green-saitama-152251",
-              "kind": "web",
-              "title": "One Punch Man - Saitama",
-              "date": "2026-12-16",
-              "href": "decklists/one-punch-man-green-saitama/exburst-saitama-gambit-one-punch-man-green-saitama-152251.html"
-            },
-            {
-              "slug": "exburst-garou-the-monster-one-punch-man-green-saitama-151406",
-              "kind": "web",
-              "title": "One Punch Man - Garou",
-              "date": "2026-12-14",
-              "href": "decklists/one-punch-man-green-saitama/exburst-garou-the-monster-one-punch-man-green-saitama-151406.html"
             }
           ]
         },
@@ -49985,8 +49999,29 @@
           ],
           "sim_text": "4xUE09BT/FMA-1-040\n4xUE09BT/FMA-1-046\n4xUE09BT/FMA-1-048\n4xUEPR/FMA-1-049\n4xUE09BT/FMA-1-050\n4xUE09BT/FMA-1-052\n4xUE09BT/FMA-1-055\n3xUE09BT/FMA-1-053\n3xUE09BT/FMA-1-054\n3xUE09ST/FMA-1-111\n1xUE09BT/FMA-1-051\n4xUE09BT/FMA-1-067\n4xUE09BT/FMA-1-065\n4xUE09BT/FMA-1-056",
           "cards": 50,
-          "list_count": 103,
+          "list_count": 106,
           "recent_lists": [
+            {
+              "slug": "exburst-quick-fma-test-fullmetal-alchemist-blue-roy-mustang-152992",
+              "kind": "web",
+              "title": "Fullmetal Alchemist - Ling Yao",
+              "date": "2026-12-19",
+              "href": "decklists/fullmetal-alchemist-blue-roy-mustang/exburst-quick-fma-test-fullmetal-alchemist-blue-roy-mustang-152992.html"
+            },
+            {
+              "slug": "exburst-energy-ma-xing-fullmetal-alchemist-blue-roy-mustang-152971",
+              "kind": "web",
+              "title": "Fullmetal Alchemist - Ling Yao",
+              "date": "2026-12-19",
+              "href": "decklists/fullmetal-alchemist-blue-roy-mustang/exburst-energy-ma-xing-fullmetal-alchemist-blue-roy-mustang-152971.html"
+            },
+            {
+              "slug": "exburst-flame-on-fullmetal-alchemist-blue-roy-mustang-152917",
+              "kind": "web",
+              "title": "Fullmetal Alchemist - Roy Mustang",
+              "date": "2026-12-19",
+              "href": "decklists/fullmetal-alchemist-blue-roy-mustang/exburst-flame-on-fullmetal-alchemist-blue-roy-mustang-152917.html"
+            },
             {
               "slug": "tournament-1st-fullmetal-alchemist-blue-roy-mustang-152621",
               "kind": "tournament",
@@ -50021,27 +50056,6 @@
               "title": "Fullmetal Alchemist - Edward Elric",
               "date": "2026-12-17",
               "href": "decklists/fullmetal-alchemist-blue-roy-mustang/exburst-elric-brothers-fullmetal-alchemist-blue-roy-mustang-82792.html"
-            },
-            {
-              "slug": "exburst-mustang-hawkeye-fullmetal-alchemist-blue-roy-mustang-147195",
-              "kind": "web",
-              "title": "Fullmetal Alchemist - Roy Mustang",
-              "date": "2026-12-17",
-              "href": "decklists/fullmetal-alchemist-blue-roy-mustang/exburst-mustang-hawkeye-fullmetal-alchemist-blue-roy-mustang-147195.html"
-            },
-            {
-              "slug": "exburst-fathers-homunculi-fullmetal-alchemist-blue-roy-mustang-92768",
-              "kind": "web",
-              "title": "Fullmetal Alchemist - Father",
-              "date": "2026-12-16",
-              "href": "decklists/fullmetal-alchemist-blue-roy-mustang/exburst-fathers-homunculi-fullmetal-alchemist-blue-roy-mustang-92768.html"
-            },
-            {
-              "slug": "exburst-homunculus-joe-fullmetal-alchemist-blue-roy-mustang-132494",
-              "kind": "web",
-              "title": "Fullmetal Alchemist - Envy",
-              "date": "2026-12-16",
-              "href": "decklists/fullmetal-alchemist-blue-roy-mustang/exburst-homunculus-joe-fullmetal-alchemist-blue-roy-mustang-132494.html"
             }
           ]
         },
@@ -53470,8 +53484,29 @@
           ],
           "sim_text": "4xUE04BT/CGH-1-038\n4xUEPR/CGH-1-046\n4xUE04BT/CGH-1-035\n4xUE04BT/CGH-1-036\n2xUEX03BT/CGH-2-053\n2xUE04BT/CGH-1-047\n2xUE04BT/CGH-1-034\n4xUE04BT/CGH-1-055\n4xUE04BT/CGH-1-059\n4xUE04BT/CGH-1-060\n4xUE04BT/CGH-1-062\n4xUE04BT/CGH-1-063\n3xUE04BT/CGH-1-066\n2xUEPR/CGH-1-042\n1xUE04BT/CGH-1-043\n2xUEX03BT/CGH-2-052",
           "cards": 50,
-          "list_count": 111,
+          "list_count": 114,
           "recent_lists": [
+            {
+              "slug": "exburst-ashford-code-geass-green-lancelot-air-cavalry-152949",
+              "kind": "web",
+              "title": "Code Geass - Suzaku Kururugi",
+              "date": "2026-12-19",
+              "href": "decklists/code-geass-green-lancelot-air-cavalry/exburst-ashford-code-geass-green-lancelot-air-cavalry-152949.html"
+            },
+            {
+              "slug": "exburst-purple-gawain-deck-code-geass-green-lancelot-air-cavalry-64885",
+              "kind": "web",
+              "title": "Code Geass - Guren Mk-II",
+              "date": "2026-12-19",
+              "href": "decklists/code-geass-green-lancelot-air-cavalry/exburst-purple-gawain-deck-code-geass-green-lancelot-air-cavalry-64885.html"
+            },
+            {
+              "slug": "exburst-cupid-day-ver-2-code-geass-green-lancelot-air-cavalry-152898",
+              "kind": "web",
+              "title": "Code Geass - Lelouch Lamperouge",
+              "date": "2026-12-18",
+              "href": "decklists/code-geass-green-lancelot-air-cavalry/exburst-cupid-day-ver-2-code-geass-green-lancelot-air-cavalry-152898.html"
+            },
             {
               "slug": "contender-consensus",
               "kind": "contender",
@@ -53506,27 +53541,6 @@
               "title": "Code Geass - Suzaku Kururugi",
               "date": "2026-12-16",
               "href": "decklists/code-geass-green-lancelot-air-cavalry/exburst-euphemia-li-britannia-deck-code-geass-green-lancelot-ai-152215.html"
-            },
-            {
-              "slug": "exburst-jeremiah-the-goattwald-code-geass-green-lancelot-air-ca-151698",
-              "kind": "web",
-              "title": "Code Geass - Gloucester (Cornelia Fighter)",
-              "date": "2026-12-15",
-              "href": "decklists/code-geass-green-lancelot-air-cavalry/exburst-jeremiah-the-goattwald-code-geass-green-lancelot-air-ca-151698.html"
-            },
-            {
-              "slug": "exburst-euphie-code-geass-green-lancelot-air-cavalry-5914",
-              "kind": "web",
-              "title": "Code Geass - Suzaku Kururugi",
-              "date": "2026-12-15",
-              "href": "decklists/code-geass-green-lancelot-air-cavalry/exburst-euphie-code-geass-green-lancelot-air-cavalry-5914.html"
-            },
-            {
-              "slug": "exburst-code-gay-ass-code-geass-green-lancelot-air-cavalry-99791",
-              "kind": "web",
-              "title": "Code Geass - Lelouch Lamperouge",
-              "date": "2026-12-15",
-              "href": "decklists/code-geass-green-lancelot-air-cavalry/exburst-code-gay-ass-code-geass-green-lancelot-air-cavalry-99791.html"
             }
           ]
         },
@@ -54611,8 +54625,22 @@
           ],
           "sim_text": "4xUE20BT/TSK-1-040\n4xUE20BT/TSK-1-062\n4xUE20BT/TSK-2-017\n4xUE20BT/TSK-1-107\n4xUE20BT/TSK-1-059\n4xUE20BT/TSK-1-060\n3xUE20BT/TSK-1-050\n2xUE20BT/TSK-1-052\n2xUE20BT/TSK-2-019\n1xUE20BT/TSK-1-053\n4xUE20BT/TSK-2-024\n4xUE20BT/TSK-P-004\n4xUE20BT/TSK-2-021\n2xUE20BT/TSK-1-065\n2xUE20BT/TSK-1-067\n2xUE20BT/TSK-P-002",
           "cards": 50,
-          "list_count": 259,
+          "list_count": 261,
           "recent_lists": [
+            {
+              "slug": "exburst-blue-team-push-that-time-i-got-reincarnated-as-a-slime--153063",
+              "kind": "web",
+              "title": "That Time I Got Reincarnated as a Slime - Rimuru",
+              "date": "2026-12-19",
+              "href": "decklists/that-time-i-got-reincarnated-as-a-slime-blue-rimuru/exburst-blue-team-push-that-time-i-got-reincarnated-as-a-slime--153063.html"
+            },
+            {
+              "slug": "exburst-walpurgis-that-time-i-got-reincarnated-as-a-slime-blue--152836",
+              "kind": "web",
+              "title": "That Time I Got Reincarnated as a Slime - Milim",
+              "date": "2026-12-18",
+              "href": "decklists/that-time-i-got-reincarnated-as-a-slime-blue-rimuru/exburst-walpurgis-that-time-i-got-reincarnated-as-a-slime-blue--152836.html"
+            },
             {
               "slug": "contender-consensus",
               "kind": "contender",
@@ -54654,20 +54682,6 @@
               "title": "That Time I Got Reincarnated as a Slime - Shizu",
               "date": "2026-12-14",
               "href": "decklists/that-time-i-got-reincarnated-as-a-slime-blue-rimuru/exburst-sideline-deck-that-time-i-got-reincarnated-as-a-slime-b-151311.html"
-            },
-            {
-              "slug": "exburst-events-deck-that-time-i-got-reincarnated-as-a-slime-blu-151318",
-              "kind": "web",
-              "title": "That Time I Got Reincarnated as a Slime - Soei",
-              "date": "2026-12-14",
-              "href": "decklists/that-time-i-got-reincarnated-as-a-slime-blue-rimuru/exburst-events-deck-that-time-i-got-reincarnated-as-a-slime-blu-151318.html"
-            },
-            {
-              "slug": "exburst-diablo-deck-that-time-i-got-reincarnated-as-a-slime-blu-149427",
-              "kind": "web",
-              "title": "That Time I Got Reincarnated as a Slime - Rimuru",
-              "date": "2026-12-14",
-              "href": "decklists/that-time-i-got-reincarnated-as-a-slime-blue-rimuru/exburst-diablo-deck-that-time-i-got-reincarnated-as-a-slime-blu-149427.html"
             }
           ]
         },
@@ -55655,14 +55669,35 @@
           ],
           "sim_text": "4xUEPR/BCV-1-048\n4xUE08BT/BCV-1-040\n4xUEPR/BCV-1-041\n4xUE08BT/BCV-1-042\n4xUEPR/BCV-1-051\n2xUE08BT/BCV-1-052\n2xUE08BT/BCV-1-053\n4xUE08BT/BCV-1-066\n4xUE08BT/BCV-1-039\n4xUE08BT/BCV-1-064\n4xUE08BT/BCV-1-061\n4xUE08BT/BCV-1-037\n2xUE08BT/BCV-1-065\n2xUE08BT/BCV-1-036\n2xUE08BT/BCV-1-062",
           "cards": 50,
-          "list_count": 104,
+          "list_count": 107,
           "recent_lists": [
+            {
+              "slug": "exburst-purple-dark-triad-black-clover-green-mereoleona-vermill-153057",
+              "kind": "web",
+              "title": "Black Clover - Dante Zogratis",
+              "date": "2026-12-19",
+              "href": "decklists/black-clover-green-mereoleona-vermillion/exburst-purple-dark-triad-black-clover-green-mereoleona-vermill-153057.html"
+            },
+            {
+              "slug": "exburst-i-love-alt-win-cons-black-clover-green-mereoleona-vermil-66128",
+              "kind": "web",
+              "title": "Black Clover - Dante Zogratis",
+              "date": "2026-12-19",
+              "href": "decklists/black-clover-green-mereoleona-vermillion/exburst-i-love-alt-win-cons-black-clover-green-mereoleona-vermil-66128.html"
+            },
             {
               "slug": "exburst-dark-triad-black-clover-green-mereoleona-vermillion-152612",
               "kind": "web",
               "title": "Black Clover - Dante Zogratis",
               "date": "2026-12-18",
               "href": "decklists/black-clover-green-mereoleona-vermillion/exburst-dark-triad-black-clover-green-mereoleona-vermillion-152612.html"
+            },
+            {
+              "slug": "exburst-copy-mereoleona-vermillion-deck-black-clover-green-mere-109659",
+              "kind": "web",
+              "title": "Black Clover - Yami Sukehiro",
+              "date": "2026-12-18",
+              "href": "decklists/black-clover-green-mereoleona-vermillion/exburst-copy-mereoleona-vermillion-deck-black-clover-green-mere-109659.html"
             },
             {
               "slug": "contender-consensus",
@@ -55691,27 +55726,6 @@
               "title": "Black Clover - Asta",
               "date": "2026-12-17",
               "href": "decklists/black-clover-green-mereoleona-vermillion/exburst-astabrutie-black-clover-green-mereoleona-vermillion-57003.html"
-            },
-            {
-              "slug": "exburst-perfect-green-black-clover-green-mereoleona-vermillion-152364",
-              "kind": "web",
-              "title": "Black Clover - Mereoleona Vermillion",
-              "date": "2026-12-17",
-              "href": "decklists/black-clover-green-mereoleona-vermillion/exburst-perfect-green-black-clover-green-mereoleona-vermillion-152364.html"
-            },
-            {
-              "slug": "exburst-green-rising-black-clover-green-mereoleona-vermillion-152207",
-              "kind": "web",
-              "title": "Black Clover - Yami Sukehiro",
-              "date": "2026-12-16",
-              "href": "decklists/black-clover-green-mereoleona-vermillion/exburst-green-rising-black-clover-green-mereoleona-vermillion-152207.html"
-            },
-            {
-              "slug": "exburst-msisgoleon-black-clover-green-mereoleona-vermillion-152077",
-              "kind": "web",
-              "title": "Black Clover - Mereoleona Vermillion",
-              "date": "2026-12-16",
-              "href": "decklists/black-clover-green-mereoleona-vermillion/exburst-msisgoleon-black-clover-green-mereoleona-vermillion-152077.html"
             }
           ]
         },
@@ -57366,8 +57380,50 @@
           ],
           "sim_text": "4xUEX04BT/HTR-2-019\n4xUEX04BT/HTR-2-021\n4xUEX04BT/HTR-2-014\n4xUEX04BT/HTR-2-015\n4xUEX04BT/HTR-2-016\n4xUEX04BT/HTR-2-022\n4xUEX04BT/HTR-2-024\n4xUEPR/HTR-2-027\n4xUEX04BT/HTR-2-029\n4xUEX04BT/HTR-2-074\n2xUEPR/HTR-2-028\n4xUEX04BT/HTR-2-036\n4xUEX04BT/HTR-2-032",
           "cards": 50,
-          "list_count": 85,
+          "list_count": 91,
           "recent_lists": [
+            {
+              "slug": "exburst-gzh-deck-hunter-x-hunter-yellow-hisoka-153064",
+              "kind": "web",
+              "title": "Hunter x Hunter - Hisoka",
+              "date": "2026-12-19",
+              "href": "decklists/hunter-x-hunter-yellow-hisoka/exburst-gzh-deck-hunter-x-hunter-yellow-hisoka-153064.html"
+            },
+            {
+              "slug": "exburst-yellow-hunterxhunter-razor-attack-team-hunter-x-hunter--153031",
+              "kind": "web",
+              "title": "Hunter x Hunter - Gon Freecss",
+              "date": "2026-12-19",
+              "href": "decklists/hunter-x-hunter-yellow-hisoka/exburst-yellow-hunterxhunter-razor-attack-team-hunter-x-hunter--153031.html"
+            },
+            {
+              "slug": "exburst-purple-hunterxhunter-zoldyck-family-hunter-x-hunter-yel-153027",
+              "kind": "web",
+              "title": "Hunter x Hunter - Illumi",
+              "date": "2026-12-19",
+              "href": "decklists/hunter-x-hunter-yellow-hisoka/exburst-purple-hunterxhunter-zoldyck-family-hunter-x-hunter-yel-153027.html"
+            },
+            {
+              "slug": "exburst-blue-hunterxhunter-specified-slot-hunter-x-hunter-yello-153023",
+              "kind": "web",
+              "title": "Hunter x Hunter - Killua Zoldyck",
+              "date": "2026-12-19",
+              "href": "decklists/hunter-x-hunter-yellow-hisoka/exburst-blue-hunterxhunter-specified-slot-hunter-x-hunter-yello-153023.html"
+            },
+            {
+              "slug": "exburst-green-hunterxhunter-kurapika-hunter-x-hunter-yellow-his-153016",
+              "kind": "web",
+              "title": "Hunter x Hunter - Kurapika",
+              "date": "2026-12-19",
+              "href": "decklists/hunter-x-hunter-yellow-hisoka/exburst-green-hunterxhunter-kurapika-hunter-x-hunter-yellow-his-153016.html"
+            },
+            {
+              "slug": "exburst-lets-beat-this-demon-freak-hunter-x-hunter-yellow-hisok-152987",
+              "kind": "web",
+              "title": "Hunter x Hunter - Hisoka",
+              "date": "2026-12-19",
+              "href": "decklists/hunter-x-hunter-yellow-hisoka/exburst-lets-beat-this-demon-freak-hunter-x-hunter-yellow-hisok-152987.html"
+            },
             {
               "slug": "contender-consensus",
               "kind": "contender",
@@ -57381,48 +57437,6 @@
               "title": "Hunter x Hunter - Kurapika",
               "date": "2026-12-17",
               "href": "decklists/hunter-x-hunter-yellow-hisoka/exburst-openip-pure-green-ver-1-0-hunter-x-hunter-yellow-hisoka-152473.html"
-            },
-            {
-              "slug": "exburst-handrip-hunter-x-hunter-yellow-hisoka-151720",
-              "kind": "web",
-              "title": "Hunter x Hunter - Chrollo",
-              "date": "2026-12-15",
-              "href": "decklists/hunter-x-hunter-yellow-hisoka/exburst-handrip-hunter-x-hunter-yellow-hisoka-151720.html"
-            },
-            {
-              "slug": "exburst-kurapika-hunter-x-hunter-yellow-hisoka-110660",
-              "kind": "web",
-              "title": "Hunter x Hunter - Kurapika",
-              "date": "2026-12-15",
-              "href": "decklists/hunter-x-hunter-yellow-hisoka/exburst-kurapika-hunter-x-hunter-yellow-hisoka-110660.html"
-            },
-            {
-              "slug": "exburst-blue-bomber-hunter-x-hunter-yellow-hisoka-151327",
-              "kind": "web",
-              "title": "Hunter x Hunter - Genthru",
-              "date": "2026-12-14",
-              "href": "decklists/hunter-x-hunter-yellow-hisoka/exburst-blue-bomber-hunter-x-hunter-yellow-hisoka-151327.html"
-            },
-            {
-              "slug": "exburst-green-kurapika-2-0-hunter-x-hunter-yellow-hisoka-37477",
-              "kind": "web",
-              "title": "Hunter x Hunter - Kurapika",
-              "date": "2026-12-14",
-              "href": "decklists/hunter-x-hunter-yellow-hisoka/exburst-green-kurapika-2-0-hunter-x-hunter-yellow-hisoka-37477.html"
-            },
-            {
-              "slug": "exburst-test-specified-slot-hunter-x-hunter-yellow-hisoka-151050",
-              "kind": "web",
-              "title": "Hunter x Hunter - Gon Freecss",
-              "date": "2026-12-13",
-              "href": "decklists/hunter-x-hunter-yellow-hisoka/exburst-test-specified-slot-hunter-x-hunter-yellow-hisoka-151050.html"
-            },
-            {
-              "slug": "exburst-kurta-hunter-x-hunter-yellow-hisoka-150276",
-              "kind": "web",
-              "title": "Hunter x Hunter - Kurapika",
-              "date": "2026-12-12",
-              "href": "decklists/hunter-x-hunter-yellow-hisoka/exburst-kurta-hunter-x-hunter-yellow-hisoka-150276.html"
             }
           ]
         },
@@ -60804,11 +60818,11 @@
           "meta_share": 0.0,
           "color": "Purple",
           "img": "https://www.unionarena-tcg.com/na/images/cardlist/card/UE25BT_MHA-1-004.png",
-          "updated": "2026-11-30",
-          "consensus_slug": "exburst-all-for-one-my-hero-academia-all-for-one-146956",
+          "updated": "2026-12-18",
+          "consensus_slug": "exburst-all-for-one-nagant-deck-my-hero-academia-all-for-one-152815",
           "consensus_kind": "web",
-          "consensus_date": "2026-11-30",
-          "consensus_url": "decklists/my-hero-academia-all-for-one/exburst-all-for-one-my-hero-academia-all-for-one-146956.html",
+          "consensus_date": "2026-12-18",
+          "consensus_url": "decklists/my-hero-academia-all-for-one/exburst-all-for-one-nagant-deck-my-hero-academia-all-for-one-152815.html",
           "lines": [
             {
               "count": 4,
@@ -60897,8 +60911,15 @@
           ],
           "sim_text": "4xUE25BT/MHA-1-003\n4xUE25BT/MHA-1-004\n4xUE25BT/MHA-1-005\n4xUE25BT/MHA-1-009\n2xUE25BT/MHA-1-010\n2xUE25BT/MHA-1-011\n4xUE25BT/MHA-1-018\n2xUE25BT/MHA-1-019\n4xUE25BT/MHA-1-032\n4xUE25BT/MHA-1-033\n4xUE25BT/MHA-2-038\n4xUE25BT/MHA-2-040\n4xUE25BT/MHA-2-043\n4xUE25BT/MHA-2-044",
           "cards": 50,
-          "list_count": 1,
+          "list_count": 2,
           "recent_lists": [
+            {
+              "slug": "exburst-all-for-one-nagant-deck-my-hero-academia-all-for-one-152815",
+              "kind": "web",
+              "title": "My Hero Academia - All For One",
+              "date": "2026-12-18",
+              "href": "decklists/my-hero-academia-all-for-one/exburst-all-for-one-nagant-deck-my-hero-academia-all-for-one-152815.html"
+            },
             {
               "slug": "exburst-all-for-one-my-hero-academia-all-for-one-146956",
               "kind": "web",
