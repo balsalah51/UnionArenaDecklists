@@ -1,8 +1,11 @@
 {
-  "ok": true,
-  "unresolved": [],
-  "unresolved_count": 0,
-  "last_list": "2026-12-31",
-  "checked_at": "2026-12-31T19:30:01Z",
-  "warning": ""
+  "ok": false,
+  "unresolved": [
+    "UE26BT/TTG-1-034",
+    "UE26BT/TTG-1-037"
+  ],
+  "unresolved_count": 2,
+  "last_list": "2027-01-01",
+  "checked_at": "2027-01-01T19:30:45Z",
+  "warning": "unresolved cards"
 }
